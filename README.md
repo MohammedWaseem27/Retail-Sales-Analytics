@@ -135,5 +135,4 @@ This dataset is entirely synthetic and is intended for educational, analytical a
 ## Author
 
 **Mohammed Waseemuddin**  
-B.E. in Artificial Intelligence and Data Science  
-Interests: Data Analytics, Python, SQL and Machine Learning
+B.E. in Artificial Intelligence and Data Science.
