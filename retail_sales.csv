@@ -1,0 +1,1001 @@
+Order_ID,Customer_ID,Customer_Name,Age,Gender,City,State,Order_Date,Product_ID,Product_Category,Product_Name,Quantity,Unit_Price,Unit_Cost,Discount_Percentage,Gross_Sales,Discount_Amount,Revenue,Profit,Payment_Method,Sales_Channel,Order_Status
+ORD00001,CUST0690,Waseem Qureshi,53,Male,Jaipur,Rajasthan,2026-04-22,P006,Groceries,Cooking Oil 1L,1,180,125,10,180,18.0,162.0,37.0,Debit Card,Offline,Completed
+ORD00002,CUST0916,Waseem Uddin,68,Male,Bengaluru,Karnataka,2026-04-13,P010,Sports,Dumbbells,3,1499,850,0,4497,0.0,4497.0,1947.0,Cash on Delivery,Online,Completed
+ORD00003,CUST0241,Summaiya Sultana,55,Female,Ahmedabad,Gujarat,2026-03-21,P004,Fashion,Jeans,3,1799,950,0,5397,0.0,5397.0,2547.0,Debit Card,Online,Completed
+ORD00004,CUST0798,Aiman Hussain,60,Male,Jaipur,Rajasthan,2026-10-05,P002,Electronics,Headphones,1,2500,1400,15,2500,375.0,2125.0,725.0,UPI,Offline,Completed
+ORD00005,CUST0981,Adnaan Hussain,48,Male,Pune,Maharashtra,2026-04-04,P001,Electronics,Smartphone,2,18000,13500,5,36000,1800.0,34200.0,7200.0,Cash,Offline,Completed
+ORD00006,CUST0783,Aiman Uddin,21,Male,Ahmedabad,Gujarat,2026-09-27,P009,Sports,Football,3,999,500,5,2997,149.85,2847.15,1347.15,UPI,Online,Completed
+ORD00007,CUST0819,Hafsa Tabassum,37,Female,Hyderabad,Telangana,2026-03-31,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,15,14000,2100.0,11900.0,2700.0,Cash,Offline,Completed
+ORD00008,CUST0469,Hamza Khan,23,Male,Jaipur,Rajasthan,2026-10-25,P002,Electronics,Headphones,2,2500,1400,0,5000,0.0,5000.0,2200.0,Cash on Delivery,Online,Completed
+ORD00009,CUST0104,Sameer Uddin,67,Male,Mumbai,Maharashtra,2026-05-18,P006,Groceries,Cooking Oil 1L,3,180,125,10,540,54.0,486.0,111.0,Credit Card,Offline,Completed
+ORD00010,CUST0483,Aliza Tabassum,31,Female,Chennai,Tamil Nadu,2026-07-10,P010,Sports,Dumbbells,3,1499,850,5,4497,224.85,4272.15,1722.15,Cash on Delivery,Online,Completed
+ORD00011,CUST0374,Amina Fatima,25,Female,Chennai,Tamil Nadu,2026-05-19,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,5,10500,525.0,9975.0,3075.0,UPI,Online,Completed
+ORD00012,CUST0824,Adil Khan,25,Male,Bengaluru,Karnataka,2026-08-31,P004,Fashion,Jeans,5,1799,950,5,8995,449.75,8545.25,3795.25,Credit Card,Online,Completed
+ORD00013,CUST0826,Aliza Sultana,56,Female,Hyderabad,Telangana,2026-06-03,P001,Electronics,Smartphone,1,18000,13500,5,18000,900.0,17100.0,3600.0,Cash,Offline,Completed
+ORD00014,CUST0257,Adil Uddin,47,Male,Pune,Maharashtra,2026-04-21,P009,Sports,Football,5,999,500,0,4995,0.0,4995.0,2495.0,UPI,Online,Completed
+ORD00015,CUST0834,Aiman Khan,40,Male,Chennai,Tamil Nadu,2026-07-04,P005,Groceries,Rice 5kg,4,450,330,15,1800,270.0,1530.0,210.0,Debit Card,Offline,Completed
+ORD00016,CUST0369,Waseem Hussain,20,Male,Jaipur,Rajasthan,2026-03-04,P009,Sports,Football,5,999,500,15,4995,749.25,4245.75,1745.75,Cash on Delivery,Online,Completed
+ORD00017,CUST0360,Summaiya Tabassum,45,Female,Kolkata,West Bengal,2026-07-01,P010,Sports,Dumbbells,2,1499,850,10,2998,299.8,2698.2,998.2,Debit Card,Online,Completed
+ORD00018,CUST0333,Summaiya Sultana,63,Female,Mumbai,Maharashtra,2026-11-11,P009,Sports,Football,4,999,500,10,3996,399.6,3596.4,1596.4,Cash on Delivery,Online,Completed
+ORD00019,CUST0294,Amina Begum,25,Female,Pune,Maharashtra,2026-11-20,P008,Home & Kitchen,Water Bottle,2,599,260,15,1198,179.7,1018.3,498.3,Cash,Offline,Completed
+ORD00020,CUST0628,Adnaan Hussain,22,Male,Jaipur,Rajasthan,2026-04-27,P010,Sports,Dumbbells,4,1499,850,15,5996,899.4,5096.6,1696.6,Debit Card,Online,Completed
+ORD00021,CUST0322,Summaiya Saleha,39,Female,Chennai,Tamil Nadu,2026-08-16,P006,Groceries,Cooking Oil 1L,3,180,125,10,540,54.0,486.0,111.0,Debit Card,Offline,Completed
+ORD00022,CUST0800,Aiman Uddin,26,Male,Jaipur,Rajasthan,2026-01-12,P006,Groceries,Cooking Oil 1L,5,180,125,10,900,90.0,810.0,185.0,Credit Card,Online,Completed
+ORD00023,CUST0129,Sameer Hussain,60,Male,Jaipur,Rajasthan,2026-03-27,P004,Fashion,Jeans,3,1799,950,15,5397,809.55,4587.45,1737.45,Credit Card,Online,Completed
+ORD00024,CUST0407,Aliza Fatima,66,Female,Chennai,Tamil Nadu,2026-07-23,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,UPI,Online,Completed
+ORD00025,CUST0537,Hafsa Tabassum,35,Female,Mumbai,Maharashtra,2026-04-28,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,Debit Card,Offline,Completed
+ORD00026,CUST0254,Zoha Saleha,51,Female,Ahmedabad,Gujarat,2026-01-18,P005,Groceries,Rice 5kg,4,450,330,10,1800,180.0,1620.0,300.0,UPI,Online,Completed
+ORD00027,CUST0680,Sameer Ali,38,Male,Pune,Maharashtra,2026-03-11,P006,Groceries,Cooking Oil 1L,3,180,125,15,540,81.0,459.0,84.0,Cash,Offline,Completed
+ORD00028,CUST0993,Aliza Sultana,28,Female,Hyderabad,Telangana,2026-06-27,P009,Sports,Football,2,999,500,10,1998,199.8,1798.2,798.2,Debit Card,Offline,Completed
+ORD00029,CUST0494,Amina Saleha,21,Female,Jaipur,Rajasthan,2026-05-14,P009,Sports,Football,2,999,500,15,1998,299.7,1698.3,698.3,Cash,Offline,Completed
+ORD00030,CUST0160,Zoha Tabassum,49,Female,Ahmedabad,Gujarat,2026-05-27,P005,Groceries,Rice 5kg,1,450,330,0,450,0.0,450.0,120.0,Debit Card,Online,Completed
+ORD00031,CUST0481,Hafsa Saleha,40,Female,Jaipur,Rajasthan,2026-01-05,P009,Sports,Football,1,999,500,10,999,99.9,899.1,399.1,Debit Card,Offline,Completed
+ORD00032,CUST0785,Hamza Hussain,59,Male,Pune,Maharashtra,2026-07-30,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,10,10500,1050.0,9450.0,2550.0,Credit Card,Offline,Completed
+ORD00033,CUST0904,Zoha Fatima,31,Female,Chennai,Tamil Nadu,2026-04-23,P009,Sports,Football,4,999,500,5,3996,199.8,3796.2,1796.2,Cash,Offline,Completed
+ORD00034,CUST0270,Adnaan Ali,64,Male,Ahmedabad,Gujarat,2026-11-29,P002,Electronics,Headphones,2,2500,1400,10,5000,500.0,4500.0,1700.0,Debit Card,Offline,Completed
+ORD00035,CUST0761,Waseem Qureshi,53,Male,Ahmedabad,Gujarat,2026-05-29,P009,Sports,Football,3,999,500,5,2997,149.85,2847.15,1347.15,Credit Card,Online,Completed
+ORD00036,CUST0114,Hamza Hussain,44,Male,Mumbai,Maharashtra,2026-06-14,P008,Home & Kitchen,Water Bottle,5,599,260,5,2995,149.75,2845.25,1545.25,Credit Card,Offline,Completed
+ORD00037,CUST0020,Hafsa Begum,59,Female,Ahmedabad,Gujarat,2026-05-18,P003,Fashion,T-Shirt,1,799,350,20,799,159.8,639.2,289.2,Debit Card,Online,Completed
+ORD00038,CUST0129,Sameer Hussain,60,Male,Jaipur,Rajasthan,2026-06-25,P008,Home & Kitchen,Water Bottle,1,599,260,0,599,0.0,599.0,339.0,Credit Card,Offline,Completed
+ORD00039,CUST0431,Adil Ali,51,Male,Jaipur,Rajasthan,2026-02-11,P005,Groceries,Rice 5kg,4,450,330,20,1800,360.0,1440.0,120.0,Debit Card,Online,Completed
+ORD00040,CUST0864,Hamza Qureshi,41,Male,Kolkata,West Bengal,2026-04-09,P003,Fashion,T-Shirt,1,799,350,0,799,0.0,799.0,449.0,Credit Card,Offline,Completed
+ORD00041,CUST0918,Iqra Begum,45,Female,Ahmedabad,Gujarat,2026-08-15,P005,Groceries,Rice 5kg,4,450,330,15,1800,270.0,1530.0,210.0,Cash on Delivery,Online,Completed
+ORD00042,CUST0254,Zoha Saleha,51,Female,Ahmedabad,Gujarat,2026-07-19,P001,Electronics,Smartphone,1,18000,13500,5,18000,900.0,17100.0,3600.0,Cash on Delivery,Online,Completed
+ORD00043,CUST0698,Amina Begum,19,Female,Jaipur,Rajasthan,2026-09-04,P005,Groceries,Rice 5kg,3,450,330,0,1350,0.0,1350.0,360.0,Debit Card,Online,Completed
+ORD00044,CUST0654,Aliza Sultana,28,Female,Pune,Maharashtra,2026-05-01,P005,Groceries,Rice 5kg,2,450,330,5,900,45.0,855.0,195.0,UPI,Online,Completed
+ORD00045,CUST0649,Adil Ali,55,Male,Ahmedabad,Gujarat,2026-05-05,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,0,10500,0.0,10500.0,3600.0,Cash on Delivery,Online,Completed
+ORD00046,CUST0010,Zoha Begum,42,Female,Mumbai,Maharashtra,2026-03-22,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,Credit Card,Online,Completed
+ORD00047,CUST0512,Hafsa Sultana,51,Female,Hyderabad,Telangana,2026-07-02,P002,Electronics,Headphones,2,2500,1400,15,5000,750.0,0.0,0.0,UPI,Online,Cancelled
+ORD00048,CUST0661,Waseem Uddin,20,Male,Chennai,Tamil Nadu,2026-10-13,P003,Fashion,T-Shirt,5,799,350,10,3995,399.5,3595.5,1845.5,Debit Card,Online,Completed
+ORD00049,CUST0808,Aiman Qureshi,27,Male,Jaipur,Rajasthan,2026-03-10,P006,Groceries,Cooking Oil 1L,4,180,125,10,720,72.0,648.0,148.0,Debit Card,Offline,Completed
+ORD00050,CUST0257,Adil Uddin,47,Male,Pune,Maharashtra,2026-10-18,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,Credit Card,Offline,Completed
+ORD00051,CUST0192,Zoha Saleha,47,Female,Mumbai,Maharashtra,2026-09-29,P009,Sports,Football,3,999,500,0,2997,0.0,2997.0,1497.0,UPI,Online,Completed
+ORD00052,CUST0159,Summaiya Saleha,34,Female,Hyderabad,Telangana,2026-11-23,P008,Home & Kitchen,Water Bottle,3,599,260,15,1797,269.55,1527.45,747.45,UPI,Offline,Completed
+ORD00053,CUST0519,Hafsa Tabassum,51,Female,Mumbai,Maharashtra,2026-06-14,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,15,7000,1050.0,5950.0,1350.0,Credit Card,Offline,Completed
+ORD00054,CUST0739,Hamza Uddin,39,Male,Mumbai,Maharashtra,2026-06-15,P002,Electronics,Headphones,2,2500,1400,0,5000,0.0,5000.0,2200.0,Debit Card,Online,Completed
+ORD00055,CUST0420,Iqra Sultana,27,Female,Jaipur,Rajasthan,2026-04-02,P006,Groceries,Cooking Oil 1L,1,180,125,0,180,0.0,180.0,55.0,Credit Card,Online,Completed
+ORD00056,CUST0895,Aliza Sultana,67,Female,Chennai,Tamil Nadu,2026-09-08,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Cash on Delivery,Online,Completed
+ORD00057,CUST0539,Zoha Tabassum,37,Female,Hyderabad,Telangana,2026-04-17,P010,Sports,Dumbbells,5,1499,850,0,7495,0.0,7495.0,3245.0,UPI,Online,Completed
+ORD00058,CUST0672,Adnaan Uddin,52,Male,Chennai,Tamil Nadu,2026-07-08,P008,Home & Kitchen,Water Bottle,1,599,260,5,599,29.95,569.05,309.05,Cash,Offline,Completed
+ORD00059,CUST0814,Iqra Begum,42,Female,Jaipur,Rajasthan,2026-04-21,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,UPI,Offline,Completed
+ORD00060,CUST0984,Adnaan Hussain,44,Male,Kolkata,West Bengal,2026-04-09,P009,Sports,Football,1,999,500,0,999,0.0,999.0,499.0,Credit Card,Offline,Completed
+ORD00061,CUST0539,Zoha Tabassum,37,Female,Hyderabad,Telangana,2026-11-23,P004,Fashion,Jeans,5,1799,950,10,8995,899.5,8095.5,3345.5,UPI,Offline,Completed
+ORD00062,CUST0591,Adnaan Ali,29,Male,Bengaluru,Karnataka,2026-04-03,P006,Groceries,Cooking Oil 1L,4,180,125,10,720,72.0,648.0,148.0,Credit Card,Online,Completed
+ORD00063,CUST0564,Aliza Tabassum,62,Female,Kolkata,West Bengal,2026-06-11,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,0,17500,0.0,17500.0,6000.0,Debit Card,Offline,Completed
+ORD00064,CUST0564,Aliza Tabassum,62,Female,Kolkata,West Bengal,2026-10-16,P006,Groceries,Cooking Oil 1L,3,180,125,5,540,27.0,513.0,138.0,Credit Card,Offline,Completed
+ORD00065,CUST0559,Hamza Qureshi,46,Male,Chennai,Tamil Nadu,2026-08-20,P004,Fashion,Jeans,4,1799,950,10,7196,719.6,0.0,0.0,Debit Card,Offline,Returned
+ORD00066,CUST0459,Summaiya Fatima,55,Female,Pune,Maharashtra,2026-06-04,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,10,3500,350.0,0.0,0.0,Credit Card,Online,Cancelled
+ORD00067,CUST0007,Hamza Qureshi,35,Male,Kolkata,West Bengal,2026-02-18,P005,Groceries,Rice 5kg,2,450,330,0,900,0.0,900.0,240.0,Credit Card,Offline,Completed
+ORD00068,CUST0039,Zoha Sultana,55,Female,Chennai,Tamil Nadu,2026-05-12,P008,Home & Kitchen,Water Bottle,3,599,260,0,1797,0.0,1797.0,1017.0,Credit Card,Online,Completed
+ORD00069,CUST0831,Aliza Sultana,44,Female,Bengaluru,Karnataka,2026-06-16,P005,Groceries,Rice 5kg,1,450,330,10,450,45.0,405.0,75.0,UPI,Online,Completed
+ORD00070,CUST0812,Adil Hussain,68,Male,Jaipur,Rajasthan,2026-01-20,P008,Home & Kitchen,Water Bottle,2,599,260,5,1198,59.9,0.0,0.0,Debit Card,Online,Returned
+ORD00071,CUST0749,Iqra Begum,23,Female,Pune,Maharashtra,2026-08-11,P010,Sports,Dumbbells,4,1499,850,0,5996,0.0,5996.0,2596.0,Debit Card,Offline,Completed
+ORD00072,CUST0427,Hafsa Saleha,54,Female,Hyderabad,Telangana,2026-01-28,P002,Electronics,Headphones,1,2500,1400,10,2500,250.0,2250.0,850.0,Cash on Delivery,Online,Completed
+ORD00073,CUST0313,Hamza Qureshi,51,Male,Jaipur,Rajasthan,2026-03-20,P009,Sports,Football,1,999,500,0,999,0.0,999.0,499.0,Credit Card,Offline,Completed
+ORD00074,CUST0052,Adnaan Uddin,42,Male,Bengaluru,Karnataka,2026-08-10,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,10,14000,1400.0,12600.0,3400.0,Credit Card,Online,Completed
+ORD00075,CUST0297,Sameer Qureshi,51,Male,Ahmedabad,Gujarat,2026-05-15,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,0,7000,0.0,7000.0,2400.0,Cash on Delivery,Online,Completed
+ORD00076,CUST0088,Adil Qureshi,64,Male,Kolkata,West Bengal,2026-10-14,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,5,17500,875.0,16625.0,5125.0,Cash on Delivery,Online,Completed
+ORD00077,CUST0203,Iqra Saleha,20,Female,Jaipur,Rajasthan,2026-02-06,P008,Home & Kitchen,Water Bottle,4,599,260,10,2396,239.6,2156.4,1116.4,Credit Card,Online,Completed
+ORD00078,CUST0273,Hafsa Tabassum,53,Female,Kolkata,West Bengal,2026-08-05,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,10,10500,1050.0,9450.0,2550.0,Cash on Delivery,Online,Completed
+ORD00079,CUST0375,Hamza Hussain,51,Male,Jaipur,Rajasthan,2026-03-28,P006,Groceries,Cooking Oil 1L,2,180,125,0,360,0.0,360.0,110.0,Debit Card,Online,Completed
+ORD00080,CUST0359,Aiman Ali,59,Male,Hyderabad,Telangana,2026-07-11,P010,Sports,Dumbbells,4,1499,850,10,5996,599.6,5396.4,1996.4,Credit Card,Online,Completed
+ORD00081,CUST0160,Zoha Tabassum,49,Female,Ahmedabad,Gujarat,2026-01-08,P002,Electronics,Headphones,1,2500,1400,10,2500,250.0,2250.0,850.0,Debit Card,Online,Completed
+ORD00082,CUST0352,Aiman Hussain,67,Male,Mumbai,Maharashtra,2026-04-15,P002,Electronics,Headphones,2,2500,1400,5,5000,250.0,4750.0,1950.0,Credit Card,Online,Completed
+ORD00083,CUST0560,Amina Tabassum,61,Female,Ahmedabad,Gujarat,2026-07-12,P009,Sports,Football,3,999,500,10,2997,299.7,2697.3,1197.3,UPI,Online,Completed
+ORD00084,CUST0597,Aiman Hussain,28,Male,Pune,Maharashtra,2026-01-28,P009,Sports,Football,1,999,500,0,999,0.0,999.0,499.0,Debit Card,Online,Completed
+ORD00085,CUST0477,Iqra Begum,61,Female,Mumbai,Maharashtra,2026-01-10,P001,Electronics,Smartphone,1,18000,13500,5,18000,900.0,17100.0,3600.0,UPI,Offline,Completed
+ORD00086,CUST0300,Aiman Ali,33,Male,Bengaluru,Karnataka,2026-09-06,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,20,7000,1400.0,5600.0,1000.0,Debit Card,Online,Completed
+ORD00087,CUST0888,Aiman Ali,21,Male,Bengaluru,Karnataka,2026-01-21,P010,Sports,Dumbbells,5,1499,850,0,7495,0.0,7495.0,3245.0,UPI,Offline,Completed
+ORD00088,CUST0254,Zoha Saleha,51,Female,Ahmedabad,Gujarat,2026-06-27,P009,Sports,Football,3,999,500,0,2997,0.0,2997.0,1497.0,UPI,Online,Completed
+ORD00089,CUST0701,Waseem Khan,59,Male,Chennai,Tamil Nadu,2026-11-17,P006,Groceries,Cooking Oil 1L,3,180,125,10,540,54.0,486.0,111.0,UPI,Offline,Completed
+ORD00090,CUST0264,Hafsa Begum,70,Female,Kolkata,West Bengal,2026-06-24,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,15,3500,525.0,0.0,0.0,Credit Card,Online,Returned
+ORD00091,CUST0919,Zoha Begum,52,Female,Mumbai,Maharashtra,2026-05-04,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,0,7000,0.0,7000.0,2400.0,Cash on Delivery,Online,Completed
+ORD00092,CUST0587,Aiman Uddin,41,Male,Bengaluru,Karnataka,2026-10-05,P003,Fashion,T-Shirt,4,799,350,20,3196,639.2,0.0,0.0,Cash,Offline,Returned
+ORD00093,CUST0135,Aiman Khan,60,Male,Ahmedabad,Gujarat,2026-06-08,P004,Fashion,Jeans,2,1799,950,10,3598,359.8,3238.2,1338.2,Credit Card,Online,Completed
+ORD00094,CUST0706,Summaiya Sultana,42,Female,Kolkata,West Bengal,2026-06-12,P009,Sports,Football,2,999,500,5,1998,99.9,0.0,0.0,Credit Card,Online,Returned
+ORD00095,CUST0070,Aliza Saleha,31,Female,Kolkata,West Bengal,2026-01-16,P009,Sports,Football,5,999,500,15,4995,749.25,4245.75,1745.75,Credit Card,Offline,Completed
+ORD00096,CUST0784,Adil Hussain,59,Male,Chennai,Tamil Nadu,2026-04-07,P006,Groceries,Cooking Oil 1L,4,180,125,20,720,144.0,576.0,76.0,Credit Card,Offline,Completed
+ORD00097,CUST0110,Hamza Ali,58,Male,Jaipur,Rajasthan,2026-11-02,P003,Fashion,T-Shirt,2,799,350,0,1598,0.0,0.0,0.0,Credit Card,Offline,Cancelled
+ORD00098,CUST0238,Amina Fatima,25,Female,Ahmedabad,Gujarat,2026-09-15,P004,Fashion,Jeans,1,1799,950,5,1799,89.95,1709.05,759.05,Credit Card,Offline,Completed
+ORD00099,CUST0867,Hamza Hussain,39,Male,Hyderabad,Telangana,2026-08-31,P010,Sports,Dumbbells,4,1499,850,10,5996,599.6,5396.4,1996.4,Cash,Offline,Completed
+ORD00100,CUST0141,Waseem Ali,33,Male,Jaipur,Rajasthan,2026-07-31,P003,Fashion,T-Shirt,2,799,350,0,1598,0.0,1598.0,898.0,Debit Card,Online,Completed
+ORD00101,CUST0228,Waseem Ali,65,Male,Kolkata,West Bengal,2026-06-16,P004,Fashion,Jeans,2,1799,950,0,3598,0.0,0.0,0.0,Cash,Offline,Returned
+ORD00102,CUST0888,Aiman Ali,21,Male,Bengaluru,Karnataka,2026-07-21,P008,Home & Kitchen,Water Bottle,2,599,260,5,1198,59.9,1138.1,618.1,Debit Card,Offline,Completed
+ORD00103,CUST0627,Zoha Tabassum,70,Female,Kolkata,West Bengal,2026-08-20,P010,Sports,Dumbbells,5,1499,850,10,7495,749.5,6745.5,2495.5,UPI,Online,Completed
+ORD00104,CUST0468,Sameer Ali,25,Male,Jaipur,Rajasthan,2026-09-22,P001,Electronics,Smartphone,1,18000,13500,10,18000,1800.0,16200.0,2700.0,Cash on Delivery,Online,Completed
+ORD00105,CUST0784,Adil Hussain,59,Male,Chennai,Tamil Nadu,2026-08-25,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Debit Card,Offline,Completed
+ORD00106,CUST0171,Aiman Khan,45,Male,Chennai,Tamil Nadu,2026-11-27,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,10,10500,1050.0,9450.0,2550.0,Cash on Delivery,Online,Completed
+ORD00107,CUST0463,Sameer Hussain,27,Male,Jaipur,Rajasthan,2026-07-31,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,Cash on Delivery,Online,Completed
+ORD00108,CUST0332,Adil Hussain,21,Male,Pune,Maharashtra,2026-02-16,P008,Home & Kitchen,Water Bottle,1,599,260,0,599,0.0,599.0,339.0,Cash on Delivery,Online,Completed
+ORD00109,CUST0257,Adil Uddin,47,Male,Pune,Maharashtra,2026-11-21,P006,Groceries,Cooking Oil 1L,2,180,125,10,360,36.0,324.0,74.0,Cash on Delivery,Online,Completed
+ORD00110,CUST0372,Summaiya Fatima,66,Female,Jaipur,Rajasthan,2026-10-09,P002,Electronics,Headphones,2,2500,1400,10,5000,500.0,0.0,0.0,Cash on Delivery,Online,Cancelled
+ORD00111,CUST0390,Aiman Hussain,38,Male,Bengaluru,Karnataka,2026-03-16,P001,Electronics,Smartphone,1,18000,13500,15,18000,2700.0,15300.0,1800.0,Credit Card,Online,Completed
+ORD00112,CUST0184,Aliza Tabassum,23,Female,Jaipur,Rajasthan,2026-11-17,P001,Electronics,Smartphone,2,18000,13500,0,36000,0.0,36000.0,9000.0,Debit Card,Offline,Completed
+ORD00113,CUST0186,Aliza Tabassum,44,Female,Jaipur,Rajasthan,2026-08-23,P002,Electronics,Headphones,1,2500,1400,20,2500,500.0,2000.0,600.0,UPI,Offline,Completed
+ORD00114,CUST0510,Summaiya Begum,47,Female,Jaipur,Rajasthan,2026-04-22,P008,Home & Kitchen,Water Bottle,5,599,260,15,2995,449.25,2545.75,1245.75,Credit Card,Offline,Completed
+ORD00115,CUST0603,Sameer Hussain,63,Male,Kolkata,West Bengal,2026-10-08,P008,Home & Kitchen,Water Bottle,4,599,260,5,2396,119.8,2276.2,1236.2,Credit Card,Online,Completed
+ORD00116,CUST0285,Aiman Qureshi,36,Male,Mumbai,Maharashtra,2026-01-29,P010,Sports,Dumbbells,5,1499,850,15,7495,1124.25,6370.75,2120.75,Credit Card,Online,Completed
+ORD00117,CUST0669,Aiman Khan,65,Male,Pune,Maharashtra,2026-02-14,P006,Groceries,Cooking Oil 1L,1,180,125,0,180,0.0,180.0,55.0,Debit Card,Offline,Completed
+ORD00118,CUST0051,Sameer Qureshi,48,Male,Jaipur,Rajasthan,2026-08-22,P002,Electronics,Headphones,2,2500,1400,20,5000,1000.0,4000.0,1200.0,Credit Card,Offline,Completed
+ORD00119,CUST0768,Zoha Begum,62,Female,Kolkata,West Bengal,2026-07-08,P010,Sports,Dumbbells,3,1499,850,15,4497,674.55,3822.45,1272.45,Debit Card,Offline,Completed
+ORD00120,CUST0920,Hamza Khan,66,Male,Mumbai,Maharashtra,2026-08-30,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,10,3500,350.0,3150.0,850.0,Debit Card,Online,Completed
+ORD00121,CUST0138,Amina Saleha,29,Female,Ahmedabad,Gujarat,2026-11-10,P002,Electronics,Headphones,2,2500,1400,0,5000,0.0,5000.0,2200.0,Credit Card,Online,Completed
+ORD00122,CUST0060,Adil Uddin,60,Male,Ahmedabad,Gujarat,2026-11-08,P002,Electronics,Headphones,1,2500,1400,5,2500,125.0,2375.0,975.0,Cash,Offline,Completed
+ORD00123,CUST0869,Waseem Hussain,26,Male,Jaipur,Rajasthan,2026-11-11,P006,Groceries,Cooking Oil 1L,3,180,125,10,540,54.0,0.0,0.0,Credit Card,Offline,Cancelled
+ORD00124,CUST0577,Iqra Saleha,58,Female,Ahmedabad,Gujarat,2026-05-29,P008,Home & Kitchen,Water Bottle,5,599,260,10,2995,299.5,2695.5,1395.5,Credit Card,Online,Completed
+ORD00125,CUST0199,Aliza Begum,39,Female,Kolkata,West Bengal,2026-11-12,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Credit Card,Online,Completed
+ORD00126,CUST0425,Amina Tabassum,34,Female,Jaipur,Rajasthan,2026-11-24,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,0,3500,0.0,3500.0,1200.0,UPI,Online,Completed
+ORD00127,CUST0207,Summaiya Sultana,59,Female,Ahmedabad,Gujarat,2026-02-28,P005,Groceries,Rice 5kg,3,450,330,10,1350,135.0,1215.0,225.0,UPI,Offline,Completed
+ORD00128,CUST0703,Aiman Qureshi,44,Male,Bengaluru,Karnataka,2026-04-10,P006,Groceries,Cooking Oil 1L,3,180,125,5,540,27.0,513.0,138.0,Credit Card,Online,Completed
+ORD00129,CUST0339,Zoha Fatima,26,Female,Bengaluru,Karnataka,2026-03-21,P006,Groceries,Cooking Oil 1L,4,180,125,15,720,108.0,612.0,112.0,Cash on Delivery,Online,Completed
+ORD00130,CUST0643,Summaiya Sultana,66,Female,Bengaluru,Karnataka,2026-09-24,P008,Home & Kitchen,Water Bottle,5,599,260,15,2995,449.25,2545.75,1245.75,UPI,Offline,Completed
+ORD00131,CUST0307,Aiman Qureshi,20,Male,Jaipur,Rajasthan,2026-02-03,P010,Sports,Dumbbells,3,1499,850,10,4497,449.7,4047.3,1497.3,Debit Card,Offline,Completed
+ORD00132,CUST0993,Aliza Sultana,28,Female,Hyderabad,Telangana,2026-10-20,P003,Fashion,T-Shirt,3,799,350,15,2397,359.55,2037.45,987.45,Credit Card,Offline,Completed
+ORD00133,CUST0621,Hafsa Saleha,28,Female,Pune,Maharashtra,2026-01-17,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,10,7000,700.0,6300.0,1700.0,Debit Card,Offline,Completed
+ORD00134,CUST0279,Waseem Khan,42,Male,Chennai,Tamil Nadu,2026-04-21,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,5,3500,175.0,3325.0,1025.0,Debit Card,Offline,Completed
+ORD00135,CUST0538,Adnaan Hussain,38,Male,Ahmedabad,Gujarat,2026-08-16,P005,Groceries,Rice 5kg,2,450,330,0,900,0.0,900.0,240.0,UPI,Online,Completed
+ORD00136,CUST0519,Hafsa Tabassum,51,Female,Mumbai,Maharashtra,2026-09-26,P001,Electronics,Smartphone,2,18000,13500,15,36000,5400.0,30600.0,3600.0,Cash,Offline,Completed
+ORD00137,CUST0318,Adil Hussain,37,Male,Kolkata,West Bengal,2026-01-19,P006,Groceries,Cooking Oil 1L,2,180,125,10,360,36.0,324.0,74.0,Credit Card,Online,Completed
+ORD00138,CUST0471,Iqra Sultana,53,Female,Hyderabad,Telangana,2026-06-20,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,0,17500,0.0,17500.0,6000.0,UPI,Online,Completed
+ORD00139,CUST0479,Aliza Saleha,18,Female,Chennai,Tamil Nadu,2026-10-23,P001,Electronics,Smartphone,1,18000,13500,10,18000,1800.0,16200.0,2700.0,UPI,Offline,Completed
+ORD00140,CUST0777,Sameer Uddin,20,Male,Chennai,Tamil Nadu,2026-08-14,P005,Groceries,Rice 5kg,2,450,330,0,900,0.0,900.0,240.0,Debit Card,Offline,Completed
+ORD00141,CUST0688,Hafsa Tabassum,40,Female,Chennai,Tamil Nadu,2026-04-16,P002,Electronics,Headphones,2,2500,1400,0,5000,0.0,5000.0,2200.0,UPI,Online,Completed
+ORD00142,CUST0556,Aliza Saleha,42,Female,Kolkata,West Bengal,2026-03-29,P006,Groceries,Cooking Oil 1L,5,180,125,0,900,0.0,900.0,275.0,Credit Card,Offline,Completed
+ORD00143,CUST0073,Aiman Hussain,28,Male,Pune,Maharashtra,2026-01-15,P005,Groceries,Rice 5kg,5,450,330,15,2250,337.5,1912.5,262.5,Credit Card,Online,Completed
+ORD00144,CUST0483,Aliza Tabassum,31,Female,Chennai,Tamil Nadu,2026-11-02,P001,Electronics,Smartphone,1,18000,13500,5,18000,900.0,17100.0,3600.0,Credit Card,Offline,Completed
+ORD00145,CUST0913,Sameer Hussain,24,Male,Ahmedabad,Gujarat,2026-08-27,P010,Sports,Dumbbells,4,1499,850,10,5996,599.6,5396.4,1996.4,UPI,Online,Completed
+ORD00146,CUST0582,Hafsa Begum,34,Female,Mumbai,Maharashtra,2026-08-22,P003,Fashion,T-Shirt,1,799,350,15,799,119.85,0.0,0.0,UPI,Offline,Returned
+ORD00147,CUST0318,Adil Hussain,37,Male,Kolkata,West Bengal,2026-07-20,P008,Home & Kitchen,Water Bottle,4,599,260,0,2396,0.0,2396.0,1356.0,Debit Card,Offline,Completed
+ORD00148,CUST0188,Amina Begum,31,Female,Hyderabad,Telangana,2026-06-29,P006,Groceries,Cooking Oil 1L,3,180,125,5,540,27.0,513.0,138.0,UPI,Offline,Completed
+ORD00149,CUST0491,Amina Begum,62,Female,Kolkata,West Bengal,2026-07-27,P008,Home & Kitchen,Water Bottle,2,599,260,0,1198,0.0,1198.0,678.0,UPI,Online,Completed
+ORD00150,CUST0838,Hafsa Tabassum,64,Female,Mumbai,Maharashtra,2026-07-25,P002,Electronics,Headphones,2,2500,1400,10,5000,500.0,4500.0,1700.0,Cash,Offline,Completed
+ORD00151,CUST0605,Sameer Uddin,52,Male,Kolkata,West Bengal,2026-02-03,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,10,7000,700.0,6300.0,1700.0,Cash,Offline,Completed
+ORD00152,CUST0349,Adil Ali,51,Male,Mumbai,Maharashtra,2026-03-30,P004,Fashion,Jeans,5,1799,950,5,8995,449.75,0.0,0.0,Credit Card,Offline,Cancelled
+ORD00153,CUST0679,Zoha Sultana,45,Female,Hyderabad,Telangana,2026-08-16,P002,Electronics,Headphones,2,2500,1400,0,5000,0.0,5000.0,2200.0,UPI,Offline,Completed
+ORD00154,CUST0181,Zoha Begum,44,Female,Kolkata,West Bengal,2026-09-11,P005,Groceries,Rice 5kg,4,450,330,0,1800,0.0,1800.0,480.0,Debit Card,Offline,Completed
+ORD00155,CUST0661,Waseem Uddin,20,Male,Chennai,Tamil Nadu,2026-03-18,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Credit Card,Online,Completed
+ORD00156,CUST0464,Amina Sultana,44,Female,Kolkata,West Bengal,2026-06-12,P009,Sports,Football,3,999,500,5,2997,149.85,2847.15,1347.15,Credit Card,Online,Completed
+ORD00157,CUST0307,Aiman Qureshi,20,Male,Jaipur,Rajasthan,2026-10-26,P010,Sports,Dumbbells,3,1499,850,15,4497,674.55,0.0,0.0,UPI,Offline,Returned
+ORD00158,CUST0009,Zoha Fatima,56,Female,Kolkata,West Bengal,2026-07-09,P010,Sports,Dumbbells,5,1499,850,5,7495,374.75,7120.25,2870.25,UPI,Offline,Completed
+ORD00159,CUST0923,Iqra Begum,48,Female,Hyderabad,Telangana,2026-05-25,P009,Sports,Football,1,999,500,0,999,0.0,999.0,499.0,UPI,Offline,Completed
+ORD00160,CUST0887,Waseem Uddin,35,Male,Chennai,Tamil Nadu,2026-07-27,P001,Electronics,Smartphone,1,18000,13500,5,18000,900.0,17100.0,3600.0,Cash,Offline,Completed
+ORD00161,CUST0391,Aiman Khan,23,Male,Pune,Maharashtra,2026-10-12,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,0,17500,0.0,17500.0,6000.0,Credit Card,Online,Completed
+ORD00162,CUST0394,Adil Khan,28,Male,Bengaluru,Karnataka,2026-01-06,P006,Groceries,Cooking Oil 1L,4,180,125,0,720,0.0,0.0,0.0,Credit Card,Online,Cancelled
+ORD00163,CUST0074,Aliza Begum,25,Female,Hyderabad,Telangana,2026-02-13,P001,Electronics,Smartphone,1,18000,13500,10,18000,1800.0,16200.0,2700.0,Credit Card,Offline,Completed
+ORD00164,CUST0141,Waseem Ali,33,Male,Jaipur,Rajasthan,2026-08-21,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,15,14000,2100.0,11900.0,2700.0,Credit Card,Offline,Completed
+ORD00165,CUST0522,Iqra Sultana,62,Female,Chennai,Tamil Nadu,2026-08-06,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,15,17500,2625.0,14875.0,3375.0,Credit Card,Online,Completed
+ORD00166,CUST0620,Sameer Qureshi,18,Male,Jaipur,Rajasthan,2026-10-07,P001,Electronics,Smartphone,2,18000,13500,15,36000,5400.0,30600.0,3600.0,Cash,Offline,Completed
+ORD00167,CUST0591,Adnaan Ali,29,Male,Bengaluru,Karnataka,2026-10-25,P006,Groceries,Cooking Oil 1L,1,180,125,20,180,36.0,144.0,19.0,UPI,Offline,Completed
+ORD00168,CUST0494,Amina Saleha,21,Female,Jaipur,Rajasthan,2026-09-22,P002,Electronics,Headphones,1,2500,1400,10,2500,250.0,2250.0,850.0,Cash,Offline,Completed
+ORD00169,CUST0081,Iqra Saleha,28,Female,Pune,Maharashtra,2026-11-10,P009,Sports,Football,5,999,500,0,4995,0.0,4995.0,2495.0,Debit Card,Online,Completed
+ORD00170,CUST0055,Aiman Hussain,55,Male,Hyderabad,Telangana,2026-08-04,P006,Groceries,Cooking Oil 1L,5,180,125,10,900,90.0,810.0,185.0,Debit Card,Offline,Completed
+ORD00171,CUST0362,Adnaan Qureshi,69,Male,Kolkata,West Bengal,2026-02-01,P005,Groceries,Rice 5kg,3,450,330,0,1350,0.0,1350.0,360.0,Debit Card,Offline,Completed
+ORD00172,CUST0645,Hafsa Tabassum,68,Female,Hyderabad,Telangana,2026-05-27,P008,Home & Kitchen,Water Bottle,5,599,260,0,2995,0.0,2995.0,1695.0,UPI,Offline,Completed
+ORD00173,CUST0497,Adnaan Ali,52,Male,Mumbai,Maharashtra,2026-03-09,P002,Electronics,Headphones,1,2500,1400,10,2500,250.0,2250.0,850.0,Debit Card,Offline,Completed
+ORD00174,CUST0631,Hamza Hussain,51,Male,Mumbai,Maharashtra,2026-10-30,P005,Groceries,Rice 5kg,3,450,330,15,1350,202.5,1147.5,157.5,Credit Card,Online,Completed
+ORD00175,CUST0757,Adnaan Uddin,25,Male,Bengaluru,Karnataka,2026-04-03,P003,Fashion,T-Shirt,4,799,350,5,3196,159.8,3036.2,1636.2,Cash on Delivery,Online,Completed
+ORD00176,CUST0819,Hafsa Tabassum,37,Female,Hyderabad,Telangana,2026-09-11,P009,Sports,Football,1,999,500,0,999,0.0,999.0,499.0,Credit Card,Online,Completed
+ORD00177,CUST0771,Amina Tabassum,26,Female,Chennai,Tamil Nadu,2026-10-23,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,0,14000,0.0,14000.0,4800.0,Credit Card,Online,Completed
+ORD00178,CUST0752,Summaiya Saleha,54,Female,Pune,Maharashtra,2026-03-27,P006,Groceries,Cooking Oil 1L,1,180,125,10,180,18.0,162.0,37.0,UPI,Online,Completed
+ORD00179,CUST0476,Hamza Qureshi,42,Male,Kolkata,West Bengal,2026-07-19,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,0,14000,0.0,14000.0,4800.0,Cash on Delivery,Online,Completed
+ORD00180,CUST0486,Adil Hussain,26,Male,Hyderabad,Telangana,2026-07-15,P005,Groceries,Rice 5kg,2,450,330,10,900,90.0,810.0,150.0,Cash,Offline,Completed
+ORD00181,CUST0695,Waseem Uddin,59,Male,Chennai,Tamil Nadu,2026-11-09,P006,Groceries,Cooking Oil 1L,5,180,125,10,900,90.0,810.0,185.0,Cash,Offline,Completed
+ORD00182,CUST0941,Summaiya Fatima,53,Female,Jaipur,Rajasthan,2026-08-25,P005,Groceries,Rice 5kg,3,450,330,0,1350,0.0,1350.0,360.0,Cash,Offline,Completed
+ORD00183,CUST0792,Summaiya Tabassum,22,Female,Jaipur,Rajasthan,2026-10-08,P004,Fashion,Jeans,5,1799,950,10,8995,899.5,8095.5,3345.5,Debit Card,Online,Completed
+ORD00184,CUST0011,Adil Ali,54,Male,Kolkata,West Bengal,2026-06-29,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Cash on Delivery,Online,Completed
+ORD00185,CUST0225,Adil Ali,58,Male,Bengaluru,Karnataka,2026-11-01,P005,Groceries,Rice 5kg,3,450,330,0,1350,0.0,1350.0,360.0,UPI,Online,Completed
+ORD00186,CUST0673,Amina Tabassum,18,Female,Kolkata,West Bengal,2026-11-06,P004,Fashion,Jeans,5,1799,950,10,8995,899.5,8095.5,3345.5,UPI,Online,Completed
+ORD00187,CUST0134,Waseem Ali,68,Male,Mumbai,Maharashtra,2026-05-10,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,15,17500,2625.0,14875.0,3375.0,Credit Card,Online,Completed
+ORD00188,CUST0302,Hamza Uddin,67,Male,Bengaluru,Karnataka,2026-06-15,P008,Home & Kitchen,Water Bottle,1,599,260,10,599,59.9,0.0,0.0,Cash,Offline,Returned
+ORD00189,CUST0264,Hafsa Begum,70,Female,Kolkata,West Bengal,2026-01-31,P003,Fashion,T-Shirt,1,799,350,0,799,0.0,799.0,449.0,Debit Card,Offline,Completed
+ORD00190,CUST0265,Iqra Begum,38,Female,Mumbai,Maharashtra,2026-04-02,P005,Groceries,Rice 5kg,2,450,330,5,900,45.0,855.0,195.0,Cash on Delivery,Online,Completed
+ORD00191,CUST0661,Waseem Uddin,20,Male,Chennai,Tamil Nadu,2026-08-15,P008,Home & Kitchen,Water Bottle,1,599,260,0,599,0.0,599.0,339.0,UPI,Online,Completed
+ORD00192,CUST0733,Waseem Qureshi,64,Male,Jaipur,Rajasthan,2026-01-10,P005,Groceries,Rice 5kg,1,450,330,0,450,0.0,450.0,120.0,Cash,Offline,Completed
+ORD00193,CUST0919,Zoha Begum,52,Female,Mumbai,Maharashtra,2026-05-17,P008,Home & Kitchen,Water Bottle,2,599,260,10,1198,119.8,1078.2,558.2,Cash on Delivery,Online,Completed
+ORD00194,CUST0156,Aiman Uddin,53,Male,Hyderabad,Telangana,2026-08-12,P006,Groceries,Cooking Oil 1L,4,180,125,10,720,72.0,648.0,148.0,Cash,Offline,Completed
+ORD00195,CUST0414,Adil Khan,41,Male,Chennai,Tamil Nadu,2026-10-18,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,0.0,0.0,UPI,Offline,Cancelled
+ORD00196,CUST0549,Iqra Tabassum,34,Female,Kolkata,West Bengal,2026-10-01,P006,Groceries,Cooking Oil 1L,3,180,125,10,540,54.0,486.0,111.0,Debit Card,Online,Completed
+ORD00197,CUST0874,Iqra Sultana,49,Female,Bengaluru,Karnataka,2026-04-01,P006,Groceries,Cooking Oil 1L,1,180,125,15,180,27.0,153.0,28.0,Credit Card,Offline,Completed
+ORD00198,CUST0568,Adil Khan,46,Male,Chennai,Tamil Nadu,2026-11-19,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,UPI,Offline,Completed
+ORD00199,CUST0706,Summaiya Sultana,42,Female,Kolkata,West Bengal,2026-01-19,P006,Groceries,Cooking Oil 1L,4,180,125,0,720,0.0,720.0,220.0,Credit Card,Online,Completed
+ORD00200,CUST0198,Aiman Ali,27,Male,Jaipur,Rajasthan,2026-10-01,P001,Electronics,Smartphone,1,18000,13500,5,18000,900.0,17100.0,3600.0,Cash,Offline,Completed
+ORD00201,CUST0989,Aliza Sultana,34,Female,Jaipur,Rajasthan,2026-03-02,P008,Home & Kitchen,Water Bottle,1,599,260,0,599,0.0,599.0,339.0,Cash on Delivery,Online,Completed
+ORD00202,CUST0217,Amina Tabassum,36,Female,Jaipur,Rajasthan,2026-02-06,P009,Sports,Football,4,999,500,15,3996,599.4,3396.6,1396.6,Credit Card,Online,Completed
+ORD00203,CUST0038,Zoha Saleha,22,Female,Chennai,Tamil Nadu,2026-11-29,P003,Fashion,T-Shirt,4,799,350,10,3196,319.6,2876.4,1476.4,Credit Card,Online,Completed
+ORD00204,CUST0134,Waseem Ali,68,Male,Mumbai,Maharashtra,2026-11-09,P001,Electronics,Smartphone,1,18000,13500,10,18000,1800.0,0.0,0.0,Cash on Delivery,Online,Returned
+ORD00205,CUST0175,Adnaan Ali,35,Male,Ahmedabad,Gujarat,2026-02-02,P010,Sports,Dumbbells,1,1499,850,15,1499,224.85,1274.15,424.15,Credit Card,Offline,Completed
+ORD00206,CUST0824,Adil Khan,25,Male,Bengaluru,Karnataka,2026-03-03,P004,Fashion,Jeans,4,1799,950,0,7196,0.0,7196.0,3396.0,Debit Card,Offline,Completed
+ORD00207,CUST1000,Hamza Khan,30,Male,Pune,Maharashtra,2026-10-31,P010,Sports,Dumbbells,5,1499,850,0,7495,0.0,7495.0,3245.0,UPI,Online,Completed
+ORD00208,CUST0178,Hamza Khan,66,Male,Hyderabad,Telangana,2026-07-09,P006,Groceries,Cooking Oil 1L,1,180,125,0,180,0.0,180.0,55.0,Credit Card,Offline,Completed
+ORD00209,CUST0567,Zoha Tabassum,34,Female,Mumbai,Maharashtra,2026-11-20,P003,Fashion,T-Shirt,4,799,350,0,3196,0.0,3196.0,1796.0,UPI,Online,Completed
+ORD00210,CUST0628,Adnaan Hussain,22,Male,Jaipur,Rajasthan,2026-04-02,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,0,7000,0.0,7000.0,2400.0,UPI,Online,Completed
+ORD00211,CUST0949,Adnaan Ali,60,Male,Hyderabad,Telangana,2026-04-16,P002,Electronics,Headphones,2,2500,1400,5,5000,250.0,4750.0,1950.0,Credit Card,Offline,Completed
+ORD00212,CUST0147,Hamza Qureshi,46,Male,Jaipur,Rajasthan,2026-11-02,P005,Groceries,Rice 5kg,5,450,330,5,2250,112.5,2137.5,487.5,UPI,Online,Completed
+ORD00213,CUST0185,Summaiya Fatima,67,Female,Mumbai,Maharashtra,2026-08-03,P008,Home & Kitchen,Water Bottle,5,599,260,20,2995,599.0,2396.0,1096.0,Debit Card,Offline,Completed
+ORD00214,CUST0005,Hamza Khan,32,Male,Ahmedabad,Gujarat,2026-10-04,P009,Sports,Football,2,999,500,0,1998,0.0,0.0,0.0,Debit Card,Online,Cancelled
+ORD00215,CUST0520,Sameer Hussain,70,Male,Pune,Maharashtra,2026-04-10,P004,Fashion,Jeans,4,1799,950,10,7196,719.6,6476.4,2676.4,UPI,Offline,Completed
+ORD00216,CUST0116,Sameer Qureshi,67,Male,Ahmedabad,Gujarat,2026-11-27,P003,Fashion,T-Shirt,4,799,350,5,3196,159.8,3036.2,1636.2,UPI,Online,Completed
+ORD00217,CUST0373,Adil Hussain,43,Male,Kolkata,West Bengal,2026-02-23,P005,Groceries,Rice 5kg,2,450,330,5,900,45.0,855.0,195.0,UPI,Offline,Completed
+ORD00218,CUST0759,Sameer Uddin,23,Male,Ahmedabad,Gujarat,2026-05-01,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,UPI,Online,Completed
+ORD00219,CUST0739,Hamza Uddin,39,Male,Mumbai,Maharashtra,2026-02-26,P008,Home & Kitchen,Water Bottle,5,599,260,10,2995,299.5,2695.5,1395.5,Credit Card,Offline,Completed
+ORD00220,CUST0334,Aiman Uddin,35,Male,Bengaluru,Karnataka,2026-04-23,P004,Fashion,Jeans,1,1799,950,0,1799,0.0,1799.0,849.0,Cash on Delivery,Online,Completed
+ORD00221,CUST0076,Adnaan Hussain,37,Male,Hyderabad,Telangana,2026-11-09,P008,Home & Kitchen,Water Bottle,5,599,260,5,2995,149.75,0.0,0.0,Credit Card,Online,Returned
+ORD00222,CUST0466,Adil Qureshi,22,Male,Kolkata,West Bengal,2026-05-19,P003,Fashion,T-Shirt,4,799,350,5,3196,159.8,3036.2,1636.2,Debit Card,Online,Completed
+ORD00223,CUST0208,Aiman Khan,38,Male,Ahmedabad,Gujarat,2026-02-26,P006,Groceries,Cooking Oil 1L,2,180,125,0,360,0.0,360.0,110.0,Credit Card,Offline,Completed
+ORD00224,CUST0873,Zoha Sultana,67,Female,Mumbai,Maharashtra,2026-11-06,P008,Home & Kitchen,Water Bottle,4,599,260,5,2396,119.8,2276.2,1236.2,Debit Card,Online,Completed
+ORD00225,CUST0161,Adil Uddin,27,Male,Bengaluru,Karnataka,2026-07-30,P010,Sports,Dumbbells,2,1499,850,10,2998,299.8,2698.2,998.2,UPI,Online,Completed
+ORD00226,CUST0878,Iqra Sultana,35,Female,Chennai,Tamil Nadu,2026-05-23,P009,Sports,Football,4,999,500,15,3996,599.4,3396.6,1396.6,Cash,Offline,Completed
+ORD00227,CUST0015,Summaiya Saleha,62,Female,Pune,Maharashtra,2026-10-21,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,0,7000,0.0,7000.0,2400.0,Credit Card,Online,Completed
+ORD00228,CUST0920,Hamza Khan,66,Male,Mumbai,Maharashtra,2026-08-06,P001,Electronics,Smartphone,2,18000,13500,20,36000,7200.0,28800.0,1800.0,UPI,Offline,Completed
+ORD00229,CUST0544,Aiman Qureshi,67,Male,Ahmedabad,Gujarat,2026-09-11,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,15,14000,2100.0,11900.0,2700.0,Cash on Delivery,Online,Completed
+ORD00230,CUST0247,Hamza Khan,21,Male,Hyderabad,Telangana,2026-07-03,P002,Electronics,Headphones,1,2500,1400,10,2500,250.0,2250.0,850.0,Credit Card,Online,Completed
+ORD00231,CUST0303,Iqra Sultana,61,Female,Jaipur,Rajasthan,2026-10-20,P004,Fashion,Jeans,1,1799,950,0,1799,0.0,1799.0,849.0,Cash on Delivery,Online,Completed
+ORD00232,CUST0766,Amina Begum,20,Female,Jaipur,Rajasthan,2026-04-05,P010,Sports,Dumbbells,1,1499,850,20,1499,299.8,1199.2,349.2,Cash on Delivery,Online,Completed
+ORD00233,CUST0809,Amina Saleha,49,Female,Mumbai,Maharashtra,2026-06-20,P006,Groceries,Cooking Oil 1L,4,180,125,10,720,72.0,648.0,148.0,Cash on Delivery,Online,Completed
+ORD00234,CUST0544,Aiman Qureshi,67,Male,Ahmedabad,Gujarat,2026-11-14,P001,Electronics,Smartphone,2,18000,13500,5,36000,1800.0,34200.0,7200.0,UPI,Online,Completed
+ORD00235,CUST0902,Zoha Fatima,29,Female,Chennai,Tamil Nadu,2026-02-26,P006,Groceries,Cooking Oil 1L,1,180,125,10,180,18.0,0.0,0.0,UPI,Offline,Returned
+ORD00236,CUST0393,Aliza Sultana,50,Female,Mumbai,Maharashtra,2026-10-15,P006,Groceries,Cooking Oil 1L,4,180,125,10,720,72.0,648.0,148.0,UPI,Online,Completed
+ORD00237,CUST0727,Sameer Khan,69,Male,Kolkata,West Bengal,2026-10-25,P004,Fashion,Jeans,2,1799,950,20,3598,719.6,2878.4,978.4,Cash on Delivery,Online,Completed
+ORD00238,CUST0893,Aliza Tabassum,65,Female,Hyderabad,Telangana,2026-01-28,P004,Fashion,Jeans,2,1799,950,0,3598,0.0,0.0,0.0,Debit Card,Offline,Returned
+ORD00239,CUST0065,Hafsa Fatima,33,Female,Mumbai,Maharashtra,2026-09-30,P006,Groceries,Cooking Oil 1L,3,180,125,5,540,27.0,513.0,138.0,Cash on Delivery,Online,Completed
+ORD00240,CUST0695,Waseem Uddin,59,Male,Chennai,Tamil Nadu,2026-08-23,P009,Sports,Football,3,999,500,5,2997,149.85,2847.15,1347.15,Credit Card,Online,Completed
+ORD00241,CUST0090,Aiman Uddin,18,Male,Ahmedabad,Gujarat,2026-03-26,P002,Electronics,Headphones,2,2500,1400,15,5000,750.0,4250.0,1450.0,UPI,Online,Completed
+ORD00242,CUST0283,Aiman Qureshi,49,Male,Ahmedabad,Gujarat,2026-08-02,P002,Electronics,Headphones,1,2500,1400,5,2500,125.0,2375.0,975.0,Debit Card,Online,Completed
+ORD00243,CUST0993,Aliza Sultana,28,Female,Hyderabad,Telangana,2026-04-07,P009,Sports,Football,2,999,500,5,1998,99.9,1898.1,898.1,Debit Card,Online,Completed
+ORD00244,CUST0065,Hafsa Fatima,33,Female,Mumbai,Maharashtra,2026-10-24,P001,Electronics,Smartphone,1,18000,13500,15,18000,2700.0,15300.0,1800.0,Cash,Offline,Completed
+ORD00245,CUST0352,Aiman Hussain,67,Male,Mumbai,Maharashtra,2026-06-05,P006,Groceries,Cooking Oil 1L,4,180,125,10,720,72.0,648.0,148.0,Cash,Offline,Completed
+ORD00246,CUST0581,Adil Uddin,41,Male,Bengaluru,Karnataka,2026-05-28,P003,Fashion,T-Shirt,3,799,350,0,2397,0.0,2397.0,1347.0,Debit Card,Offline,Completed
+ORD00247,CUST0789,Summaiya Begum,31,Female,Pune,Maharashtra,2026-10-02,P001,Electronics,Smartphone,1,18000,13500,5,18000,900.0,17100.0,3600.0,Credit Card,Online,Completed
+ORD00248,CUST0293,Zoha Fatima,54,Female,Ahmedabad,Gujarat,2026-05-02,P003,Fashion,T-Shirt,2,799,350,15,1598,239.7,1358.3,658.3,Credit Card,Online,Completed
+ORD00249,CUST0120,Zoha Begum,60,Female,Kolkata,West Bengal,2026-04-16,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,Credit Card,Offline,Completed
+ORD00250,CUST0576,Adil Hussain,39,Male,Bengaluru,Karnataka,2026-10-01,P001,Electronics,Smartphone,2,18000,13500,20,36000,7200.0,28800.0,1800.0,Credit Card,Offline,Completed
+ORD00251,CUST0309,Adil Khan,47,Male,Ahmedabad,Gujarat,2026-06-13,P002,Electronics,Headphones,1,2500,1400,5,2500,125.0,2375.0,975.0,Cash on Delivery,Online,Completed
+ORD00252,CUST0160,Zoha Tabassum,49,Female,Ahmedabad,Gujarat,2026-10-17,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,Credit Card,Offline,Completed
+ORD00253,CUST0747,Waseem Hussain,58,Male,Bengaluru,Karnataka,2026-10-10,P008,Home & Kitchen,Water Bottle,3,599,260,10,1797,179.7,1617.3,837.3,Credit Card,Online,Completed
+ORD00254,CUST0120,Zoha Begum,60,Female,Kolkata,West Bengal,2026-02-17,P005,Groceries,Rice 5kg,1,450,330,5,450,22.5,427.5,97.5,Debit Card,Offline,Completed
+ORD00255,CUST0335,Aliza Saleha,23,Female,Ahmedabad,Gujarat,2026-01-12,P001,Electronics,Smartphone,1,18000,13500,10,18000,1800.0,16200.0,2700.0,Credit Card,Offline,Completed
+ORD00256,CUST0086,Amina Sultana,19,Female,Kolkata,West Bengal,2026-09-09,P009,Sports,Football,4,999,500,10,3996,399.6,0.0,0.0,Credit Card,Offline,Cancelled
+ORD00257,CUST0326,Sameer Khan,64,Male,Bengaluru,Karnataka,2026-03-17,P010,Sports,Dumbbells,5,1499,850,10,7495,749.5,6745.5,2495.5,Cash,Offline,Completed
+ORD00258,CUST0734,Hafsa Begum,42,Female,Jaipur,Rajasthan,2026-06-07,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,5,10500,525.0,9975.0,3075.0,Debit Card,Offline,Completed
+ORD00259,CUST0457,Sameer Hussain,38,Male,Jaipur,Rajasthan,2026-05-28,P009,Sports,Football,1,999,500,0,999,0.0,0.0,0.0,Cash,Offline,Returned
+ORD00260,CUST0168,Sameer Uddin,46,Male,Ahmedabad,Gujarat,2026-04-17,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,0,14000,0.0,14000.0,4800.0,Credit Card,Online,Completed
+ORD00261,CUST0311,Aliza Saleha,46,Female,Hyderabad,Telangana,2026-01-04,P008,Home & Kitchen,Water Bottle,5,599,260,20,2995,599.0,2396.0,1096.0,UPI,Offline,Completed
+ORD00262,CUST0420,Iqra Sultana,27,Female,Jaipur,Rajasthan,2026-04-06,P005,Groceries,Rice 5kg,4,450,330,0,1800,0.0,1800.0,480.0,Credit Card,Online,Completed
+ORD00263,CUST0853,Zoha Sultana,60,Female,Chennai,Tamil Nadu,2026-09-10,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,10,10500,1050.0,9450.0,2550.0,Debit Card,Offline,Completed
+ORD00264,CUST0573,Zoha Begum,38,Female,Jaipur,Rajasthan,2026-11-24,P008,Home & Kitchen,Water Bottle,2,599,260,0,1198,0.0,1198.0,678.0,Debit Card,Offline,Completed
+ORD00265,CUST0855,Adnaan Ali,27,Male,Ahmedabad,Gujarat,2026-09-09,P008,Home & Kitchen,Water Bottle,1,599,260,10,599,59.9,0.0,0.0,Credit Card,Offline,Returned
+ORD00266,CUST0929,Amina Sultana,28,Female,Bengaluru,Karnataka,2026-10-25,P004,Fashion,Jeans,1,1799,950,0,1799,0.0,1799.0,849.0,Debit Card,Online,Completed
+ORD00267,CUST0493,Adil Qureshi,32,Male,Chennai,Tamil Nadu,2026-07-11,P010,Sports,Dumbbells,4,1499,850,15,5996,899.4,5096.6,1696.6,UPI,Offline,Completed
+ORD00268,CUST0525,Hamza Hussain,49,Male,Mumbai,Maharashtra,2026-06-13,P010,Sports,Dumbbells,1,1499,850,15,1499,224.85,1274.15,424.15,Credit Card,Online,Completed
+ORD00269,CUST0473,Zoha Saleha,20,Female,Mumbai,Maharashtra,2026-01-25,P003,Fashion,T-Shirt,3,799,350,0,2397,0.0,2397.0,1347.0,Debit Card,Offline,Completed
+ORD00270,CUST0297,Sameer Qureshi,51,Male,Ahmedabad,Gujarat,2026-02-18,P005,Groceries,Rice 5kg,5,450,330,10,2250,225.0,2025.0,375.0,Credit Card,Online,Completed
+ORD00271,CUST0614,Aliza Tabassum,64,Female,Mumbai,Maharashtra,2026-07-05,P003,Fashion,T-Shirt,5,799,350,0,3995,0.0,3995.0,2245.0,Debit Card,Offline,Completed
+ORD00272,CUST0099,Hamza Uddin,50,Male,Pune,Maharashtra,2026-07-10,P009,Sports,Football,5,999,500,5,4995,249.75,4745.25,2245.25,Debit Card,Online,Completed
+ORD00273,CUST0798,Aiman Hussain,60,Male,Jaipur,Rajasthan,2026-03-21,P008,Home & Kitchen,Water Bottle,4,599,260,0,2396,0.0,0.0,0.0,Credit Card,Online,Returned
+ORD00274,CUST0516,Adil Khan,60,Male,Jaipur,Rajasthan,2026-08-24,P004,Fashion,Jeans,2,1799,950,10,3598,359.8,3238.2,1338.2,Cash on Delivery,Online,Completed
+ORD00275,CUST0939,Hafsa Saleha,35,Female,Ahmedabad,Gujarat,2026-06-09,P002,Electronics,Headphones,1,2500,1400,15,2500,375.0,0.0,0.0,Debit Card,Offline,Returned
+ORD00276,CUST0708,Waseem Ali,69,Male,Hyderabad,Telangana,2026-06-05,P006,Groceries,Cooking Oil 1L,2,180,125,15,360,54.0,0.0,0.0,Credit Card,Offline,Returned
+ORD00277,CUST0030,Hamza Ali,27,Male,Chennai,Tamil Nadu,2026-03-06,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,Debit Card,Online,Completed
+ORD00278,CUST0215,Adil Qureshi,49,Male,Chennai,Tamil Nadu,2026-01-10,P003,Fashion,T-Shirt,1,799,350,5,799,39.95,759.05,409.05,UPI,Online,Completed
+ORD00279,CUST0794,Hafsa Saleha,21,Female,Chennai,Tamil Nadu,2026-03-02,P008,Home & Kitchen,Water Bottle,4,599,260,0,2396,0.0,2396.0,1356.0,Cash on Delivery,Online,Completed
+ORD00280,CUST0931,Sameer Khan,66,Male,Hyderabad,Telangana,2026-11-05,P005,Groceries,Rice 5kg,1,450,330,0,450,0.0,450.0,120.0,UPI,Online,Completed
+ORD00281,CUST0211,Adnaan Hussain,19,Male,Pune,Maharashtra,2026-05-23,P010,Sports,Dumbbells,2,1499,850,0,2998,0.0,2998.0,1298.0,Credit Card,Online,Completed
+ORD00282,CUST0972,Adil Hussain,28,Male,Pune,Maharashtra,2026-02-20,P010,Sports,Dumbbells,3,1499,850,5,4497,224.85,4272.15,1722.15,UPI,Online,Completed
+ORD00283,CUST0840,Iqra Tabassum,70,Female,Mumbai,Maharashtra,2026-10-03,P010,Sports,Dumbbells,1,1499,850,10,1499,149.9,1349.1,499.1,Credit Card,Offline,Completed
+ORD00284,CUST0005,Hamza Khan,32,Male,Ahmedabad,Gujarat,2026-10-29,P002,Electronics,Headphones,1,2500,1400,15,2500,375.0,2125.0,725.0,Debit Card,Offline,Completed
+ORD00285,CUST0190,Zoha Tabassum,63,Female,Chennai,Tamil Nadu,2026-04-20,P008,Home & Kitchen,Water Bottle,1,599,260,0,599,0.0,599.0,339.0,Cash,Offline,Completed
+ORD00286,CUST0527,Sameer Hussain,35,Male,Jaipur,Rajasthan,2026-02-26,P004,Fashion,Jeans,4,1799,950,0,7196,0.0,0.0,0.0,Cash on Delivery,Online,Cancelled
+ORD00287,CUST0533,Adnaan Hussain,39,Male,Mumbai,Maharashtra,2026-06-17,P003,Fashion,T-Shirt,4,799,350,10,3196,319.6,2876.4,1476.4,UPI,Online,Completed
+ORD00288,CUST0506,Summaiya Begum,54,Female,Hyderabad,Telangana,2026-04-26,P002,Electronics,Headphones,2,2500,1400,0,5000,0.0,5000.0,2200.0,Cash,Offline,Completed
+ORD00289,CUST0568,Adil Khan,46,Male,Chennai,Tamil Nadu,2026-07-08,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,20,10500,2100.0,8400.0,1500.0,Cash on Delivery,Online,Completed
+ORD00290,CUST0184,Aliza Tabassum,23,Female,Jaipur,Rajasthan,2026-03-15,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,UPI,Online,Completed
+ORD00291,CUST0405,Sameer Uddin,36,Male,Hyderabad,Telangana,2026-07-06,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,20,17500,3500.0,14000.0,2500.0,UPI,Online,Completed
+ORD00292,CUST0999,Hamza Qureshi,18,Male,Jaipur,Rajasthan,2026-04-30,P004,Fashion,Jeans,3,1799,950,0,5397,0.0,5397.0,2547.0,UPI,Offline,Completed
+ORD00293,CUST0859,Iqra Saleha,47,Female,Mumbai,Maharashtra,2026-07-02,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,0,14000,0.0,14000.0,4800.0,Cash,Offline,Completed
+ORD00294,CUST0488,Hafsa Fatima,60,Female,Bengaluru,Karnataka,2026-02-25,P010,Sports,Dumbbells,4,1499,850,20,5996,1199.2,4796.8,1396.8,Cash on Delivery,Online,Completed
+ORD00295,CUST0126,Summaiya Tabassum,19,Female,Jaipur,Rajasthan,2026-02-20,P005,Groceries,Rice 5kg,4,450,330,5,1800,90.0,1710.0,390.0,UPI,Online,Completed
+ORD00296,CUST0756,Aliza Saleha,37,Female,Jaipur,Rajasthan,2026-11-06,P001,Electronics,Smartphone,1,18000,13500,5,18000,900.0,17100.0,3600.0,Cash on Delivery,Online,Completed
+ORD00297,CUST0696,Hafsa Tabassum,25,Female,Kolkata,West Bengal,2026-08-27,P006,Groceries,Cooking Oil 1L,2,180,125,0,360,0.0,360.0,110.0,Cash on Delivery,Online,Completed
+ORD00298,CUST0207,Summaiya Sultana,59,Female,Ahmedabad,Gujarat,2026-01-17,P005,Groceries,Rice 5kg,4,450,330,5,1800,90.0,1710.0,390.0,UPI,Offline,Completed
+ORD00299,CUST0441,Aliza Fatima,24,Female,Bengaluru,Karnataka,2026-01-19,P002,Electronics,Headphones,2,2500,1400,5,5000,250.0,4750.0,1950.0,Cash,Offline,Completed
+ORD00300,CUST0034,Waseem Qureshi,66,Male,Mumbai,Maharashtra,2026-08-09,P003,Fashion,T-Shirt,5,799,350,10,3995,399.5,3595.5,1845.5,Cash on Delivery,Online,Completed
+ORD00301,CUST0138,Amina Saleha,29,Female,Ahmedabad,Gujarat,2026-09-01,P005,Groceries,Rice 5kg,4,450,330,5,1800,90.0,1710.0,390.0,Cash,Offline,Completed
+ORD00302,CUST0576,Adil Hussain,39,Male,Bengaluru,Karnataka,2026-05-26,P003,Fashion,T-Shirt,5,799,350,0,3995,0.0,3995.0,2245.0,Debit Card,Offline,Completed
+ORD00303,CUST0329,Hafsa Sultana,37,Female,Chennai,Tamil Nadu,2026-10-26,P001,Electronics,Smartphone,1,18000,13500,10,18000,1800.0,16200.0,2700.0,Debit Card,Offline,Completed
+ORD00304,CUST0028,Zoha Fatima,28,Female,Ahmedabad,Gujarat,2026-06-29,P006,Groceries,Cooking Oil 1L,4,180,125,0,720,0.0,720.0,220.0,Cash,Offline,Completed
+ORD00305,CUST0058,Sameer Uddin,61,Male,Mumbai,Maharashtra,2026-06-06,P004,Fashion,Jeans,2,1799,950,0,3598,0.0,3598.0,1698.0,UPI,Online,Completed
+ORD00306,CUST0118,Summaiya Begum,52,Female,Ahmedabad,Gujarat,2026-10-18,P006,Groceries,Cooking Oil 1L,2,180,125,0,360,0.0,360.0,110.0,Cash,Offline,Completed
+ORD00307,CUST0528,Waseem Ali,29,Male,Hyderabad,Telangana,2026-07-13,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,0,10500,0.0,10500.0,3600.0,Debit Card,Online,Completed
+ORD00308,CUST0585,Aliza Saleha,57,Female,Pune,Maharashtra,2026-06-22,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,10,10500,1050.0,9450.0,2550.0,Credit Card,Online,Completed
+ORD00309,CUST0509,Adnaan Khan,49,Male,Chennai,Tamil Nadu,2026-09-12,P009,Sports,Football,3,999,500,0,2997,0.0,2997.0,1497.0,Credit Card,Offline,Completed
+ORD00310,CUST0651,Waseem Qureshi,47,Male,Mumbai,Maharashtra,2026-11-16,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,Credit Card,Offline,Completed
+ORD00311,CUST0761,Waseem Qureshi,53,Male,Ahmedabad,Gujarat,2026-04-18,P002,Electronics,Headphones,1,2500,1400,10,2500,250.0,2250.0,850.0,Cash,Offline,Completed
+ORD00312,CUST0356,Zoha Fatima,20,Female,Chennai,Tamil Nadu,2026-08-01,P002,Electronics,Headphones,2,2500,1400,10,5000,500.0,4500.0,1700.0,Credit Card,Offline,Completed
+ORD00313,CUST0412,Waseem Qureshi,34,Male,Bengaluru,Karnataka,2026-11-18,P005,Groceries,Rice 5kg,5,450,330,10,2250,225.0,2025.0,375.0,UPI,Online,Completed
+ORD00314,CUST0721,Aliza Tabassum,37,Female,Kolkata,West Bengal,2026-11-23,P009,Sports,Football,2,999,500,10,1998,199.8,1798.2,798.2,Debit Card,Offline,Completed
+ORD00315,CUST0546,Hamza Qureshi,26,Male,Bengaluru,Karnataka,2026-07-06,P010,Sports,Dumbbells,4,1499,850,15,5996,899.4,5096.6,1696.6,Credit Card,Online,Completed
+ORD00316,CUST0474,Summaiya Tabassum,22,Female,Hyderabad,Telangana,2026-07-30,P003,Fashion,T-Shirt,2,799,350,0,1598,0.0,1598.0,898.0,Cash,Offline,Completed
+ORD00317,CUST0327,Zoha Begum,61,Female,Kolkata,West Bengal,2026-05-12,P002,Electronics,Headphones,1,2500,1400,15,2500,375.0,2125.0,725.0,Credit Card,Offline,Completed
+ORD00318,CUST0704,Hamza Khan,58,Male,Chennai,Tamil Nadu,2026-05-06,P010,Sports,Dumbbells,2,1499,850,5,2998,149.9,2848.1,1148.1,UPI,Online,Completed
+ORD00319,CUST0817,Hamza Hussain,62,Male,Chennai,Tamil Nadu,2026-04-14,P005,Groceries,Rice 5kg,4,450,330,5,1800,90.0,0.0,0.0,UPI,Offline,Cancelled
+ORD00320,CUST0164,Iqra Begum,55,Female,Pune,Maharashtra,2026-11-26,P005,Groceries,Rice 5kg,2,450,330,0,900,0.0,900.0,240.0,Credit Card,Offline,Completed
+ORD00321,CUST0873,Zoha Sultana,67,Female,Mumbai,Maharashtra,2026-11-05,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,Debit Card,Online,Completed
+ORD00322,CUST0306,Aliza Tabassum,50,Female,Kolkata,West Bengal,2026-03-13,P002,Electronics,Headphones,2,2500,1400,15,5000,750.0,4250.0,1450.0,Cash on Delivery,Online,Completed
+ORD00323,CUST0242,Adnaan Uddin,57,Male,Jaipur,Rajasthan,2026-02-16,P002,Electronics,Headphones,1,2500,1400,10,2500,250.0,2250.0,850.0,Cash,Offline,Completed
+ORD00324,CUST0244,Iqra Saleha,24,Female,Kolkata,West Bengal,2026-08-05,P010,Sports,Dumbbells,1,1499,850,10,1499,149.9,1349.1,499.1,Credit Card,Offline,Completed
+ORD00325,CUST0224,Summaiya Saleha,32,Female,Kolkata,West Bengal,2026-05-11,P003,Fashion,T-Shirt,1,799,350,0,799,0.0,0.0,0.0,Cash,Offline,Cancelled
+ORD00326,CUST0884,Aiman Khan,55,Male,Jaipur,Rajasthan,2026-10-07,P010,Sports,Dumbbells,1,1499,850,5,1499,74.95,1424.05,574.05,Debit Card,Online,Completed
+ORD00327,CUST0434,Hafsa Saleha,53,Female,Pune,Maharashtra,2026-09-01,P008,Home & Kitchen,Water Bottle,2,599,260,20,1198,239.6,958.4,438.4,Debit Card,Online,Completed
+ORD00328,CUST0733,Waseem Qureshi,64,Male,Jaipur,Rajasthan,2026-05-03,P006,Groceries,Cooking Oil 1L,3,180,125,0,540,0.0,0.0,0.0,UPI,Online,Cancelled
+ORD00329,CUST0260,Aliza Saleha,26,Female,Mumbai,Maharashtra,2026-10-01,P009,Sports,Football,4,999,500,0,3996,0.0,0.0,0.0,UPI,Offline,Cancelled
+ORD00330,CUST0888,Aiman Ali,21,Male,Bengaluru,Karnataka,2026-06-04,P004,Fashion,Jeans,4,1799,950,5,7196,359.8,0.0,0.0,Debit Card,Offline,Returned
+ORD00331,CUST0093,Aliza Fatima,38,Female,Ahmedabad,Gujarat,2026-11-26,P004,Fashion,Jeans,3,1799,950,0,5397,0.0,0.0,0.0,Debit Card,Offline,Returned
+ORD00332,CUST0417,Adnaan Ali,53,Male,Kolkata,West Bengal,2026-07-31,P001,Electronics,Smartphone,2,18000,13500,15,36000,5400.0,30600.0,3600.0,Cash,Offline,Completed
+ORD00333,CUST0949,Adnaan Ali,60,Male,Hyderabad,Telangana,2026-09-17,P006,Groceries,Cooking Oil 1L,4,180,125,15,720,108.0,612.0,112.0,Debit Card,Online,Completed
+ORD00334,CUST0068,Amina Tabassum,34,Female,Bengaluru,Karnataka,2026-01-15,P006,Groceries,Cooking Oil 1L,4,180,125,10,720,72.0,648.0,148.0,Cash,Offline,Completed
+ORD00335,CUST0781,Aliza Begum,48,Female,Bengaluru,Karnataka,2026-07-25,P001,Electronics,Smartphone,1,18000,13500,10,18000,1800.0,16200.0,2700.0,UPI,Online,Completed
+ORD00336,CUST0205,Zoha Sultana,18,Female,Jaipur,Rajasthan,2026-11-01,P005,Groceries,Rice 5kg,3,450,330,10,1350,135.0,1215.0,225.0,Credit Card,Online,Completed
+ORD00337,CUST0703,Aiman Qureshi,44,Male,Bengaluru,Karnataka,2026-03-30,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,5,10500,525.0,9975.0,3075.0,Debit Card,Online,Completed
+ORD00338,CUST0704,Hamza Khan,58,Male,Chennai,Tamil Nadu,2026-04-04,P010,Sports,Dumbbells,3,1499,850,10,4497,449.7,4047.3,1497.3,Debit Card,Offline,Completed
+ORD00339,CUST0403,Aliza Sultana,38,Female,Mumbai,Maharashtra,2026-08-25,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,0,17500,0.0,0.0,0.0,UPI,Online,Returned
+ORD00340,CUST0204,Adil Khan,24,Male,Kolkata,West Bengal,2026-02-15,P005,Groceries,Rice 5kg,2,450,330,0,900,0.0,900.0,240.0,Credit Card,Offline,Completed
+ORD00341,CUST0982,Waseem Ali,34,Male,Ahmedabad,Gujarat,2026-09-11,P006,Groceries,Cooking Oil 1L,2,180,125,15,360,54.0,306.0,56.0,Cash,Offline,Completed
+ORD00342,CUST0122,Adnaan Khan,23,Male,Hyderabad,Telangana,2026-09-11,P004,Fashion,Jeans,2,1799,950,0,3598,0.0,3598.0,1698.0,Debit Card,Offline,Completed
+ORD00343,CUST0392,Hafsa Sultana,26,Female,Pune,Maharashtra,2026-08-03,P003,Fashion,T-Shirt,4,799,350,15,3196,479.4,2716.6,1316.6,Credit Card,Offline,Completed
+ORD00344,CUST0185,Summaiya Fatima,67,Female,Mumbai,Maharashtra,2026-05-08,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,0,7000,0.0,0.0,0.0,Cash on Delivery,Online,Cancelled
+ORD00345,CUST0379,Waseem Qureshi,63,Male,Bengaluru,Karnataka,2026-04-19,P010,Sports,Dumbbells,4,1499,850,0,5996,0.0,5996.0,2596.0,Cash,Offline,Completed
+ORD00346,CUST0731,Aiman Hussain,62,Male,Chennai,Tamil Nadu,2026-01-27,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,10,14000,1400.0,12600.0,3400.0,UPI,Online,Completed
+ORD00347,CUST0341,Iqra Sultana,23,Female,Hyderabad,Telangana,2026-05-10,P004,Fashion,Jeans,4,1799,950,15,7196,1079.4,0.0,0.0,UPI,Online,Cancelled
+ORD00348,CUST0517,Zoha Tabassum,18,Female,Ahmedabad,Gujarat,2026-10-14,P010,Sports,Dumbbells,4,1499,850,0,5996,0.0,5996.0,2596.0,Credit Card,Offline,Completed
+ORD00349,CUST0043,Hamza Khan,33,Male,Jaipur,Rajasthan,2026-03-09,P010,Sports,Dumbbells,2,1499,850,0,2998,0.0,2998.0,1298.0,Cash,Offline,Completed
+ORD00350,CUST0092,Aliza Fatima,64,Female,Mumbai,Maharashtra,2026-03-07,P006,Groceries,Cooking Oil 1L,5,180,125,5,900,45.0,855.0,230.0,UPI,Offline,Completed
+ORD00351,CUST0512,Hafsa Sultana,51,Female,Hyderabad,Telangana,2026-09-22,P005,Groceries,Rice 5kg,3,450,330,15,1350,202.5,1147.5,157.5,Debit Card,Offline,Completed
+ORD00352,CUST0321,Hamza Qureshi,19,Male,Kolkata,West Bengal,2026-01-28,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,0,7000,0.0,0.0,0.0,Cash on Delivery,Online,Cancelled
+ORD00353,CUST0194,Aliza Fatima,48,Female,Ahmedabad,Gujarat,2026-08-28,P003,Fashion,T-Shirt,1,799,350,0,799,0.0,799.0,449.0,Credit Card,Offline,Completed
+ORD00354,CUST0447,Waseem Khan,52,Male,Chennai,Tamil Nadu,2026-09-10,P002,Electronics,Headphones,2,2500,1400,0,5000,0.0,5000.0,2200.0,Cash,Offline,Completed
+ORD00355,CUST0116,Sameer Qureshi,67,Male,Ahmedabad,Gujarat,2026-03-28,P003,Fashion,T-Shirt,1,799,350,0,799,0.0,799.0,449.0,Credit Card,Offline,Completed
+ORD00356,CUST0768,Zoha Begum,62,Female,Kolkata,West Bengal,2026-09-27,P009,Sports,Football,3,999,500,10,2997,299.7,2697.3,1197.3,UPI,Online,Completed
+ORD00357,CUST0786,Aliza Tabassum,48,Female,Hyderabad,Telangana,2026-06-18,P010,Sports,Dumbbells,2,1499,850,5,2998,149.9,2848.1,1148.1,UPI,Offline,Completed
+ORD00358,CUST0027,Hamza Uddin,67,Male,Pune,Maharashtra,2026-03-20,P005,Groceries,Rice 5kg,1,450,330,5,450,22.5,427.5,97.5,Debit Card,Online,Completed
+ORD00359,CUST0030,Hamza Ali,27,Male,Chennai,Tamil Nadu,2026-11-01,P002,Electronics,Headphones,2,2500,1400,15,5000,750.0,4250.0,1450.0,Debit Card,Offline,Completed
+ORD00360,CUST0674,Amina Fatima,31,Female,Mumbai,Maharashtra,2026-10-19,P001,Electronics,Smartphone,2,18000,13500,20,36000,7200.0,28800.0,1800.0,Debit Card,Offline,Completed
+ORD00361,CUST0133,Iqra Saleha,55,Female,Mumbai,Maharashtra,2026-10-08,P004,Fashion,Jeans,1,1799,950,15,1799,269.85,1529.15,579.15,UPI,Online,Completed
+ORD00362,CUST0975,Adil Khan,70,Male,Ahmedabad,Gujarat,2026-02-15,P010,Sports,Dumbbells,4,1499,850,0,5996,0.0,5996.0,2596.0,Cash on Delivery,Online,Completed
+ORD00363,CUST0022,Amina Sultana,55,Female,Ahmedabad,Gujarat,2026-06-02,P004,Fashion,Jeans,2,1799,950,5,3598,179.9,3418.1,1518.1,UPI,Online,Completed
+ORD00364,CUST0503,Iqra Begum,37,Female,Kolkata,West Bengal,2026-07-08,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,15,10500,1575.0,8925.0,2025.0,UPI,Offline,Completed
+ORD00365,CUST0525,Hamza Hussain,49,Male,Mumbai,Maharashtra,2026-02-16,P004,Fashion,Jeans,4,1799,950,5,7196,359.8,6836.2,3036.2,Cash,Offline,Completed
+ORD00366,CUST0775,Adil Hussain,37,Male,Mumbai,Maharashtra,2026-01-21,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,10,10500,1050.0,9450.0,2550.0,UPI,Offline,Completed
+ORD00367,CUST0526,Amina Fatima,51,Female,Mumbai,Maharashtra,2026-09-27,P006,Groceries,Cooking Oil 1L,4,180,125,10,720,72.0,648.0,148.0,Cash on Delivery,Online,Completed
+ORD00368,CUST0645,Hafsa Tabassum,68,Female,Hyderabad,Telangana,2026-03-18,P009,Sports,Football,1,999,500,0,999,0.0,999.0,499.0,Debit Card,Offline,Completed
+ORD00369,CUST0131,Summaiya Saleha,67,Female,Mumbai,Maharashtra,2026-01-24,P005,Groceries,Rice 5kg,2,450,330,10,900,90.0,810.0,150.0,UPI,Online,Completed
+ORD00370,CUST0526,Amina Fatima,51,Female,Mumbai,Maharashtra,2026-05-11,P002,Electronics,Headphones,2,2500,1400,5,5000,250.0,4750.0,1950.0,Debit Card,Offline,Completed
+ORD00371,CUST0600,Hamza Qureshi,45,Male,Chennai,Tamil Nadu,2026-07-21,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,Credit Card,Online,Completed
+ORD00372,CUST0047,Zoha Saleha,30,Female,Chennai,Tamil Nadu,2026-11-16,P002,Electronics,Headphones,2,2500,1400,15,5000,750.0,4250.0,1450.0,Cash,Offline,Completed
+ORD00373,CUST0828,Adnaan Qureshi,25,Male,Ahmedabad,Gujarat,2026-04-05,P005,Groceries,Rice 5kg,3,450,330,20,1350,270.0,1080.0,90.0,Credit Card,Online,Completed
+ORD00374,CUST0081,Iqra Saleha,28,Female,Pune,Maharashtra,2026-07-22,P010,Sports,Dumbbells,3,1499,850,15,4497,674.55,3822.45,1272.45,UPI,Online,Completed
+ORD00375,CUST0120,Zoha Begum,60,Female,Kolkata,West Bengal,2026-06-05,P001,Electronics,Smartphone,1,18000,13500,10,18000,1800.0,16200.0,2700.0,Cash,Offline,Completed
+ORD00376,CUST0634,Hafsa Tabassum,26,Female,Mumbai,Maharashtra,2026-02-14,P010,Sports,Dumbbells,3,1499,850,10,4497,449.7,0.0,0.0,Debit Card,Offline,Cancelled
+ORD00377,CUST0129,Sameer Hussain,60,Male,Jaipur,Rajasthan,2026-04-18,P003,Fashion,T-Shirt,1,799,350,0,799,0.0,799.0,449.0,UPI,Online,Completed
+ORD00378,CUST0493,Adil Qureshi,32,Male,Chennai,Tamil Nadu,2026-06-04,P003,Fashion,T-Shirt,2,799,350,5,1598,79.9,1518.1,818.1,UPI,Online,Completed
+ORD00379,CUST0789,Summaiya Begum,31,Female,Pune,Maharashtra,2026-08-16,P008,Home & Kitchen,Water Bottle,2,599,260,5,1198,59.9,1138.1,618.1,Credit Card,Online,Completed
+ORD00380,CUST0987,Aliza Fatima,66,Female,Ahmedabad,Gujarat,2026-05-31,P008,Home & Kitchen,Water Bottle,4,599,260,0,2396,0.0,2396.0,1356.0,Credit Card,Online,Completed
+ORD00381,CUST0584,Aliza Tabassum,40,Female,Kolkata,West Bengal,2026-09-11,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,0,3500,0.0,3500.0,1200.0,Cash,Offline,Completed
+ORD00382,CUST0755,Adnaan Khan,52,Male,Ahmedabad,Gujarat,2026-07-24,P010,Sports,Dumbbells,5,1499,850,10,7495,749.5,0.0,0.0,Cash on Delivery,Online,Cancelled
+ORD00383,CUST0498,Waseem Ali,61,Male,Ahmedabad,Gujarat,2026-02-01,P009,Sports,Football,5,999,500,10,4995,499.5,0.0,0.0,Credit Card,Offline,Returned
+ORD00384,CUST0541,Sameer Qureshi,53,Male,Jaipur,Rajasthan,2026-08-31,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,Cash,Offline,Completed
+ORD00385,CUST0120,Zoha Begum,60,Female,Kolkata,West Bengal,2026-03-24,P008,Home & Kitchen,Water Bottle,5,599,260,15,2995,449.25,2545.75,1245.75,UPI,Offline,Completed
+ORD00386,CUST0295,Zoha Fatima,69,Female,Bengaluru,Karnataka,2026-11-05,P004,Fashion,Jeans,4,1799,950,0,7196,0.0,7196.0,3396.0,Debit Card,Online,Completed
+ORD00387,CUST0874,Iqra Sultana,49,Female,Bengaluru,Karnataka,2026-07-04,P008,Home & Kitchen,Water Bottle,2,599,260,15,1198,179.7,1018.3,498.3,Cash,Offline,Completed
+ORD00388,CUST0816,Zoha Fatima,19,Female,Chennai,Tamil Nadu,2026-03-08,P008,Home & Kitchen,Water Bottle,2,599,260,10,1198,119.8,1078.2,558.2,Cash on Delivery,Online,Completed
+ORD00389,CUST0178,Hamza Khan,66,Male,Hyderabad,Telangana,2026-06-05,P004,Fashion,Jeans,2,1799,950,10,3598,359.8,3238.2,1338.2,Cash,Offline,Completed
+ORD00390,CUST0241,Summaiya Sultana,55,Female,Ahmedabad,Gujarat,2026-03-23,P004,Fashion,Jeans,5,1799,950,0,8995,0.0,8995.0,4245.0,Debit Card,Offline,Completed
+ORD00391,CUST0179,Aliza Tabassum,48,Female,Bengaluru,Karnataka,2026-03-03,P009,Sports,Football,1,999,500,15,999,149.85,849.15,349.15,Credit Card,Online,Completed
+ORD00392,CUST0576,Adil Hussain,39,Male,Bengaluru,Karnataka,2026-10-13,P004,Fashion,Jeans,4,1799,950,0,7196,0.0,7196.0,3396.0,UPI,Offline,Completed
+ORD00393,CUST0274,Zoha Fatima,69,Female,Chennai,Tamil Nadu,2026-08-23,P003,Fashion,T-Shirt,5,799,350,10,3995,399.5,3595.5,1845.5,Cash on Delivery,Online,Completed
+ORD00394,CUST0986,Summaiya Sultana,54,Female,Ahmedabad,Gujarat,2026-09-17,P002,Electronics,Headphones,1,2500,1400,10,2500,250.0,2250.0,850.0,UPI,Online,Completed
+ORD00395,CUST0108,Aliza Sultana,53,Female,Ahmedabad,Gujarat,2026-08-15,P003,Fashion,T-Shirt,1,799,350,15,799,119.85,0.0,0.0,Debit Card,Online,Returned
+ORD00396,CUST0781,Aliza Begum,48,Female,Bengaluru,Karnataka,2026-03-12,P009,Sports,Football,4,999,500,10,3996,399.6,3596.4,1596.4,Debit Card,Offline,Completed
+ORD00397,CUST0126,Summaiya Tabassum,19,Female,Jaipur,Rajasthan,2026-08-31,P004,Fashion,Jeans,4,1799,950,20,7196,1439.2,5756.8,1956.8,Credit Card,Online,Completed
+ORD00398,CUST0350,Adnaan Qureshi,58,Male,Hyderabad,Telangana,2026-11-19,P005,Groceries,Rice 5kg,5,450,330,0,2250,0.0,2250.0,600.0,Debit Card,Offline,Completed
+ORD00399,CUST0681,Amina Fatima,46,Female,Kolkata,West Bengal,2026-08-08,P004,Fashion,Jeans,2,1799,950,10,3598,359.8,3238.2,1338.2,Credit Card,Online,Completed
+ORD00400,CUST0424,Aiman Ali,44,Male,Mumbai,Maharashtra,2026-08-15,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,20,14000,2800.0,11200.0,2000.0,UPI,Offline,Completed
+ORD00401,CUST0150,Iqra Sultana,40,Female,Kolkata,West Bengal,2026-02-01,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Cash on Delivery,Online,Completed
+ORD00402,CUST0403,Aliza Sultana,38,Female,Mumbai,Maharashtra,2026-07-25,P001,Electronics,Smartphone,1,18000,13500,15,18000,2700.0,15300.0,1800.0,Cash,Offline,Completed
+ORD00403,CUST0908,Iqra Tabassum,34,Female,Ahmedabad,Gujarat,2026-05-24,P009,Sports,Football,3,999,500,10,2997,299.7,2697.3,1197.3,UPI,Offline,Completed
+ORD00404,CUST0922,Aiman Ali,36,Male,Mumbai,Maharashtra,2026-10-06,P009,Sports,Football,5,999,500,15,4995,749.25,4245.75,1745.75,Credit Card,Offline,Completed
+ORD00405,CUST0640,Sameer Qureshi,25,Male,Ahmedabad,Gujarat,2026-06-04,P010,Sports,Dumbbells,4,1499,850,10,5996,599.6,0.0,0.0,Credit Card,Offline,Returned
+ORD00406,CUST0087,Aiman Hussain,20,Male,Pune,Maharashtra,2026-04-20,P001,Electronics,Smartphone,2,18000,13500,5,36000,1800.0,34200.0,7200.0,Debit Card,Online,Completed
+ORD00407,CUST0096,Iqra Sultana,37,Female,Hyderabad,Telangana,2026-01-15,P009,Sports,Football,5,999,500,0,4995,0.0,4995.0,2495.0,UPI,Online,Completed
+ORD00408,CUST0912,Adil Khan,58,Male,Hyderabad,Telangana,2026-09-16,P009,Sports,Football,5,999,500,0,4995,0.0,4995.0,2495.0,Cash,Offline,Completed
+ORD00409,CUST0114,Hamza Hussain,44,Male,Mumbai,Maharashtra,2026-11-30,P001,Electronics,Smartphone,2,18000,13500,0,36000,0.0,36000.0,9000.0,UPI,Online,Completed
+ORD00410,CUST0964,Amina Tabassum,61,Female,Jaipur,Rajasthan,2026-05-01,P002,Electronics,Headphones,2,2500,1400,0,5000,0.0,5000.0,2200.0,Debit Card,Offline,Completed
+ORD00411,CUST0825,Amina Tabassum,58,Female,Ahmedabad,Gujarat,2026-06-03,P010,Sports,Dumbbells,5,1499,850,10,7495,749.5,0.0,0.0,Debit Card,Online,Returned
+ORD00412,CUST0292,Amina Tabassum,19,Female,Ahmedabad,Gujarat,2026-06-17,P010,Sports,Dumbbells,2,1499,850,10,2998,299.8,2698.2,998.2,UPI,Online,Completed
+ORD00413,CUST0529,Zoha Saleha,66,Female,Bengaluru,Karnataka,2026-08-06,P010,Sports,Dumbbells,2,1499,850,15,2998,449.7,2548.3,848.3,Credit Card,Online,Completed
+ORD00414,CUST0849,Aliza Begum,57,Female,Bengaluru,Karnataka,2026-04-20,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,0,3500,0.0,3500.0,1200.0,Cash on Delivery,Online,Completed
+ORD00415,CUST0457,Sameer Hussain,38,Male,Jaipur,Rajasthan,2026-10-27,P002,Electronics,Headphones,2,2500,1400,10,5000,500.0,4500.0,1700.0,Debit Card,Offline,Completed
+ORD00416,CUST0511,Hamza Ali,26,Male,Bengaluru,Karnataka,2026-03-15,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,10,14000,1400.0,0.0,0.0,Credit Card,Offline,Returned
+ORD00417,CUST0518,Adil Ali,19,Male,Pune,Maharashtra,2026-08-22,P003,Fashion,T-Shirt,4,799,350,10,3196,319.6,2876.4,1476.4,Credit Card,Online,Completed
+ORD00418,CUST0485,Sameer Uddin,46,Male,Ahmedabad,Gujarat,2026-02-26,P001,Electronics,Smartphone,1,18000,13500,15,18000,2700.0,15300.0,1800.0,Cash on Delivery,Online,Completed
+ORD00419,CUST0124,Iqra Fatima,47,Female,Chennai,Tamil Nadu,2026-06-06,P006,Groceries,Cooking Oil 1L,5,180,125,0,900,0.0,900.0,275.0,Debit Card,Online,Completed
+ORD00420,CUST0384,Zoha Fatima,47,Female,Kolkata,West Bengal,2026-01-25,P005,Groceries,Rice 5kg,3,450,330,5,1350,67.5,1282.5,292.5,Cash on Delivery,Online,Completed
+ORD00421,CUST0960,Iqra Begum,50,Female,Hyderabad,Telangana,2026-03-04,P005,Groceries,Rice 5kg,3,450,330,0,1350,0.0,1350.0,360.0,UPI,Offline,Completed
+ORD00422,CUST0561,Hafsa Fatima,34,Female,Chennai,Tamil Nadu,2026-06-22,P006,Groceries,Cooking Oil 1L,1,180,125,15,180,27.0,153.0,28.0,Cash,Offline,Completed
+ORD00423,CUST0801,Amina Sultana,61,Female,Bengaluru,Karnataka,2026-09-16,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,15,14000,2100.0,11900.0,2700.0,Credit Card,Online,Completed
+ORD00424,CUST0652,Aiman Hussain,18,Male,Mumbai,Maharashtra,2026-11-16,P008,Home & Kitchen,Water Bottle,4,599,260,10,2396,239.6,2156.4,1116.4,UPI,Offline,Completed
+ORD00425,CUST0681,Amina Fatima,46,Female,Kolkata,West Bengal,2026-08-15,P010,Sports,Dumbbells,4,1499,850,5,5996,299.8,0.0,0.0,UPI,Offline,Returned
+ORD00426,CUST0754,Aliza Begum,53,Female,Chennai,Tamil Nadu,2026-11-26,P005,Groceries,Rice 5kg,1,450,330,15,450,67.5,382.5,52.5,UPI,Offline,Completed
+ORD00427,CUST0573,Zoha Begum,38,Female,Jaipur,Rajasthan,2026-09-01,P002,Electronics,Headphones,1,2500,1400,20,2500,500.0,2000.0,600.0,Credit Card,Online,Completed
+ORD00428,CUST0515,Waseem Hussain,41,Male,Jaipur,Rajasthan,2026-04-16,P001,Electronics,Smartphone,1,18000,13500,10,18000,1800.0,16200.0,2700.0,Debit Card,Online,Completed
+ORD00429,CUST0252,Sameer Uddin,68,Male,Kolkata,West Bengal,2026-10-29,P010,Sports,Dumbbells,4,1499,850,0,5996,0.0,5996.0,2596.0,Cash,Offline,Completed
+ORD00430,CUST0047,Zoha Saleha,30,Female,Chennai,Tamil Nadu,2026-07-15,P008,Home & Kitchen,Water Bottle,1,599,260,0,599,0.0,599.0,339.0,Debit Card,Online,Completed
+ORD00431,CUST0264,Hafsa Begum,70,Female,Kolkata,West Bengal,2026-04-04,P002,Electronics,Headphones,1,2500,1400,20,2500,500.0,2000.0,600.0,Credit Card,Offline,Completed
+ORD00432,CUST0262,Iqra Sultana,24,Female,Ahmedabad,Gujarat,2026-11-11,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,UPI,Online,Completed
+ORD00433,CUST0985,Zoha Saleha,59,Female,Ahmedabad,Gujarat,2026-06-13,P006,Groceries,Cooking Oil 1L,2,180,125,0,360,0.0,360.0,110.0,UPI,Offline,Completed
+ORD00434,CUST0146,Hamza Qureshi,53,Male,Jaipur,Rajasthan,2026-04-14,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,0,10500,0.0,0.0,0.0,UPI,Online,Returned
+ORD00435,CUST0246,Hafsa Tabassum,23,Female,Jaipur,Rajasthan,2026-05-18,P010,Sports,Dumbbells,5,1499,850,0,7495,0.0,7495.0,3245.0,UPI,Offline,Completed
+ORD00436,CUST0063,Zoha Tabassum,57,Female,Jaipur,Rajasthan,2026-11-21,P006,Groceries,Cooking Oil 1L,4,180,125,10,720,72.0,648.0,148.0,Cash on Delivery,Online,Completed
+ORD00437,CUST0240,Waseem Hussain,42,Male,Bengaluru,Karnataka,2026-10-12,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,Credit Card,Online,Completed
+ORD00438,CUST0668,Adil Qureshi,41,Male,Hyderabad,Telangana,2026-07-11,P003,Fashion,T-Shirt,3,799,350,10,2397,239.7,2157.3,1107.3,Credit Card,Online,Completed
+ORD00439,CUST0554,Aliza Saleha,38,Female,Jaipur,Rajasthan,2026-01-01,P003,Fashion,T-Shirt,2,799,350,10,1598,159.8,1438.2,738.2,UPI,Offline,Completed
+ORD00440,CUST0833,Waseem Qureshi,56,Male,Chennai,Tamil Nadu,2026-09-04,P008,Home & Kitchen,Water Bottle,5,599,260,0,2995,0.0,0.0,0.0,UPI,Online,Cancelled
+ORD00441,CUST0280,Iqra Fatima,41,Female,Bengaluru,Karnataka,2026-10-27,P010,Sports,Dumbbells,3,1499,850,15,4497,674.55,3822.45,1272.45,Credit Card,Offline,Completed
+ORD00442,CUST0861,Summaiya Tabassum,65,Female,Jaipur,Rajasthan,2026-02-15,P009,Sports,Football,3,999,500,0,2997,0.0,2997.0,1497.0,Debit Card,Online,Completed
+ORD00443,CUST0405,Sameer Uddin,36,Male,Hyderabad,Telangana,2026-11-09,P002,Electronics,Headphones,1,2500,1400,10,2500,250.0,0.0,0.0,Credit Card,Offline,Cancelled
+ORD00444,CUST0517,Zoha Tabassum,18,Female,Ahmedabad,Gujarat,2026-05-06,P006,Groceries,Cooking Oil 1L,3,180,125,10,540,54.0,0.0,0.0,Debit Card,Offline,Cancelled
+ORD00445,CUST0679,Zoha Sultana,45,Female,Hyderabad,Telangana,2026-03-10,P006,Groceries,Cooking Oil 1L,3,180,125,0,540,0.0,0.0,0.0,UPI,Offline,Cancelled
+ORD00446,CUST0662,Summaiya Begum,29,Female,Bengaluru,Karnataka,2026-10-12,P001,Electronics,Smartphone,2,18000,13500,0,36000,0.0,36000.0,9000.0,Cash on Delivery,Online,Completed
+ORD00447,CUST0917,Aliza Tabassum,34,Female,Chennai,Tamil Nadu,2026-08-16,P008,Home & Kitchen,Water Bottle,4,599,260,10,2396,239.6,2156.4,1116.4,UPI,Online,Completed
+ORD00448,CUST0689,Aliza Tabassum,34,Female,Pune,Maharashtra,2026-04-01,P002,Electronics,Headphones,2,2500,1400,20,5000,1000.0,4000.0,1200.0,Cash,Offline,Completed
+ORD00449,CUST0860,Aliza Begum,49,Female,Mumbai,Maharashtra,2026-04-24,P001,Electronics,Smartphone,1,18000,13500,5,18000,900.0,0.0,0.0,UPI,Offline,Returned
+ORD00450,CUST0761,Waseem Qureshi,53,Male,Ahmedabad,Gujarat,2026-11-11,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,UPI,Online,Completed
+ORD00451,CUST0641,Adnaan Khan,51,Male,Mumbai,Maharashtra,2026-05-24,P005,Groceries,Rice 5kg,2,450,330,0,900,0.0,900.0,240.0,UPI,Offline,Completed
+ORD00452,CUST0505,Hamza Qureshi,31,Male,Kolkata,West Bengal,2026-05-23,P010,Sports,Dumbbells,2,1499,850,0,2998,0.0,0.0,0.0,UPI,Offline,Cancelled
+ORD00453,CUST0583,Aliza Fatima,57,Female,Ahmedabad,Gujarat,2026-10-29,P009,Sports,Football,4,999,500,0,3996,0.0,3996.0,1996.0,UPI,Online,Completed
+ORD00454,CUST0132,Aiman Uddin,37,Male,Hyderabad,Telangana,2026-04-09,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,Debit Card,Online,Completed
+ORD00455,CUST0869,Waseem Hussain,26,Male,Jaipur,Rajasthan,2026-11-25,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,0.0,0.0,Cash on Delivery,Online,Returned
+ORD00456,CUST0690,Waseem Qureshi,53,Male,Jaipur,Rajasthan,2026-09-23,P001,Electronics,Smartphone,2,18000,13500,5,36000,1800.0,0.0,0.0,UPI,Offline,Cancelled
+ORD00457,CUST0478,Hamza Ali,29,Male,Mumbai,Maharashtra,2026-05-23,P008,Home & Kitchen,Water Bottle,3,599,260,10,1797,179.7,1617.3,837.3,UPI,Online,Completed
+ORD00458,CUST0941,Summaiya Fatima,53,Female,Jaipur,Rajasthan,2026-02-11,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,5,17500,875.0,16625.0,5125.0,Debit Card,Online,Completed
+ORD00459,CUST0902,Zoha Fatima,29,Female,Chennai,Tamil Nadu,2026-05-08,P010,Sports,Dumbbells,1,1499,850,20,1499,299.8,1199.2,349.2,UPI,Offline,Completed
+ORD00460,CUST0202,Zoha Fatima,63,Female,Jaipur,Rajasthan,2026-09-03,P003,Fashion,T-Shirt,3,799,350,0,2397,0.0,2397.0,1347.0,UPI,Online,Completed
+ORD00461,CUST0443,Waseem Uddin,39,Male,Ahmedabad,Gujarat,2026-06-24,P001,Electronics,Smartphone,2,18000,13500,15,36000,5400.0,30600.0,3600.0,Credit Card,Offline,Completed
+ORD00462,CUST0853,Zoha Sultana,60,Female,Chennai,Tamil Nadu,2026-02-18,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,Cash on Delivery,Online,Completed
+ORD00463,CUST0641,Adnaan Khan,51,Male,Mumbai,Maharashtra,2026-06-10,P008,Home & Kitchen,Water Bottle,5,599,260,0,2995,0.0,0.0,0.0,Cash on Delivery,Online,Cancelled
+ORD00464,CUST0912,Adil Khan,58,Male,Hyderabad,Telangana,2026-11-09,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,Debit Card,Online,Completed
+ORD00465,CUST0642,Aiman Ali,42,Male,Bengaluru,Karnataka,2026-07-15,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,0,3500,0.0,3500.0,1200.0,Debit Card,Online,Completed
+ORD00466,CUST0412,Waseem Qureshi,34,Male,Bengaluru,Karnataka,2026-07-16,P002,Electronics,Headphones,2,2500,1400,0,5000,0.0,5000.0,2200.0,Cash on Delivery,Online,Completed
+ORD00467,CUST0476,Hamza Qureshi,42,Male,Kolkata,West Bengal,2026-09-22,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,10,17500,1750.0,15750.0,4250.0,Cash on Delivery,Online,Completed
+ORD00468,CUST0337,Adnaan Khan,33,Male,Kolkata,West Bengal,2026-10-21,P010,Sports,Dumbbells,2,1499,850,0,2998,0.0,2998.0,1298.0,Credit Card,Online,Completed
+ORD00469,CUST0130,Adil Hussain,62,Male,Jaipur,Rajasthan,2026-05-05,P009,Sports,Football,3,999,500,5,2997,149.85,2847.15,1347.15,Credit Card,Offline,Completed
+ORD00470,CUST0141,Waseem Ali,33,Male,Jaipur,Rajasthan,2026-10-26,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Debit Card,Offline,Completed
+ORD00471,CUST0907,Iqra Saleha,20,Female,Chennai,Tamil Nadu,2026-07-08,P009,Sports,Football,2,999,500,0,1998,0.0,1998.0,998.0,Debit Card,Offline,Completed
+ORD00472,CUST0994,Amina Tabassum,70,Female,Mumbai,Maharashtra,2026-06-26,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Cash on Delivery,Online,Completed
+ORD00473,CUST0201,Adil Qureshi,67,Male,Chennai,Tamil Nadu,2026-11-04,P004,Fashion,Jeans,2,1799,950,10,3598,359.8,3238.2,1338.2,Cash,Offline,Completed
+ORD00474,CUST0710,Sameer Hussain,52,Male,Pune,Maharashtra,2026-06-18,P006,Groceries,Cooking Oil 1L,5,180,125,10,900,90.0,810.0,185.0,Cash,Offline,Completed
+ORD00475,CUST0167,Sameer Hussain,53,Male,Bengaluru,Karnataka,2026-01-02,P002,Electronics,Headphones,2,2500,1400,15,5000,750.0,0.0,0.0,Credit Card,Offline,Returned
+ORD00476,CUST0655,Hafsa Fatima,67,Female,Mumbai,Maharashtra,2026-07-12,P004,Fashion,Jeans,2,1799,950,5,3598,179.9,3418.1,1518.1,Debit Card,Offline,Completed
+ORD00477,CUST0211,Adnaan Hussain,19,Male,Pune,Maharashtra,2026-07-03,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,15,7000,1050.0,5950.0,1350.0,UPI,Online,Completed
+ORD00478,CUST0031,Hafsa Sultana,56,Female,Hyderabad,Telangana,2026-01-16,P009,Sports,Football,1,999,500,0,999,0.0,999.0,499.0,UPI,Offline,Completed
+ORD00479,CUST0204,Adil Khan,24,Male,Kolkata,West Bengal,2026-10-11,P004,Fashion,Jeans,3,1799,950,0,5397,0.0,0.0,0.0,Debit Card,Online,Returned
+ORD00480,CUST0252,Sameer Uddin,68,Male,Kolkata,West Bengal,2026-03-12,P003,Fashion,T-Shirt,2,799,350,0,1598,0.0,1598.0,898.0,UPI,Online,Completed
+ORD00481,CUST0389,Sameer Qureshi,25,Male,Hyderabad,Telangana,2026-07-10,P002,Electronics,Headphones,2,2500,1400,15,5000,750.0,4250.0,1450.0,Debit Card,Online,Completed
+ORD00482,CUST0677,Amina Fatima,65,Female,Jaipur,Rajasthan,2026-03-02,P003,Fashion,T-Shirt,5,799,350,20,3995,799.0,0.0,0.0,UPI,Offline,Cancelled
+ORD00483,CUST0148,Waseem Ali,43,Male,Chennai,Tamil Nadu,2026-11-03,P003,Fashion,T-Shirt,2,799,350,0,1598,0.0,1598.0,898.0,Debit Card,Offline,Completed
+ORD00484,CUST0440,Amina Begum,30,Female,Chennai,Tamil Nadu,2026-06-17,P004,Fashion,Jeans,1,1799,950,10,1799,179.9,1619.1,669.1,Credit Card,Offline,Completed
+ORD00485,CUST0254,Zoha Saleha,51,Female,Ahmedabad,Gujarat,2026-02-11,P001,Electronics,Smartphone,2,18000,13500,15,36000,5400.0,30600.0,3600.0,Credit Card,Offline,Completed
+ORD00486,CUST0804,Summaiya Fatima,47,Female,Pune,Maharashtra,2026-09-23,P008,Home & Kitchen,Water Bottle,5,599,260,0,2995,0.0,2995.0,1695.0,Cash,Offline,Completed
+ORD00487,CUST0476,Hamza Qureshi,42,Male,Kolkata,West Bengal,2026-08-31,P003,Fashion,T-Shirt,3,799,350,10,2397,239.7,2157.3,1107.3,Cash,Offline,Completed
+ORD00488,CUST0275,Aliza Sultana,56,Female,Hyderabad,Telangana,2026-04-23,P010,Sports,Dumbbells,4,1499,850,10,5996,599.6,5396.4,1996.4,Credit Card,Online,Completed
+ORD00489,CUST0917,Aliza Tabassum,34,Female,Chennai,Tamil Nadu,2026-07-13,P004,Fashion,Jeans,4,1799,950,15,7196,1079.4,6116.6,2316.6,Cash,Offline,Completed
+ORD00490,CUST0586,Hamza Hussain,25,Male,Kolkata,West Bengal,2026-08-16,P003,Fashion,T-Shirt,3,799,350,0,2397,0.0,2397.0,1347.0,Debit Card,Online,Completed
+ORD00491,CUST0532,Hamza Uddin,21,Male,Kolkata,West Bengal,2026-08-19,P006,Groceries,Cooking Oil 1L,2,180,125,10,360,36.0,324.0,74.0,Cash,Offline,Completed
+ORD00492,CUST0479,Aliza Saleha,18,Female,Chennai,Tamil Nadu,2026-01-13,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,5,14000,700.0,13300.0,4100.0,Cash,Offline,Completed
+ORD00493,CUST0184,Aliza Tabassum,23,Female,Jaipur,Rajasthan,2026-09-14,P008,Home & Kitchen,Water Bottle,2,599,260,0,1198,0.0,1198.0,678.0,Debit Card,Online,Completed
+ORD00494,CUST0526,Amina Fatima,51,Female,Mumbai,Maharashtra,2026-02-06,P009,Sports,Football,1,999,500,10,999,99.9,0.0,0.0,UPI,Online,Returned
+ORD00495,CUST0369,Waseem Hussain,20,Male,Jaipur,Rajasthan,2026-05-21,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Debit Card,Offline,Completed
+ORD00496,CUST0196,Adil Khan,22,Male,Bengaluru,Karnataka,2026-06-03,P010,Sports,Dumbbells,2,1499,850,20,2998,599.6,2398.4,698.4,UPI,Offline,Completed
+ORD00497,CUST0289,Zoha Tabassum,65,Female,Jaipur,Rajasthan,2026-09-20,P006,Groceries,Cooking Oil 1L,4,180,125,15,720,108.0,612.0,112.0,Cash on Delivery,Online,Completed
+ORD00498,CUST0780,Hamza Uddin,41,Male,Chennai,Tamil Nadu,2026-04-30,P003,Fashion,T-Shirt,4,799,350,0,3196,0.0,3196.0,1796.0,Cash on Delivery,Online,Completed
+ORD00499,CUST0529,Zoha Saleha,66,Female,Bengaluru,Karnataka,2026-02-13,P010,Sports,Dumbbells,5,1499,850,10,7495,749.5,6745.5,2495.5,Debit Card,Offline,Completed
+ORD00500,CUST0321,Hamza Qureshi,19,Male,Kolkata,West Bengal,2026-08-19,P004,Fashion,Jeans,4,1799,950,10,7196,719.6,6476.4,2676.4,Cash on Delivery,Online,Completed
+ORD00501,CUST0874,Iqra Sultana,49,Female,Bengaluru,Karnataka,2026-01-05,P009,Sports,Football,1,999,500,5,999,49.95,949.05,449.05,Debit Card,Online,Completed
+ORD00502,CUST0512,Hafsa Sultana,51,Female,Hyderabad,Telangana,2026-06-16,P006,Groceries,Cooking Oil 1L,3,180,125,0,540,0.0,540.0,165.0,Debit Card,Offline,Completed
+ORD00503,CUST0602,Summaiya Fatima,46,Female,Mumbai,Maharashtra,2026-07-15,P001,Electronics,Smartphone,1,18000,13500,15,18000,2700.0,15300.0,1800.0,Cash,Offline,Completed
+ORD00504,CUST0210,Hafsa Tabassum,24,Female,Ahmedabad,Gujarat,2026-10-19,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,10,3500,350.0,3150.0,850.0,Debit Card,Online,Completed
+ORD00505,CUST0986,Summaiya Sultana,54,Female,Ahmedabad,Gujarat,2026-11-05,P008,Home & Kitchen,Water Bottle,3,599,260,0,1797,0.0,1797.0,1017.0,UPI,Online,Completed
+ORD00506,CUST0501,Hamza Uddin,33,Male,Jaipur,Rajasthan,2026-04-16,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,0.0,0.0,Debit Card,Offline,Returned
+ORD00507,CUST0239,Waseem Uddin,49,Male,Pune,Maharashtra,2026-06-17,P005,Groceries,Rice 5kg,5,450,330,0,2250,0.0,2250.0,600.0,Credit Card,Online,Completed
+ORD00508,CUST0881,Amina Sultana,30,Female,Chennai,Tamil Nadu,2026-02-05,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,0,14000,0.0,14000.0,4800.0,Cash,Offline,Completed
+ORD00509,CUST0399,Summaiya Begum,62,Female,Mumbai,Maharashtra,2026-11-06,P004,Fashion,Jeans,2,1799,950,15,3598,539.7,3058.3,1158.3,Credit Card,Offline,Completed
+ORD00510,CUST0589,Adil Qureshi,29,Male,Ahmedabad,Gujarat,2026-04-14,P005,Groceries,Rice 5kg,5,450,330,0,2250,0.0,2250.0,600.0,Debit Card,Offline,Completed
+ORD00511,CUST0008,Sameer Ali,23,Male,Mumbai,Maharashtra,2026-10-19,P003,Fashion,T-Shirt,4,799,350,0,3196,0.0,3196.0,1796.0,Debit Card,Online,Completed
+ORD00512,CUST0901,Aliza Tabassum,49,Female,Pune,Maharashtra,2026-11-27,P008,Home & Kitchen,Water Bottle,4,599,260,5,2396,119.8,2276.2,1236.2,Debit Card,Online,Completed
+ORD00513,CUST0903,Adil Hussain,52,Male,Ahmedabad,Gujarat,2026-11-10,P008,Home & Kitchen,Water Bottle,3,599,260,10,1797,179.7,1617.3,837.3,Cash,Offline,Completed
+ORD00514,CUST0844,Iqra Sultana,64,Female,Pune,Maharashtra,2026-07-16,P003,Fashion,T-Shirt,4,799,350,0,3196,0.0,0.0,0.0,Cash,Offline,Returned
+ORD00515,CUST0933,Aiman Uddin,64,Male,Chennai,Tamil Nadu,2026-03-22,P003,Fashion,T-Shirt,5,799,350,0,3995,0.0,3995.0,2245.0,Credit Card,Online,Completed
+ORD00516,CUST0281,Amina Fatima,21,Female,Mumbai,Maharashtra,2026-07-30,P009,Sports,Football,3,999,500,10,2997,299.7,2697.3,1197.3,Cash on Delivery,Online,Completed
+ORD00517,CUST0781,Aliza Begum,48,Female,Bengaluru,Karnataka,2026-07-29,P009,Sports,Football,1,999,500,20,999,199.8,799.2,299.2,Debit Card,Online,Completed
+ORD00518,CUST0462,Amina Tabassum,41,Female,Pune,Maharashtra,2026-11-24,P003,Fashion,T-Shirt,3,799,350,0,2397,0.0,2397.0,1347.0,UPI,Online,Completed
+ORD00519,CUST0712,Sameer Hussain,69,Male,Kolkata,West Bengal,2026-01-20,P008,Home & Kitchen,Water Bottle,4,599,260,0,2396,0.0,2396.0,1356.0,Cash on Delivery,Online,Completed
+ORD00520,CUST0011,Adil Ali,54,Male,Kolkata,West Bengal,2026-08-25,P005,Groceries,Rice 5kg,1,450,330,10,450,45.0,405.0,75.0,Cash,Offline,Completed
+ORD00521,CUST0070,Aliza Saleha,31,Female,Kolkata,West Bengal,2026-03-24,P002,Electronics,Headphones,1,2500,1400,10,2500,250.0,2250.0,850.0,Debit Card,Offline,Completed
+ORD00522,CUST0175,Adnaan Ali,35,Male,Ahmedabad,Gujarat,2026-02-09,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Credit Card,Offline,Completed
+ORD00523,CUST0688,Hafsa Tabassum,40,Female,Chennai,Tamil Nadu,2026-09-30,P001,Electronics,Smartphone,2,18000,13500,0,36000,0.0,36000.0,9000.0,UPI,Online,Completed
+ORD00524,CUST0222,Amina Fatima,60,Female,Hyderabad,Telangana,2026-06-07,P008,Home & Kitchen,Water Bottle,1,599,260,15,599,89.85,509.15,249.15,Cash on Delivery,Online,Completed
+ORD00525,CUST0455,Sameer Khan,70,Male,Ahmedabad,Gujarat,2026-07-11,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Credit Card,Online,Completed
+ORD00526,CUST0931,Sameer Khan,66,Male,Hyderabad,Telangana,2026-04-09,P004,Fashion,Jeans,2,1799,950,0,3598,0.0,3598.0,1698.0,Debit Card,Online,Completed
+ORD00527,CUST0697,Adnaan Uddin,54,Male,Bengaluru,Karnataka,2026-01-23,P002,Electronics,Headphones,1,2500,1400,20,2500,500.0,2000.0,600.0,Credit Card,Online,Completed
+ORD00528,CUST0426,Hamza Uddin,28,Male,Jaipur,Rajasthan,2026-10-05,P009,Sports,Football,1,999,500,15,999,149.85,849.15,349.15,Credit Card,Online,Completed
+ORD00529,CUST0405,Sameer Uddin,36,Male,Hyderabad,Telangana,2026-01-08,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,0,3500,0.0,3500.0,1200.0,Credit Card,Offline,Completed
+ORD00530,CUST0412,Waseem Qureshi,34,Male,Bengaluru,Karnataka,2026-11-29,P006,Groceries,Cooking Oil 1L,1,180,125,5,180,9.0,171.0,46.0,Debit Card,Online,Completed
+ORD00531,CUST0639,Hamza Qureshi,59,Male,Pune,Maharashtra,2026-02-22,P006,Groceries,Cooking Oil 1L,1,180,125,0,180,0.0,180.0,55.0,Cash,Offline,Completed
+ORD00532,CUST0730,Hafsa Tabassum,46,Female,Kolkata,West Bengal,2026-03-10,P009,Sports,Football,5,999,500,0,4995,0.0,0.0,0.0,Cash,Offline,Cancelled
+ORD00533,CUST0341,Iqra Sultana,23,Female,Hyderabad,Telangana,2026-01-10,P003,Fashion,T-Shirt,3,799,350,20,2397,479.4,1917.6,867.6,Debit Card,Online,Completed
+ORD00534,CUST0624,Amina Saleha,59,Female,Ahmedabad,Gujarat,2026-04-30,P010,Sports,Dumbbells,4,1499,850,5,5996,299.8,5696.2,2296.2,UPI,Online,Completed
+ORD00535,CUST0022,Amina Sultana,55,Female,Ahmedabad,Gujarat,2026-01-31,P010,Sports,Dumbbells,1,1499,850,0,1499,0.0,1499.0,649.0,UPI,Online,Completed
+ORD00536,CUST0141,Waseem Ali,33,Male,Jaipur,Rajasthan,2026-05-02,P006,Groceries,Cooking Oil 1L,4,180,125,0,720,0.0,720.0,220.0,UPI,Online,Completed
+ORD00537,CUST0946,Waseem Khan,52,Male,Pune,Maharashtra,2026-11-26,P010,Sports,Dumbbells,4,1499,850,10,5996,599.6,5396.4,1996.4,Debit Card,Offline,Completed
+ORD00538,CUST0806,Adil Uddin,51,Male,Ahmedabad,Gujarat,2026-06-19,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,Credit Card,Online,Completed
+ORD00539,CUST0351,Summaiya Fatima,40,Female,Hyderabad,Telangana,2026-11-08,P004,Fashion,Jeans,2,1799,950,10,3598,359.8,0.0,0.0,Credit Card,Online,Returned
+ORD00540,CUST0894,Hafsa Sultana,32,Female,Jaipur,Rajasthan,2026-09-09,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,0,17500,0.0,17500.0,6000.0,UPI,Online,Completed
+ORD00541,CUST0072,Hamza Qureshi,20,Male,Pune,Maharashtra,2026-02-16,P004,Fashion,Jeans,1,1799,950,10,1799,179.9,1619.1,669.1,Credit Card,Online,Completed
+ORD00542,CUST0178,Hamza Khan,66,Male,Hyderabad,Telangana,2026-08-07,P010,Sports,Dumbbells,5,1499,850,15,7495,1124.25,0.0,0.0,UPI,Online,Returned
+ORD00543,CUST0743,Amina Fatima,33,Female,Pune,Maharashtra,2026-11-07,P008,Home & Kitchen,Water Bottle,3,599,260,0,1797,0.0,1797.0,1017.0,Credit Card,Offline,Completed
+ORD00544,CUST0255,Hamza Uddin,46,Male,Jaipur,Rajasthan,2026-09-04,P005,Groceries,Rice 5kg,3,450,330,10,1350,135.0,0.0,0.0,Debit Card,Online,Cancelled
+ORD00545,CUST0082,Adnaan Uddin,32,Male,Jaipur,Rajasthan,2026-03-21,P006,Groceries,Cooking Oil 1L,4,180,125,5,720,36.0,684.0,184.0,Cash,Offline,Completed
+ORD00546,CUST0840,Iqra Tabassum,70,Female,Mumbai,Maharashtra,2026-11-01,P008,Home & Kitchen,Water Bottle,1,599,260,10,599,59.9,539.1,279.1,Debit Card,Online,Completed
+ORD00547,CUST0551,Sameer Ali,43,Male,Hyderabad,Telangana,2026-08-21,P003,Fashion,T-Shirt,5,799,350,10,3995,399.5,3595.5,1845.5,Debit Card,Offline,Completed
+ORD00548,CUST0291,Adil Khan,22,Male,Kolkata,West Bengal,2026-04-11,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,10,17500,1750.0,15750.0,4250.0,Cash on Delivery,Online,Completed
+ORD00549,CUST0159,Summaiya Saleha,34,Female,Hyderabad,Telangana,2026-07-27,P004,Fashion,Jeans,1,1799,950,0,1799,0.0,1799.0,849.0,Cash,Offline,Completed
+ORD00550,CUST0948,Adil Ali,47,Male,Bengaluru,Karnataka,2026-11-25,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,20,14000,2800.0,11200.0,2000.0,Debit Card,Offline,Completed
+ORD00551,CUST0603,Sameer Hussain,63,Male,Kolkata,West Bengal,2026-10-17,P002,Electronics,Headphones,2,2500,1400,15,5000,750.0,0.0,0.0,Cash on Delivery,Online,Cancelled
+ORD00552,CUST0167,Sameer Hussain,53,Male,Bengaluru,Karnataka,2026-11-22,P004,Fashion,Jeans,4,1799,950,20,7196,1439.2,5756.8,1956.8,Cash,Offline,Completed
+ORD00553,CUST0706,Summaiya Sultana,42,Female,Kolkata,West Bengal,2026-09-02,P006,Groceries,Cooking Oil 1L,1,180,125,10,180,18.0,0.0,0.0,Credit Card,Online,Returned
+ORD00554,CUST0036,Hafsa Sultana,63,Female,Chennai,Tamil Nadu,2026-03-17,P006,Groceries,Cooking Oil 1L,1,180,125,10,180,18.0,162.0,37.0,Cash,Offline,Completed
+ORD00555,CUST0261,Aliza Sultana,42,Female,Kolkata,West Bengal,2026-03-01,P004,Fashion,Jeans,5,1799,950,10,8995,899.5,8095.5,3345.5,UPI,Online,Completed
+ORD00556,CUST0790,Summaiya Sultana,55,Female,Ahmedabad,Gujarat,2026-08-05,P002,Electronics,Headphones,2,2500,1400,5,5000,250.0,4750.0,1950.0,Credit Card,Online,Completed
+ORD00557,CUST0170,Amina Begum,61,Female,Mumbai,Maharashtra,2026-07-30,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,10,10500,1050.0,9450.0,2550.0,Debit Card,Offline,Completed
+ORD00558,CUST0771,Amina Tabassum,26,Female,Chennai,Tamil Nadu,2026-05-18,P002,Electronics,Headphones,1,2500,1400,10,2500,250.0,2250.0,850.0,Credit Card,Offline,Completed
+ORD00559,CUST0767,Aiman Qureshi,57,Male,Bengaluru,Karnataka,2026-01-01,P004,Fashion,Jeans,4,1799,950,10,7196,719.6,6476.4,2676.4,Cash on Delivery,Online,Completed
+ORD00560,CUST0100,Zoha Saleha,32,Female,Pune,Maharashtra,2026-04-01,P002,Electronics,Headphones,2,2500,1400,10,5000,500.0,4500.0,1700.0,Credit Card,Offline,Completed
+ORD00561,CUST0384,Zoha Fatima,47,Female,Kolkata,West Bengal,2026-10-18,P003,Fashion,T-Shirt,2,799,350,0,1598,0.0,1598.0,898.0,Cash on Delivery,Online,Completed
+ORD00562,CUST0834,Aiman Khan,40,Male,Chennai,Tamil Nadu,2026-07-29,P004,Fashion,Jeans,2,1799,950,0,3598,0.0,3598.0,1698.0,Debit Card,Online,Completed
+ORD00563,CUST0452,Summaiya Saleha,39,Female,Mumbai,Maharashtra,2026-07-13,P010,Sports,Dumbbells,1,1499,850,15,1499,224.85,1274.15,424.15,UPI,Offline,Completed
+ORD00564,CUST0128,Waseem Hussain,19,Male,Chennai,Tamil Nadu,2026-02-21,P005,Groceries,Rice 5kg,1,450,330,0,450,0.0,450.0,120.0,Cash,Offline,Completed
+ORD00565,CUST0010,Zoha Begum,42,Female,Mumbai,Maharashtra,2026-04-19,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,UPI,Online,Completed
+ORD00566,CUST0535,Iqra Saleha,53,Female,Kolkata,West Bengal,2026-08-31,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,0.0,0.0,Cash,Offline,Cancelled
+ORD00567,CUST0776,Hafsa Sultana,29,Female,Hyderabad,Telangana,2026-05-03,P006,Groceries,Cooking Oil 1L,5,180,125,5,900,45.0,855.0,230.0,Debit Card,Offline,Completed
+ORD00568,CUST0964,Amina Tabassum,61,Female,Jaipur,Rajasthan,2026-02-21,P006,Groceries,Cooking Oil 1L,4,180,125,5,720,36.0,684.0,184.0,Debit Card,Offline,Completed
+ORD00569,CUST0004,Adil Khan,53,Male,Hyderabad,Telangana,2026-11-05,P008,Home & Kitchen,Water Bottle,4,599,260,10,2396,239.6,0.0,0.0,UPI,Online,Returned
+ORD00570,CUST0126,Summaiya Tabassum,19,Female,Jaipur,Rajasthan,2026-08-20,P009,Sports,Football,3,999,500,20,2997,599.4,2397.6,897.6,Debit Card,Online,Completed
+ORD00571,CUST0634,Hafsa Tabassum,26,Female,Mumbai,Maharashtra,2026-11-21,P008,Home & Kitchen,Water Bottle,5,599,260,5,2995,149.75,2845.25,1545.25,UPI,Offline,Completed
+ORD00572,CUST0369,Waseem Hussain,20,Male,Jaipur,Rajasthan,2026-11-10,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,Cash,Offline,Completed
+ORD00573,CUST0814,Iqra Begum,42,Female,Jaipur,Rajasthan,2026-07-17,P002,Electronics,Headphones,2,2500,1400,5,5000,250.0,0.0,0.0,UPI,Offline,Returned
+ORD00574,CUST0301,Sameer Ali,29,Male,Chennai,Tamil Nadu,2026-09-12,P010,Sports,Dumbbells,2,1499,850,10,2998,299.8,2698.2,998.2,Credit Card,Online,Completed
+ORD00575,CUST0816,Zoha Fatima,19,Female,Chennai,Tamil Nadu,2026-08-17,P002,Electronics,Headphones,2,2500,1400,15,5000,750.0,0.0,0.0,Credit Card,Offline,Cancelled
+ORD00576,CUST0978,Amina Saleha,67,Female,Hyderabad,Telangana,2026-02-15,P002,Electronics,Headphones,2,2500,1400,10,5000,500.0,4500.0,1700.0,Credit Card,Online,Completed
+ORD00577,CUST0109,Hafsa Begum,34,Female,Jaipur,Rajasthan,2026-04-23,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,0,3500,0.0,0.0,0.0,Debit Card,Offline,Returned
+ORD00578,CUST0737,Aiman Uddin,34,Male,Kolkata,West Bengal,2026-02-16,P005,Groceries,Rice 5kg,4,450,330,20,1800,360.0,1440.0,120.0,Cash on Delivery,Online,Completed
+ORD00579,CUST0815,Waseem Khan,64,Male,Chennai,Tamil Nadu,2026-07-13,P006,Groceries,Cooking Oil 1L,2,180,125,15,360,54.0,306.0,56.0,Debit Card,Online,Completed
+ORD00580,CUST0933,Aiman Uddin,64,Male,Chennai,Tamil Nadu,2026-05-13,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,20,17500,3500.0,14000.0,2500.0,Credit Card,Online,Completed
+ORD00581,CUST0119,Adnaan Hussain,45,Male,Pune,Maharashtra,2026-10-21,P005,Groceries,Rice 5kg,1,450,330,0,450,0.0,450.0,120.0,UPI,Online,Completed
+ORD00582,CUST0377,Amina Begum,57,Female,Chennai,Tamil Nadu,2026-02-01,P003,Fashion,T-Shirt,3,799,350,20,2397,479.4,1917.6,867.6,Debit Card,Online,Completed
+ORD00583,CUST0605,Sameer Uddin,52,Male,Kolkata,West Bengal,2026-03-06,P009,Sports,Football,2,999,500,15,1998,299.7,0.0,0.0,Debit Card,Offline,Cancelled
+ORD00584,CUST0533,Adnaan Hussain,39,Male,Mumbai,Maharashtra,2026-03-16,P010,Sports,Dumbbells,5,1499,850,0,7495,0.0,7495.0,3245.0,Debit Card,Offline,Completed
+ORD00585,CUST0836,Hafsa Begum,33,Female,Kolkata,West Bengal,2026-01-18,P005,Groceries,Rice 5kg,2,450,330,5,900,45.0,855.0,195.0,Credit Card,Offline,Completed
+ORD00586,CUST0614,Aliza Tabassum,64,Female,Mumbai,Maharashtra,2026-11-20,P006,Groceries,Cooking Oil 1L,3,180,125,10,540,54.0,486.0,111.0,Cash,Offline,Completed
+ORD00587,CUST0849,Aliza Begum,57,Female,Bengaluru,Karnataka,2026-03-20,P004,Fashion,Jeans,4,1799,950,0,7196,0.0,0.0,0.0,Debit Card,Online,Cancelled
+ORD00588,CUST0848,Sameer Uddin,55,Male,Ahmedabad,Gujarat,2026-07-20,P004,Fashion,Jeans,2,1799,950,10,3598,359.8,3238.2,1338.2,Cash on Delivery,Online,Completed
+ORD00589,CUST0307,Aiman Qureshi,20,Male,Jaipur,Rajasthan,2026-07-20,P003,Fashion,T-Shirt,1,799,350,10,799,79.9,719.1,369.1,Debit Card,Offline,Completed
+ORD00590,CUST0401,Hafsa Fatima,38,Female,Bengaluru,Karnataka,2026-03-09,P002,Electronics,Headphones,2,2500,1400,0,5000,0.0,0.0,0.0,UPI,Offline,Returned
+ORD00591,CUST0332,Adil Hussain,21,Male,Pune,Maharashtra,2026-10-23,P010,Sports,Dumbbells,1,1499,850,15,1499,224.85,1274.15,424.15,Credit Card,Offline,Completed
+ORD00592,CUST0141,Waseem Ali,33,Male,Jaipur,Rajasthan,2026-11-30,P008,Home & Kitchen,Water Bottle,4,599,260,0,2396,0.0,2396.0,1356.0,Credit Card,Online,Completed
+ORD00593,CUST0010,Zoha Begum,42,Female,Mumbai,Maharashtra,2026-08-07,P006,Groceries,Cooking Oil 1L,5,180,125,0,900,0.0,900.0,275.0,Cash on Delivery,Online,Completed
+ORD00594,CUST0696,Hafsa Tabassum,25,Female,Kolkata,West Bengal,2026-03-02,P003,Fashion,T-Shirt,1,799,350,0,799,0.0,0.0,0.0,UPI,Online,Cancelled
+ORD00595,CUST0528,Waseem Ali,29,Male,Hyderabad,Telangana,2026-01-18,P006,Groceries,Cooking Oil 1L,5,180,125,5,900,45.0,855.0,230.0,Credit Card,Offline,Completed
+ORD00596,CUST0122,Adnaan Khan,23,Male,Hyderabad,Telangana,2026-02-15,P004,Fashion,Jeans,4,1799,950,5,7196,359.8,6836.2,3036.2,Cash on Delivery,Online,Completed
+ORD00597,CUST0797,Iqra Begum,55,Female,Hyderabad,Telangana,2026-03-03,P008,Home & Kitchen,Water Bottle,4,599,260,0,2396,0.0,2396.0,1356.0,UPI,Offline,Completed
+ORD00598,CUST0120,Zoha Begum,60,Female,Kolkata,West Bengal,2026-10-28,P002,Electronics,Headphones,1,2500,1400,5,2500,125.0,2375.0,975.0,UPI,Online,Completed
+ORD00599,CUST0587,Aiman Uddin,41,Male,Bengaluru,Karnataka,2026-09-05,P010,Sports,Dumbbells,4,1499,850,0,5996,0.0,5996.0,2596.0,Cash on Delivery,Online,Completed
+ORD00600,CUST0661,Waseem Uddin,20,Male,Chennai,Tamil Nadu,2026-07-27,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,10,10500,1050.0,9450.0,2550.0,Credit Card,Online,Completed
+ORD00601,CUST0833,Waseem Qureshi,56,Male,Chennai,Tamil Nadu,2026-09-23,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,UPI,Offline,Completed
+ORD00602,CUST0858,Summaiya Tabassum,53,Female,Chennai,Tamil Nadu,2026-03-02,P010,Sports,Dumbbells,5,1499,850,10,7495,749.5,6745.5,2495.5,Credit Card,Online,Completed
+ORD00603,CUST0186,Aliza Tabassum,44,Female,Jaipur,Rajasthan,2026-01-21,P010,Sports,Dumbbells,2,1499,850,0,2998,0.0,2998.0,1298.0,UPI,Offline,Completed
+ORD00604,CUST0132,Aiman Uddin,37,Male,Hyderabad,Telangana,2026-02-13,P010,Sports,Dumbbells,2,1499,850,10,2998,299.8,2698.2,998.2,UPI,Offline,Completed
+ORD00605,CUST0128,Waseem Hussain,19,Male,Chennai,Tamil Nadu,2026-05-08,P009,Sports,Football,3,999,500,5,2997,149.85,2847.15,1347.15,UPI,Offline,Completed
+ORD00606,CUST0308,Aiman Ali,59,Male,Mumbai,Maharashtra,2026-09-25,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,Debit Card,Offline,Completed
+ORD00607,CUST0933,Aiman Uddin,64,Male,Chennai,Tamil Nadu,2026-05-02,P006,Groceries,Cooking Oil 1L,5,180,125,10,900,90.0,810.0,185.0,UPI,Online,Completed
+ORD00608,CUST0038,Zoha Saleha,22,Female,Chennai,Tamil Nadu,2026-10-30,P004,Fashion,Jeans,2,1799,950,0,3598,0.0,3598.0,1698.0,Credit Card,Online,Completed
+ORD00609,CUST0368,Waseem Qureshi,50,Male,Kolkata,West Bengal,2026-07-15,P005,Groceries,Rice 5kg,2,450,330,10,900,90.0,810.0,150.0,Debit Card,Offline,Completed
+ORD00610,CUST0666,Sameer Hussain,43,Male,Hyderabad,Telangana,2026-10-02,P003,Fashion,T-Shirt,4,799,350,5,3196,159.8,0.0,0.0,Credit Card,Offline,Returned
+ORD00611,CUST0209,Aliza Tabassum,33,Female,Mumbai,Maharashtra,2026-10-16,P002,Electronics,Headphones,2,2500,1400,20,5000,1000.0,4000.0,1200.0,Debit Card,Online,Completed
+ORD00612,CUST0674,Amina Fatima,31,Female,Mumbai,Maharashtra,2026-07-14,P009,Sports,Football,5,999,500,0,4995,0.0,4995.0,2495.0,Cash,Offline,Completed
+ORD00613,CUST0027,Hamza Uddin,67,Male,Pune,Maharashtra,2026-02-03,P010,Sports,Dumbbells,2,1499,850,0,2998,0.0,2998.0,1298.0,Cash on Delivery,Online,Completed
+ORD00614,CUST0338,Zoha Fatima,19,Female,Chennai,Tamil Nadu,2026-05-21,P002,Electronics,Headphones,2,2500,1400,15,5000,750.0,4250.0,1450.0,Credit Card,Online,Completed
+ORD00615,CUST0011,Adil Ali,54,Male,Kolkata,West Bengal,2026-03-31,P002,Electronics,Headphones,2,2500,1400,20,5000,1000.0,4000.0,1200.0,UPI,Online,Completed
+ORD00616,CUST0540,Summaiya Fatima,26,Female,Mumbai,Maharashtra,2026-10-10,P005,Groceries,Rice 5kg,5,450,330,15,2250,337.5,1912.5,262.5,Debit Card,Offline,Completed
+ORD00617,CUST0278,Adil Qureshi,27,Male,Mumbai,Maharashtra,2026-06-26,P010,Sports,Dumbbells,1,1499,850,15,1499,224.85,1274.15,424.15,Credit Card,Offline,Completed
+ORD00618,CUST0826,Aliza Sultana,56,Female,Hyderabad,Telangana,2026-05-13,P009,Sports,Football,5,999,500,10,4995,499.5,4495.5,1995.5,Credit Card,Offline,Completed
+ORD00619,CUST0010,Zoha Begum,42,Female,Mumbai,Maharashtra,2026-11-24,P009,Sports,Football,2,999,500,10,1998,199.8,1798.2,798.2,UPI,Offline,Completed
+ORD00620,CUST0998,Amina Sultana,67,Female,Hyderabad,Telangana,2026-08-13,P006,Groceries,Cooking Oil 1L,2,180,125,10,360,36.0,324.0,74.0,Credit Card,Offline,Completed
+ORD00621,CUST0363,Zoha Begum,45,Female,Mumbai,Maharashtra,2026-11-22,P008,Home & Kitchen,Water Bottle,5,599,260,0,2995,0.0,0.0,0.0,Debit Card,Online,Cancelled
+ORD00622,CUST0879,Summaiya Fatima,69,Female,Jaipur,Rajasthan,2026-02-09,P002,Electronics,Headphones,2,2500,1400,5,5000,250.0,4750.0,1950.0,UPI,Online,Completed
+ORD00623,CUST0748,Zoha Begum,37,Female,Mumbai,Maharashtra,2026-01-06,P004,Fashion,Jeans,1,1799,950,0,1799,0.0,1799.0,849.0,Cash,Offline,Completed
+ORD00624,CUST0986,Summaiya Sultana,54,Female,Ahmedabad,Gujarat,2026-07-27,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,15,17500,2625.0,14875.0,3375.0,UPI,Offline,Completed
+ORD00625,CUST0015,Summaiya Saleha,62,Female,Pune,Maharashtra,2026-05-06,P010,Sports,Dumbbells,2,1499,850,15,2998,449.7,2548.3,848.3,Debit Card,Offline,Completed
+ORD00626,CUST0757,Adnaan Uddin,25,Male,Bengaluru,Karnataka,2026-03-31,P009,Sports,Football,5,999,500,0,4995,0.0,4995.0,2495.0,Credit Card,Online,Completed
+ORD00627,CUST0077,Zoha Fatima,61,Female,Chennai,Tamil Nadu,2026-07-14,P006,Groceries,Cooking Oil 1L,2,180,125,10,360,36.0,0.0,0.0,Cash,Offline,Cancelled
+ORD00628,CUST0175,Adnaan Ali,35,Male,Ahmedabad,Gujarat,2026-06-03,P006,Groceries,Cooking Oil 1L,1,180,125,0,180,0.0,180.0,55.0,Debit Card,Online,Completed
+ORD00629,CUST0495,Iqra Sultana,42,Female,Bengaluru,Karnataka,2026-06-06,P005,Groceries,Rice 5kg,3,450,330,0,1350,0.0,1350.0,360.0,Credit Card,Offline,Completed
+ORD00630,CUST0952,Summaiya Tabassum,66,Female,Chennai,Tamil Nadu,2026-07-02,P009,Sports,Football,1,999,500,15,999,149.85,0.0,0.0,UPI,Offline,Returned
+ORD00631,CUST0007,Hamza Qureshi,35,Male,Kolkata,West Bengal,2026-04-06,P010,Sports,Dumbbells,4,1499,850,0,5996,0.0,5996.0,2596.0,Debit Card,Online,Completed
+ORD00632,CUST0412,Waseem Qureshi,34,Male,Bengaluru,Karnataka,2026-07-30,P006,Groceries,Cooking Oil 1L,1,180,125,0,180,0.0,180.0,55.0,Credit Card,Online,Completed
+ORD00633,CUST0127,Aiman Hussain,67,Male,Mumbai,Maharashtra,2026-07-22,P008,Home & Kitchen,Water Bottle,1,599,260,0,599,0.0,599.0,339.0,Cash on Delivery,Online,Completed
+ORD00634,CUST0384,Zoha Fatima,47,Female,Kolkata,West Bengal,2026-08-13,P005,Groceries,Rice 5kg,3,450,330,5,1350,67.5,1282.5,292.5,UPI,Offline,Completed
+ORD00635,CUST0673,Amina Tabassum,18,Female,Kolkata,West Bengal,2026-04-12,P008,Home & Kitchen,Water Bottle,2,599,260,0,1198,0.0,1198.0,678.0,Debit Card,Online,Completed
+ORD00636,CUST0114,Hamza Hussain,44,Male,Mumbai,Maharashtra,2026-03-24,P004,Fashion,Jeans,3,1799,950,0,5397,0.0,5397.0,2547.0,UPI,Offline,Completed
+ORD00637,CUST0683,Sameer Uddin,46,Male,Bengaluru,Karnataka,2026-09-08,P004,Fashion,Jeans,4,1799,950,20,7196,1439.2,0.0,0.0,Cash on Delivery,Online,Cancelled
+ORD00638,CUST0564,Aliza Tabassum,62,Female,Kolkata,West Bengal,2026-03-09,P008,Home & Kitchen,Water Bottle,2,599,260,0,1198,0.0,1198.0,678.0,Cash,Offline,Completed
+ORD00639,CUST0113,Sameer Hussain,42,Male,Chennai,Tamil Nadu,2026-01-27,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,Credit Card,Online,Completed
+ORD00640,CUST0695,Waseem Uddin,59,Male,Chennai,Tamil Nadu,2026-05-29,P006,Groceries,Cooking Oil 1L,4,180,125,20,720,144.0,576.0,76.0,Cash,Offline,Completed
+ORD00641,CUST0289,Zoha Tabassum,65,Female,Jaipur,Rajasthan,2026-05-08,P008,Home & Kitchen,Water Bottle,1,599,260,10,599,59.9,539.1,279.1,Credit Card,Online,Completed
+ORD00642,CUST0288,Hafsa Saleha,36,Female,Pune,Maharashtra,2026-08-31,P002,Electronics,Headphones,2,2500,1400,20,5000,1000.0,4000.0,1200.0,Credit Card,Offline,Completed
+ORD00643,CUST0724,Hafsa Sultana,42,Female,Bengaluru,Karnataka,2026-03-03,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,Credit Card,Online,Completed
+ORD00644,CUST0136,Zoha Sultana,18,Female,Kolkata,West Bengal,2026-01-10,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,0,3500,0.0,3500.0,1200.0,Cash on Delivery,Online,Completed
+ORD00645,CUST0632,Adil Hussain,40,Male,Jaipur,Rajasthan,2026-04-24,P004,Fashion,Jeans,1,1799,950,15,1799,269.85,1529.15,579.15,Credit Card,Offline,Completed
+ORD00646,CUST0345,Zoha Tabassum,56,Female,Jaipur,Rajasthan,2026-02-26,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,0,14000,0.0,14000.0,4800.0,Debit Card,Online,Completed
+ORD00647,CUST0276,Zoha Saleha,62,Female,Pune,Maharashtra,2026-01-25,P006,Groceries,Cooking Oil 1L,3,180,125,15,540,81.0,459.0,84.0,Debit Card,Online,Completed
+ORD00648,CUST0187,Sameer Khan,57,Male,Kolkata,West Bengal,2026-08-30,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Debit Card,Online,Completed
+ORD00649,CUST0287,Aliza Tabassum,31,Female,Hyderabad,Telangana,2026-06-21,P010,Sports,Dumbbells,1,1499,850,5,1499,74.95,1424.05,574.05,Debit Card,Offline,Completed
+ORD00650,CUST0312,Aiman Uddin,20,Male,Bengaluru,Karnataka,2026-07-04,P002,Electronics,Headphones,1,2500,1400,10,2500,250.0,2250.0,850.0,Debit Card,Online,Completed
+ORD00651,CUST0760,Hafsa Saleha,38,Female,Pune,Maharashtra,2026-10-27,P006,Groceries,Cooking Oil 1L,5,180,125,10,900,90.0,810.0,185.0,Credit Card,Offline,Completed
+ORD00652,CUST0394,Adil Khan,28,Male,Bengaluru,Karnataka,2026-10-28,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,UPI,Online,Completed
+ORD00653,CUST0992,Waseem Hussain,68,Male,Ahmedabad,Gujarat,2026-06-04,P004,Fashion,Jeans,2,1799,950,10,3598,359.8,0.0,0.0,Debit Card,Online,Returned
+ORD00654,CUST0743,Amina Fatima,33,Female,Pune,Maharashtra,2026-08-03,P008,Home & Kitchen,Water Bottle,2,599,260,10,1198,119.8,1078.2,558.2,Credit Card,Online,Completed
+ORD00655,CUST0564,Aliza Tabassum,62,Female,Kolkata,West Bengal,2026-08-12,P005,Groceries,Rice 5kg,5,450,330,20,2250,450.0,0.0,0.0,UPI,Offline,Returned
+ORD00656,CUST0070,Aliza Saleha,31,Female,Kolkata,West Bengal,2026-11-03,P008,Home & Kitchen,Water Bottle,4,599,260,10,2396,239.6,0.0,0.0,Credit Card,Online,Cancelled
+ORD00657,CUST0281,Amina Fatima,21,Female,Mumbai,Maharashtra,2026-09-11,P003,Fashion,T-Shirt,3,799,350,0,2397,0.0,2397.0,1347.0,Cash on Delivery,Online,Completed
+ORD00658,CUST0702,Iqra Begum,21,Female,Jaipur,Rajasthan,2026-07-25,P009,Sports,Football,5,999,500,20,4995,999.0,3996.0,1496.0,Cash,Offline,Completed
+ORD00659,CUST0622,Zoha Fatima,23,Female,Pune,Maharashtra,2026-09-20,P005,Groceries,Rice 5kg,2,450,330,0,900,0.0,900.0,240.0,UPI,Online,Completed
+ORD00660,CUST0467,Waseem Khan,54,Male,Chennai,Tamil Nadu,2026-10-10,P009,Sports,Football,5,999,500,0,4995,0.0,4995.0,2495.0,Debit Card,Offline,Completed
+ORD00661,CUST0122,Adnaan Khan,23,Male,Hyderabad,Telangana,2026-05-23,P003,Fashion,T-Shirt,2,799,350,0,1598,0.0,1598.0,898.0,Credit Card,Online,Completed
+ORD00662,CUST0950,Adil Hussain,46,Male,Bengaluru,Karnataka,2026-10-01,P003,Fashion,T-Shirt,3,799,350,15,2397,359.55,2037.45,987.45,Credit Card,Online,Completed
+ORD00663,CUST0119,Adnaan Hussain,45,Male,Pune,Maharashtra,2026-10-09,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,0.0,0.0,UPI,Offline,Cancelled
+ORD00664,CUST0271,Aiman Khan,40,Male,Pune,Maharashtra,2026-07-02,P003,Fashion,T-Shirt,4,799,350,15,3196,479.4,2716.6,1316.6,UPI,Online,Completed
+ORD00665,CUST0225,Adil Ali,58,Male,Bengaluru,Karnataka,2026-05-12,P005,Groceries,Rice 5kg,2,450,330,0,900,0.0,900.0,240.0,Cash on Delivery,Online,Completed
+ORD00666,CUST0891,Hafsa Sultana,62,Female,Pune,Maharashtra,2026-04-15,P010,Sports,Dumbbells,5,1499,850,0,7495,0.0,7495.0,3245.0,Debit Card,Offline,Completed
+ORD00667,CUST0596,Adil Uddin,36,Male,Chennai,Tamil Nadu,2026-03-17,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,5,7000,350.0,6650.0,2050.0,Debit Card,Offline,Completed
+ORD00668,CUST0924,Adil Hussain,65,Male,Bengaluru,Karnataka,2026-10-19,P008,Home & Kitchen,Water Bottle,1,599,260,5,599,29.95,569.05,309.05,Credit Card,Online,Completed
+ORD00669,CUST0503,Iqra Begum,37,Female,Kolkata,West Bengal,2026-11-08,P003,Fashion,T-Shirt,3,799,350,0,2397,0.0,2397.0,1347.0,Cash on Delivery,Online,Completed
+ORD00670,CUST0193,Hamza Hussain,63,Male,Jaipur,Rajasthan,2026-09-27,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,UPI,Offline,Completed
+ORD00671,CUST0141,Waseem Ali,33,Male,Jaipur,Rajasthan,2026-03-09,P001,Electronics,Smartphone,1,18000,13500,5,18000,900.0,17100.0,3600.0,UPI,Online,Completed
+ORD00672,CUST0255,Hamza Uddin,46,Male,Jaipur,Rajasthan,2026-02-24,P002,Electronics,Headphones,2,2500,1400,0,5000,0.0,5000.0,2200.0,UPI,Online,Completed
+ORD00673,CUST0556,Aliza Saleha,42,Female,Kolkata,West Bengal,2026-06-07,P006,Groceries,Cooking Oil 1L,1,180,125,0,180,0.0,180.0,55.0,Credit Card,Offline,Completed
+ORD00674,CUST0340,Aiman Qureshi,66,Male,Bengaluru,Karnataka,2026-01-11,P008,Home & Kitchen,Water Bottle,2,599,260,0,1198,0.0,1198.0,678.0,UPI,Offline,Completed
+ORD00675,CUST0845,Aiman Ali,25,Male,Bengaluru,Karnataka,2026-01-01,P001,Electronics,Smartphone,1,18000,13500,10,18000,1800.0,16200.0,2700.0,Credit Card,Offline,Completed
+ORD00676,CUST0935,Waseem Ali,30,Male,Mumbai,Maharashtra,2026-04-26,P004,Fashion,Jeans,1,1799,950,0,1799,0.0,1799.0,849.0,Debit Card,Offline,Completed
+ORD00677,CUST0944,Hamza Uddin,50,Male,Hyderabad,Telangana,2026-05-25,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,5,3500,175.0,0.0,0.0,UPI,Online,Cancelled
+ORD00678,CUST0366,Hafsa Begum,46,Female,Kolkata,West Bengal,2026-11-06,P002,Electronics,Headphones,2,2500,1400,0,5000,0.0,0.0,0.0,UPI,Online,Returned
+ORD00679,CUST0155,Hafsa Fatima,63,Female,Hyderabad,Telangana,2026-06-04,P003,Fashion,T-Shirt,4,799,350,10,3196,319.6,2876.4,1476.4,Credit Card,Offline,Completed
+ORD00680,CUST0640,Sameer Qureshi,25,Male,Ahmedabad,Gujarat,2026-05-16,P005,Groceries,Rice 5kg,3,450,330,15,1350,202.5,1147.5,157.5,Debit Card,Offline,Completed
+ORD00681,CUST0831,Aliza Sultana,44,Female,Bengaluru,Karnataka,2026-03-17,P002,Electronics,Headphones,1,2500,1400,15,2500,375.0,0.0,0.0,Debit Card,Online,Cancelled
+ORD00682,CUST0400,Sameer Qureshi,48,Male,Ahmedabad,Gujarat,2026-03-16,P008,Home & Kitchen,Water Bottle,4,599,260,15,2396,359.4,2036.6,996.6,Debit Card,Offline,Completed
+ORD00683,CUST0093,Aliza Fatima,38,Female,Ahmedabad,Gujarat,2026-08-06,P006,Groceries,Cooking Oil 1L,2,180,125,0,360,0.0,360.0,110.0,Cash,Offline,Completed
+ORD00684,CUST0493,Adil Qureshi,32,Male,Chennai,Tamil Nadu,2026-08-03,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,10,17500,1750.0,15750.0,4250.0,Cash on Delivery,Online,Completed
+ORD00685,CUST0563,Aliza Begum,52,Female,Ahmedabad,Gujarat,2026-02-12,P008,Home & Kitchen,Water Bottle,5,599,260,10,2995,299.5,2695.5,1395.5,Cash on Delivery,Online,Completed
+ORD00686,CUST0595,Iqra Begum,28,Female,Jaipur,Rajasthan,2026-05-01,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,10,17500,1750.0,15750.0,4250.0,UPI,Online,Completed
+ORD00687,CUST0371,Aliza Tabassum,61,Female,Bengaluru,Karnataka,2026-02-26,P001,Electronics,Smartphone,1,18000,13500,20,18000,3600.0,14400.0,900.0,Credit Card,Offline,Completed
+ORD00688,CUST0062,Iqra Saleha,47,Female,Pune,Maharashtra,2026-08-24,P006,Groceries,Cooking Oil 1L,3,180,125,15,540,81.0,459.0,84.0,Debit Card,Online,Completed
+ORD00689,CUST0148,Waseem Ali,43,Male,Chennai,Tamil Nadu,2026-03-02,P009,Sports,Football,4,999,500,0,3996,0.0,3996.0,1996.0,Credit Card,Online,Completed
+ORD00690,CUST0986,Summaiya Sultana,54,Female,Ahmedabad,Gujarat,2026-01-28,P003,Fashion,T-Shirt,4,799,350,10,3196,319.6,2876.4,1476.4,Debit Card,Offline,Completed
+ORD00691,CUST0719,Sameer Khan,67,Male,Bengaluru,Karnataka,2026-03-17,P002,Electronics,Headphones,1,2500,1400,5,2500,125.0,2375.0,975.0,UPI,Online,Completed
+ORD00692,CUST0375,Hamza Hussain,51,Male,Jaipur,Rajasthan,2026-04-04,P003,Fashion,T-Shirt,1,799,350,0,799,0.0,799.0,449.0,Credit Card,Offline,Completed
+ORD00693,CUST0482,Aiman Hussain,20,Male,Mumbai,Maharashtra,2026-08-16,P003,Fashion,T-Shirt,5,799,350,10,3995,399.5,3595.5,1845.5,Debit Card,Offline,Completed
+ORD00694,CUST0801,Amina Sultana,61,Female,Bengaluru,Karnataka,2026-09-15,P001,Electronics,Smartphone,2,18000,13500,0,36000,0.0,36000.0,9000.0,Credit Card,Online,Completed
+ORD00695,CUST0165,Summaiya Sultana,57,Female,Hyderabad,Telangana,2026-10-20,P001,Electronics,Smartphone,2,18000,13500,15,36000,5400.0,30600.0,3600.0,Debit Card,Offline,Completed
+ORD00696,CUST0514,Hamza Hussain,63,Male,Mumbai,Maharashtra,2026-03-06,P005,Groceries,Rice 5kg,2,450,330,5,900,45.0,855.0,195.0,Cash on Delivery,Online,Completed
+ORD00697,CUST0761,Waseem Qureshi,53,Male,Ahmedabad,Gujarat,2026-08-28,P004,Fashion,Jeans,4,1799,950,10,7196,719.6,6476.4,2676.4,UPI,Online,Completed
+ORD00698,CUST0489,Adnaan Ali,21,Male,Pune,Maharashtra,2026-04-10,P006,Groceries,Cooking Oil 1L,4,180,125,15,720,108.0,612.0,112.0,Cash,Offline,Completed
+ORD00699,CUST0277,Summaiya Fatima,29,Female,Hyderabad,Telangana,2026-05-03,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,UPI,Offline,Completed
+ORD00700,CUST0289,Zoha Tabassum,65,Female,Jaipur,Rajasthan,2026-04-07,P003,Fashion,T-Shirt,5,799,350,0,3995,0.0,3995.0,2245.0,Debit Card,Online,Completed
+ORD00701,CUST0565,Waseem Hussain,28,Male,Kolkata,West Bengal,2026-01-24,P004,Fashion,Jeans,1,1799,950,0,1799,0.0,1799.0,849.0,Cash on Delivery,Online,Completed
+ORD00702,CUST0050,Waseem Khan,23,Male,Hyderabad,Telangana,2026-07-23,P006,Groceries,Cooking Oil 1L,1,180,125,15,180,27.0,153.0,28.0,Debit Card,Offline,Completed
+ORD00703,CUST0513,Waseem Uddin,44,Male,Hyderabad,Telangana,2026-06-19,P004,Fashion,Jeans,3,1799,950,10,5397,539.7,4857.3,2007.3,UPI,Online,Completed
+ORD00704,CUST0418,Hafsa Saleha,50,Female,Ahmedabad,Gujarat,2026-09-02,P009,Sports,Football,1,999,500,10,999,99.9,899.1,399.1,Cash on Delivery,Online,Completed
+ORD00705,CUST0601,Hamza Hussain,20,Male,Pune,Maharashtra,2026-04-29,P001,Electronics,Smartphone,2,18000,13500,0,36000,0.0,36000.0,9000.0,UPI,Online,Completed
+ORD00706,CUST0906,Aliza Tabassum,60,Female,Mumbai,Maharashtra,2026-03-09,P004,Fashion,Jeans,2,1799,950,10,3598,359.8,3238.2,1338.2,Cash,Offline,Completed
+ORD00707,CUST0348,Hafsa Sultana,29,Female,Ahmedabad,Gujarat,2026-05-03,P005,Groceries,Rice 5kg,3,450,330,10,1350,135.0,0.0,0.0,Cash on Delivery,Online,Returned
+ORD00708,CUST0214,Aliza Saleha,29,Female,Bengaluru,Karnataka,2026-01-08,P010,Sports,Dumbbells,5,1499,850,0,7495,0.0,7495.0,3245.0,UPI,Offline,Completed
+ORD00709,CUST0147,Hamza Qureshi,46,Male,Jaipur,Rajasthan,2026-02-18,P005,Groceries,Rice 5kg,5,450,330,15,2250,337.5,1912.5,262.5,Cash on Delivery,Online,Completed
+ORD00710,CUST0466,Adil Qureshi,22,Male,Kolkata,West Bengal,2026-06-30,P006,Groceries,Cooking Oil 1L,2,180,125,15,360,54.0,306.0,56.0,Debit Card,Offline,Completed
+ORD00711,CUST0092,Aliza Fatima,64,Female,Mumbai,Maharashtra,2026-08-15,P002,Electronics,Headphones,1,2500,1400,10,2500,250.0,2250.0,850.0,Debit Card,Offline,Completed
+ORD00712,CUST0666,Sameer Hussain,43,Male,Hyderabad,Telangana,2026-07-25,P003,Fashion,T-Shirt,1,799,350,20,799,159.8,639.2,289.2,Debit Card,Offline,Completed
+ORD00713,CUST0419,Waseem Uddin,63,Male,Bengaluru,Karnataka,2026-02-12,P010,Sports,Dumbbells,2,1499,850,5,2998,149.9,2848.1,1148.1,Debit Card,Offline,Completed
+ORD00714,CUST0699,Amina Begum,40,Female,Bengaluru,Karnataka,2026-05-06,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,5,17500,875.0,16625.0,5125.0,UPI,Online,Completed
+ORD00715,CUST0717,Zoha Fatima,69,Female,Chennai,Tamil Nadu,2026-10-19,P009,Sports,Football,1,999,500,0,999,0.0,999.0,499.0,Credit Card,Offline,Completed
+ORD00716,CUST0409,Iqra Tabassum,43,Female,Mumbai,Maharashtra,2026-08-27,P002,Electronics,Headphones,1,2500,1400,5,2500,125.0,2375.0,975.0,Debit Card,Online,Completed
+ORD00717,CUST0480,Aiman Qureshi,52,Male,Ahmedabad,Gujarat,2026-08-10,P009,Sports,Football,4,999,500,0,3996,0.0,3996.0,1996.0,Cash on Delivery,Online,Completed
+ORD00718,CUST0205,Zoha Sultana,18,Female,Jaipur,Rajasthan,2026-09-01,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,0,10500,0.0,10500.0,3600.0,Credit Card,Offline,Completed
+ORD00719,CUST0118,Summaiya Begum,52,Female,Ahmedabad,Gujarat,2026-11-24,P005,Groceries,Rice 5kg,4,450,330,0,1800,0.0,1800.0,480.0,Credit Card,Offline,Completed
+ORD00720,CUST0219,Amina Begum,47,Female,Pune,Maharashtra,2026-07-05,P006,Groceries,Cooking Oil 1L,5,180,125,0,900,0.0,900.0,275.0,UPI,Offline,Completed
+ORD00721,CUST0809,Amina Saleha,49,Female,Mumbai,Maharashtra,2026-05-19,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,0,14000,0.0,14000.0,4800.0,Cash on Delivery,Online,Completed
+ORD00722,CUST0259,Adnaan Qureshi,23,Male,Mumbai,Maharashtra,2026-08-20,P003,Fashion,T-Shirt,1,799,350,0,799,0.0,799.0,449.0,Debit Card,Online,Completed
+ORD00723,CUST0893,Aliza Tabassum,65,Female,Hyderabad,Telangana,2026-02-17,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,0,17500,0.0,0.0,0.0,UPI,Online,Returned
+ORD00724,CUST0917,Aliza Tabassum,34,Female,Chennai,Tamil Nadu,2026-08-03,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,20,10500,2100.0,8400.0,1500.0,Debit Card,Online,Completed
+ORD00725,CUST0494,Amina Saleha,21,Female,Jaipur,Rajasthan,2026-10-20,P008,Home & Kitchen,Water Bottle,5,599,260,10,2995,299.5,2695.5,1395.5,Debit Card,Offline,Completed
+ORD00726,CUST0399,Summaiya Begum,62,Female,Mumbai,Maharashtra,2026-06-12,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Debit Card,Online,Completed
+ORD00727,CUST0015,Summaiya Saleha,62,Female,Pune,Maharashtra,2026-07-28,P003,Fashion,T-Shirt,4,799,350,15,3196,479.4,2716.6,1316.6,UPI,Offline,Completed
+ORD00728,CUST0270,Adnaan Ali,64,Male,Ahmedabad,Gujarat,2026-11-24,P009,Sports,Football,1,999,500,20,999,199.8,0.0,0.0,Cash on Delivery,Online,Returned
+ORD00729,CUST0993,Aliza Sultana,28,Female,Hyderabad,Telangana,2026-10-07,P010,Sports,Dumbbells,1,1499,850,0,1499,0.0,1499.0,649.0,Cash on Delivery,Online,Completed
+ORD00730,CUST0793,Summaiya Fatima,34,Female,Pune,Maharashtra,2026-07-09,P003,Fashion,T-Shirt,5,799,350,5,3995,199.75,3795.25,2045.25,UPI,Online,Completed
+ORD00731,CUST0834,Aiman Khan,40,Male,Chennai,Tamil Nadu,2026-11-29,P006,Groceries,Cooking Oil 1L,1,180,125,0,180,0.0,180.0,55.0,Cash on Delivery,Online,Completed
+ORD00732,CUST0467,Waseem Khan,54,Male,Chennai,Tamil Nadu,2026-02-28,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,5,14000,700.0,13300.0,4100.0,Debit Card,Offline,Completed
+ORD00733,CUST0949,Adnaan Ali,60,Male,Hyderabad,Telangana,2026-07-15,P003,Fashion,T-Shirt,4,799,350,5,3196,159.8,3036.2,1636.2,Cash on Delivery,Online,Completed
+ORD00734,CUST0292,Amina Tabassum,19,Female,Ahmedabad,Gujarat,2026-02-23,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,10,10500,1050.0,0.0,0.0,UPI,Online,Returned
+ORD00735,CUST0092,Aliza Fatima,64,Female,Mumbai,Maharashtra,2026-09-15,P001,Electronics,Smartphone,2,18000,13500,0,36000,0.0,36000.0,9000.0,Cash on Delivery,Online,Completed
+ORD00736,CUST0596,Adil Uddin,36,Male,Chennai,Tamil Nadu,2026-02-28,P001,Electronics,Smartphone,2,18000,13500,15,36000,5400.0,30600.0,3600.0,Cash,Offline,Completed
+ORD00737,CUST0201,Adil Qureshi,67,Male,Chennai,Tamil Nadu,2026-11-27,P008,Home & Kitchen,Water Bottle,1,599,260,5,599,29.95,569.05,309.05,Cash,Offline,Completed
+ORD00738,CUST0721,Aliza Tabassum,37,Female,Kolkata,West Bengal,2026-05-16,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,15,3500,525.0,2975.0,675.0,Debit Card,Offline,Completed
+ORD00739,CUST0315,Summaiya Sultana,68,Female,Hyderabad,Telangana,2026-01-14,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,0,7000,0.0,0.0,0.0,UPI,Online,Returned
+ORD00740,CUST0158,Adil Ali,48,Male,Jaipur,Rajasthan,2026-10-20,P006,Groceries,Cooking Oil 1L,5,180,125,15,900,135.0,765.0,140.0,Credit Card,Offline,Completed
+ORD00741,CUST0441,Aliza Fatima,24,Female,Bengaluru,Karnataka,2026-10-23,P004,Fashion,Jeans,5,1799,950,20,8995,1799.0,7196.0,2446.0,UPI,Offline,Completed
+ORD00742,CUST0440,Amina Begum,30,Female,Chennai,Tamil Nadu,2026-08-12,P003,Fashion,T-Shirt,4,799,350,20,3196,639.2,2556.8,1156.8,Credit Card,Offline,Completed
+ORD00743,CUST0237,Aliza Saleha,58,Female,Mumbai,Maharashtra,2026-10-11,P002,Electronics,Headphones,1,2500,1400,10,2500,250.0,2250.0,850.0,Debit Card,Offline,Completed
+ORD00744,CUST0163,Aliza Sultana,67,Female,Chennai,Tamil Nadu,2026-01-15,P006,Groceries,Cooking Oil 1L,2,180,125,0,360,0.0,360.0,110.0,Credit Card,Online,Completed
+ORD00745,CUST0633,Hamza Hussain,57,Male,Ahmedabad,Gujarat,2026-11-21,P009,Sports,Football,1,999,500,10,999,99.9,899.1,399.1,Cash on Delivery,Online,Completed
+ORD00746,CUST0647,Zoha Sultana,35,Female,Bengaluru,Karnataka,2026-10-02,P006,Groceries,Cooking Oil 1L,2,180,125,0,360,0.0,0.0,0.0,Credit Card,Offline,Returned
+ORD00747,CUST0861,Summaiya Tabassum,65,Female,Jaipur,Rajasthan,2026-03-15,P004,Fashion,Jeans,4,1799,950,10,7196,719.6,6476.4,2676.4,UPI,Offline,Completed
+ORD00748,CUST0643,Summaiya Sultana,66,Female,Bengaluru,Karnataka,2026-03-14,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,0.0,0.0,UPI,Online,Returned
+ORD00749,CUST0290,Hafsa Saleha,52,Female,Ahmedabad,Gujarat,2026-07-20,P005,Groceries,Rice 5kg,2,450,330,0,900,0.0,900.0,240.0,Credit Card,Offline,Completed
+ORD00750,CUST0104,Sameer Uddin,67,Male,Mumbai,Maharashtra,2026-08-03,P008,Home & Kitchen,Water Bottle,1,599,260,5,599,29.95,569.05,309.05,Credit Card,Online,Completed
+ORD00751,CUST0385,Adil Uddin,37,Male,Mumbai,Maharashtra,2026-10-18,P006,Groceries,Cooking Oil 1L,4,180,125,15,720,108.0,612.0,112.0,Credit Card,Online,Completed
+ORD00752,CUST0647,Zoha Sultana,35,Female,Bengaluru,Karnataka,2026-11-11,P010,Sports,Dumbbells,1,1499,850,0,1499,0.0,1499.0,649.0,Cash,Offline,Completed
+ORD00753,CUST0615,Amina Fatima,68,Female,Mumbai,Maharashtra,2026-11-07,P009,Sports,Football,1,999,500,0,999,0.0,999.0,499.0,Credit Card,Online,Completed
+ORD00754,CUST0031,Hafsa Sultana,56,Female,Hyderabad,Telangana,2026-02-28,P009,Sports,Football,1,999,500,10,999,99.9,899.1,399.1,Debit Card,Online,Completed
+ORD00755,CUST0921,Hamza Uddin,50,Male,Kolkata,West Bengal,2026-05-21,P004,Fashion,Jeans,1,1799,950,0,1799,0.0,1799.0,849.0,Debit Card,Online,Completed
+ORD00756,CUST0494,Amina Saleha,21,Female,Jaipur,Rajasthan,2026-09-11,P004,Fashion,Jeans,1,1799,950,0,1799,0.0,1799.0,849.0,Cash,Offline,Completed
+ORD00757,CUST0447,Waseem Khan,52,Male,Chennai,Tamil Nadu,2026-07-21,P009,Sports,Football,4,999,500,15,3996,599.4,3396.6,1396.6,Debit Card,Online,Completed
+ORD00758,CUST0106,Waseem Qureshi,69,Male,Bengaluru,Karnataka,2026-08-17,P010,Sports,Dumbbells,5,1499,850,0,7495,0.0,7495.0,3245.0,Cash,Offline,Completed
+ORD00759,CUST0434,Hafsa Saleha,53,Female,Pune,Maharashtra,2026-04-13,P010,Sports,Dumbbells,3,1499,850,15,4497,674.55,3822.45,1272.45,Cash,Offline,Completed
+ORD00760,CUST0581,Adil Uddin,41,Male,Bengaluru,Karnataka,2026-01-18,P006,Groceries,Cooking Oil 1L,3,180,125,15,540,81.0,459.0,84.0,Credit Card,Offline,Completed
+ORD00761,CUST0982,Waseem Ali,34,Male,Ahmedabad,Gujarat,2026-01-16,P009,Sports,Football,3,999,500,10,2997,299.7,2697.3,1197.3,Cash,Offline,Completed
+ORD00762,CUST0118,Summaiya Begum,52,Female,Ahmedabad,Gujarat,2026-04-21,P003,Fashion,T-Shirt,3,799,350,5,2397,119.85,2277.15,1227.15,UPI,Online,Completed
+ORD00763,CUST0673,Amina Tabassum,18,Female,Kolkata,West Bengal,2026-01-06,P006,Groceries,Cooking Oil 1L,3,180,125,0,540,0.0,540.0,165.0,Debit Card,Online,Completed
+ORD00764,CUST0735,Aliza Begum,48,Female,Mumbai,Maharashtra,2026-07-17,P006,Groceries,Cooking Oil 1L,2,180,125,5,360,18.0,342.0,92.0,UPI,Online,Completed
+ORD00765,CUST0291,Adil Khan,22,Male,Kolkata,West Bengal,2026-10-21,P010,Sports,Dumbbells,2,1499,850,10,2998,299.8,2698.2,998.2,UPI,Offline,Completed
+ORD00766,CUST0915,Waseem Qureshi,20,Male,Kolkata,West Bengal,2026-09-10,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,0,14000,0.0,14000.0,4800.0,UPI,Online,Completed
+ORD00767,CUST0511,Hamza Ali,26,Male,Bengaluru,Karnataka,2026-10-30,P001,Electronics,Smartphone,2,18000,13500,5,36000,1800.0,34200.0,7200.0,Debit Card,Online,Completed
+ORD00768,CUST0393,Aliza Sultana,50,Female,Mumbai,Maharashtra,2026-05-26,P004,Fashion,Jeans,5,1799,950,0,8995,0.0,8995.0,4245.0,Cash on Delivery,Online,Completed
+ORD00769,CUST0135,Aiman Khan,60,Male,Ahmedabad,Gujarat,2026-11-27,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,15,3500,525.0,0.0,0.0,Debit Card,Online,Returned
+ORD00770,CUST0017,Iqra Fatima,61,Female,Chennai,Tamil Nadu,2026-06-12,P002,Electronics,Headphones,2,2500,1400,0,5000,0.0,5000.0,2200.0,Debit Card,Offline,Completed
+ORD00771,CUST0772,Amina Begum,35,Female,Kolkata,West Bengal,2026-07-21,P006,Groceries,Cooking Oil 1L,4,180,125,0,720,0.0,720.0,220.0,UPI,Offline,Completed
+ORD00772,CUST0306,Aliza Tabassum,50,Female,Kolkata,West Bengal,2026-11-13,P008,Home & Kitchen,Water Bottle,4,599,260,15,2396,359.4,0.0,0.0,Debit Card,Online,Cancelled
+ORD00773,CUST0106,Waseem Qureshi,69,Male,Bengaluru,Karnataka,2026-08-12,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Debit Card,Online,Completed
+ORD00774,CUST0232,Adnaan Uddin,66,Male,Bengaluru,Karnataka,2026-01-27,P003,Fashion,T-Shirt,1,799,350,0,799,0.0,0.0,0.0,UPI,Offline,Returned
+ORD00775,CUST0266,Summaiya Fatima,27,Female,Kolkata,West Bengal,2026-11-10,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Debit Card,Offline,Completed
+ORD00776,CUST0811,Waseem Qureshi,31,Male,Pune,Maharashtra,2026-03-06,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,10,10500,1050.0,0.0,0.0,UPI,Offline,Returned
+ORD00777,CUST0327,Zoha Begum,61,Female,Kolkata,West Bengal,2026-03-04,P003,Fashion,T-Shirt,5,799,350,15,3995,599.25,0.0,0.0,Cash,Offline,Cancelled
+ORD00778,CUST0535,Iqra Saleha,53,Female,Kolkata,West Bengal,2026-09-05,P009,Sports,Football,2,999,500,10,1998,199.8,1798.2,798.2,Debit Card,Offline,Completed
+ORD00779,CUST0232,Adnaan Uddin,66,Male,Bengaluru,Karnataka,2026-11-28,P002,Electronics,Headphones,2,2500,1400,10,5000,500.0,4500.0,1700.0,Credit Card,Offline,Completed
+ORD00780,CUST0753,Sameer Uddin,60,Male,Mumbai,Maharashtra,2026-04-21,P004,Fashion,Jeans,1,1799,950,0,1799,0.0,1799.0,849.0,UPI,Online,Completed
+ORD00781,CUST0480,Aiman Qureshi,52,Male,Ahmedabad,Gujarat,2026-08-21,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,5,7000,350.0,6650.0,2050.0,Debit Card,Offline,Completed
+ORD00782,CUST0672,Adnaan Uddin,52,Male,Chennai,Tamil Nadu,2026-08-20,P003,Fashion,T-Shirt,5,799,350,0,3995,0.0,3995.0,2245.0,Cash,Offline,Completed
+ORD00783,CUST0889,Hafsa Sultana,40,Female,Hyderabad,Telangana,2026-08-05,P010,Sports,Dumbbells,5,1499,850,0,7495,0.0,7495.0,3245.0,Debit Card,Online,Completed
+ORD00784,CUST0169,Summaiya Tabassum,36,Female,Chennai,Tamil Nadu,2026-05-04,P005,Groceries,Rice 5kg,5,450,330,10,2250,225.0,2025.0,375.0,UPI,Online,Completed
+ORD00785,CUST0017,Iqra Fatima,61,Female,Chennai,Tamil Nadu,2026-05-16,P008,Home & Kitchen,Water Bottle,2,599,260,0,1198,0.0,1198.0,678.0,Debit Card,Offline,Completed
+ORD00786,CUST0122,Adnaan Khan,23,Male,Hyderabad,Telangana,2026-09-18,P009,Sports,Football,1,999,500,5,999,49.95,949.05,449.05,Cash,Offline,Completed
+ORD00787,CUST0342,Aiman Hussain,53,Male,Bengaluru,Karnataka,2026-04-10,P001,Electronics,Smartphone,2,18000,13500,0,36000,0.0,36000.0,9000.0,Cash,Offline,Completed
+ORD00788,CUST0302,Hamza Uddin,67,Male,Bengaluru,Karnataka,2026-02-25,P004,Fashion,Jeans,4,1799,950,0,7196,0.0,7196.0,3396.0,Cash,Offline,Completed
+ORD00789,CUST0698,Amina Begum,19,Female,Jaipur,Rajasthan,2026-10-22,P001,Electronics,Smartphone,1,18000,13500,20,18000,3600.0,14400.0,900.0,UPI,Online,Completed
+ORD00790,CUST0273,Hafsa Tabassum,53,Female,Kolkata,West Bengal,2026-07-21,P004,Fashion,Jeans,1,1799,950,10,1799,179.9,1619.1,669.1,Cash,Offline,Completed
+ORD00791,CUST0104,Sameer Uddin,67,Male,Mumbai,Maharashtra,2026-11-23,P004,Fashion,Jeans,3,1799,950,5,5397,269.85,5127.15,2277.15,Debit Card,Online,Completed
+ORD00792,CUST0295,Zoha Fatima,69,Female,Bengaluru,Karnataka,2026-05-03,P010,Sports,Dumbbells,3,1499,850,10,4497,449.7,4047.3,1497.3,Debit Card,Offline,Completed
+ORD00793,CUST0175,Adnaan Ali,35,Male,Ahmedabad,Gujarat,2026-01-07,P006,Groceries,Cooking Oil 1L,1,180,125,0,180,0.0,180.0,55.0,Credit Card,Offline,Completed
+ORD00794,CUST0683,Sameer Uddin,46,Male,Bengaluru,Karnataka,2026-03-29,P008,Home & Kitchen,Water Bottle,4,599,260,0,2396,0.0,2396.0,1356.0,UPI,Offline,Completed
+ORD00795,CUST0696,Hafsa Tabassum,25,Female,Kolkata,West Bengal,2026-08-30,P001,Electronics,Smartphone,2,18000,13500,20,36000,7200.0,28800.0,1800.0,Credit Card,Offline,Completed
+ORD00796,CUST0113,Sameer Hussain,42,Male,Chennai,Tamil Nadu,2026-03-17,P001,Electronics,Smartphone,1,18000,13500,10,18000,1800.0,0.0,0.0,Credit Card,Online,Cancelled
+ORD00797,CUST0794,Hafsa Saleha,21,Female,Chennai,Tamil Nadu,2026-06-29,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,Cash,Offline,Completed
+ORD00798,CUST0559,Hamza Qureshi,46,Male,Chennai,Tamil Nadu,2026-06-20,P005,Groceries,Rice 5kg,4,450,330,0,1800,0.0,1800.0,480.0,Debit Card,Offline,Completed
+ORD00799,CUST0913,Sameer Hussain,24,Male,Ahmedabad,Gujarat,2026-07-30,P009,Sports,Football,5,999,500,5,4995,249.75,4745.25,2245.25,Credit Card,Online,Completed
+ORD00800,CUST0877,Waseem Qureshi,50,Male,Kolkata,West Bengal,2026-04-16,P004,Fashion,Jeans,2,1799,950,5,3598,179.9,3418.1,1518.1,Debit Card,Offline,Completed
+ORD00801,CUST0763,Zoha Begum,27,Female,Bengaluru,Karnataka,2026-11-17,P002,Electronics,Headphones,1,2500,1400,15,2500,375.0,2125.0,725.0,Debit Card,Online,Completed
+ORD00802,CUST0696,Hafsa Tabassum,25,Female,Kolkata,West Bengal,2026-06-28,P009,Sports,Football,4,999,500,20,3996,799.2,3196.8,1196.8,Debit Card,Online,Completed
+ORD00803,CUST0910,Iqra Tabassum,59,Female,Pune,Maharashtra,2026-04-08,P006,Groceries,Cooking Oil 1L,4,180,125,10,720,72.0,0.0,0.0,Debit Card,Offline,Returned
+ORD00804,CUST0043,Hamza Khan,33,Male,Jaipur,Rajasthan,2026-08-21,P010,Sports,Dumbbells,5,1499,850,10,7495,749.5,6745.5,2495.5,Cash on Delivery,Online,Completed
+ORD00805,CUST0581,Adil Uddin,41,Male,Bengaluru,Karnataka,2026-03-18,P006,Groceries,Cooking Oil 1L,3,180,125,0,540,0.0,540.0,165.0,Cash on Delivery,Online,Completed
+ORD00806,CUST0536,Iqra Saleha,23,Female,Ahmedabad,Gujarat,2026-02-03,P005,Groceries,Rice 5kg,5,450,330,10,2250,225.0,2025.0,375.0,Debit Card,Offline,Completed
+ORD00807,CUST0819,Hafsa Tabassum,37,Female,Hyderabad,Telangana,2026-09-08,P005,Groceries,Rice 5kg,1,450,330,5,450,22.5,427.5,97.5,UPI,Online,Completed
+ORD00808,CUST0314,Aiman Ali,42,Male,Pune,Maharashtra,2026-03-12,P001,Electronics,Smartphone,2,18000,13500,5,36000,1800.0,34200.0,7200.0,Debit Card,Online,Completed
+ORD00809,CUST0359,Aiman Ali,59,Male,Hyderabad,Telangana,2026-05-19,P005,Groceries,Rice 5kg,5,450,330,10,2250,225.0,2025.0,375.0,UPI,Online,Completed
+ORD00810,CUST0147,Hamza Qureshi,46,Male,Jaipur,Rajasthan,2026-08-31,P004,Fashion,Jeans,4,1799,950,10,7196,719.6,6476.4,2676.4,UPI,Online,Completed
+ORD00811,CUST0956,Zoha Sultana,65,Female,Pune,Maharashtra,2026-02-20,P006,Groceries,Cooking Oil 1L,2,180,125,15,360,54.0,306.0,56.0,Cash,Offline,Completed
+ORD00812,CUST0915,Waseem Qureshi,20,Male,Kolkata,West Bengal,2026-10-24,P005,Groceries,Rice 5kg,3,450,330,10,1350,135.0,1215.0,225.0,Debit Card,Offline,Completed
+ORD00813,CUST0143,Adnaan Ali,49,Male,Bengaluru,Karnataka,2026-02-13,P004,Fashion,Jeans,3,1799,950,0,5397,0.0,5397.0,2547.0,Debit Card,Offline,Completed
+ORD00814,CUST0305,Adnaan Qureshi,68,Male,Pune,Maharashtra,2026-03-12,P010,Sports,Dumbbells,4,1499,850,10,5996,599.6,5396.4,1996.4,UPI,Offline,Completed
+ORD00815,CUST0540,Summaiya Fatima,26,Female,Mumbai,Maharashtra,2026-07-01,P008,Home & Kitchen,Water Bottle,3,599,260,10,1797,179.7,1617.3,837.3,Cash,Offline,Completed
+ORD00816,CUST0438,Iqra Fatima,36,Female,Bengaluru,Karnataka,2026-02-15,P008,Home & Kitchen,Water Bottle,4,599,260,20,2396,479.2,1916.8,876.8,Cash on Delivery,Online,Completed
+ORD00817,CUST0774,Adnaan Qureshi,70,Male,Kolkata,West Bengal,2026-11-14,P003,Fashion,T-Shirt,5,799,350,15,3995,599.25,3395.75,1645.75,Credit Card,Offline,Completed
+ORD00818,CUST0557,Iqra Fatima,54,Female,Mumbai,Maharashtra,2026-01-04,P010,Sports,Dumbbells,3,1499,850,0,4497,0.0,4497.0,1947.0,Cash on Delivery,Online,Completed
+ORD00819,CUST0474,Summaiya Tabassum,22,Female,Hyderabad,Telangana,2026-06-20,P009,Sports,Football,4,999,500,15,3996,599.4,3396.6,1396.6,UPI,Offline,Completed
+ORD00820,CUST0609,Hamza Hussain,27,Male,Chennai,Tamil Nadu,2026-10-27,P002,Electronics,Headphones,2,2500,1400,10,5000,500.0,4500.0,1700.0,UPI,Online,Completed
+ORD00821,CUST0691,Waseem Qureshi,69,Male,Mumbai,Maharashtra,2026-04-25,P009,Sports,Football,1,999,500,10,999,99.9,899.1,399.1,Credit Card,Offline,Completed
+ORD00822,CUST0917,Aliza Tabassum,34,Female,Chennai,Tamil Nadu,2026-11-16,P003,Fashion,T-Shirt,3,799,350,10,2397,239.7,2157.3,1107.3,Cash on Delivery,Online,Completed
+ORD00823,CUST0705,Adnaan Ali,52,Male,Jaipur,Rajasthan,2026-05-07,P004,Fashion,Jeans,1,1799,950,0,1799,0.0,1799.0,849.0,UPI,Online,Completed
+ORD00824,CUST0210,Hafsa Tabassum,24,Female,Ahmedabad,Gujarat,2026-03-04,P002,Electronics,Headphones,2,2500,1400,0,5000,0.0,5000.0,2200.0,UPI,Offline,Completed
+ORD00825,CUST0308,Aiman Ali,59,Male,Mumbai,Maharashtra,2026-11-12,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,20,14000,2800.0,11200.0,2000.0,Cash,Offline,Completed
+ORD00826,CUST0127,Aiman Hussain,67,Male,Mumbai,Maharashtra,2026-09-19,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,10,7000,700.0,6300.0,1700.0,Credit Card,Online,Completed
+ORD00827,CUST0760,Hafsa Saleha,38,Female,Pune,Maharashtra,2026-07-08,P009,Sports,Football,2,999,500,5,1998,99.9,1898.1,898.1,Cash on Delivery,Online,Completed
+ORD00828,CUST0684,Summaiya Begum,52,Female,Mumbai,Maharashtra,2026-08-06,P005,Groceries,Rice 5kg,4,450,330,5,1800,90.0,1710.0,390.0,Cash,Offline,Completed
+ORD00829,CUST0152,Hamza Hussain,25,Male,Kolkata,West Bengal,2026-01-18,P001,Electronics,Smartphone,2,18000,13500,5,36000,1800.0,34200.0,7200.0,Debit Card,Online,Completed
+ORD00830,CUST0661,Waseem Uddin,20,Male,Chennai,Tamil Nadu,2026-08-23,P010,Sports,Dumbbells,4,1499,850,0,5996,0.0,0.0,0.0,Cash on Delivery,Online,Returned
+ORD00831,CUST0284,Iqra Fatima,66,Female,Chennai,Tamil Nadu,2026-09-26,P001,Electronics,Smartphone,1,18000,13500,5,18000,900.0,17100.0,3600.0,Debit Card,Online,Completed
+ORD00832,CUST0400,Sameer Qureshi,48,Male,Ahmedabad,Gujarat,2026-03-13,P009,Sports,Football,1,999,500,0,999,0.0,999.0,499.0,Cash,Offline,Completed
+ORD00833,CUST0286,Aliza Fatima,32,Female,Hyderabad,Telangana,2026-08-30,P005,Groceries,Rice 5kg,4,450,330,0,1800,0.0,1800.0,480.0,Cash,Offline,Completed
+ORD00834,CUST0621,Hafsa Saleha,28,Female,Pune,Maharashtra,2026-06-15,P003,Fashion,T-Shirt,5,799,350,10,3995,399.5,3595.5,1845.5,Credit Card,Offline,Completed
+ORD00835,CUST0603,Sameer Hussain,63,Male,Kolkata,West Bengal,2026-01-16,P010,Sports,Dumbbells,3,1499,850,10,4497,449.7,4047.3,1497.3,UPI,Online,Completed
+ORD00836,CUST0873,Zoha Sultana,67,Female,Mumbai,Maharashtra,2026-04-29,P003,Fashion,T-Shirt,2,799,350,0,1598,0.0,1598.0,898.0,Debit Card,Offline,Completed
+ORD00837,CUST0791,Waseem Khan,53,Male,Kolkata,West Bengal,2026-02-02,P004,Fashion,Jeans,1,1799,950,15,1799,269.85,1529.15,579.15,Cash,Offline,Completed
+ORD00838,CUST0064,Waseem Khan,50,Male,Chennai,Tamil Nadu,2026-07-11,P010,Sports,Dumbbells,3,1499,850,0,4497,0.0,4497.0,1947.0,Cash on Delivery,Online,Completed
+ORD00839,CUST0622,Zoha Fatima,23,Female,Pune,Maharashtra,2026-11-23,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Credit Card,Offline,Completed
+ORD00840,CUST0588,Adil Qureshi,56,Male,Ahmedabad,Gujarat,2026-04-14,P009,Sports,Football,2,999,500,0,1998,0.0,1998.0,998.0,Credit Card,Offline,Completed
+ORD00841,CUST0760,Hafsa Saleha,38,Female,Pune,Maharashtra,2026-10-26,P003,Fashion,T-Shirt,4,799,350,15,3196,479.4,2716.6,1316.6,UPI,Online,Completed
+ORD00842,CUST0025,Hamza Qureshi,42,Male,Mumbai,Maharashtra,2026-07-28,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,Debit Card,Online,Completed
+ORD00843,CUST0582,Hafsa Begum,34,Female,Mumbai,Maharashtra,2026-04-17,P009,Sports,Football,1,999,500,0,999,0.0,999.0,499.0,Credit Card,Offline,Completed
+ORD00844,CUST0585,Aliza Saleha,57,Female,Pune,Maharashtra,2026-08-13,P008,Home & Kitchen,Water Bottle,5,599,260,5,2995,149.75,2845.25,1545.25,UPI,Online,Completed
+ORD00845,CUST0438,Iqra Fatima,36,Female,Bengaluru,Karnataka,2026-03-02,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,10,3500,350.0,3150.0,850.0,UPI,Offline,Completed
+ORD00846,CUST0511,Hamza Ali,26,Male,Bengaluru,Karnataka,2026-05-09,P004,Fashion,Jeans,1,1799,950,10,1799,179.9,1619.1,669.1,Debit Card,Online,Completed
+ORD00847,CUST0400,Sameer Qureshi,48,Male,Ahmedabad,Gujarat,2026-10-01,P006,Groceries,Cooking Oil 1L,1,180,125,15,180,27.0,153.0,28.0,UPI,Offline,Completed
+ORD00848,CUST0590,Amina Sultana,53,Female,Bengaluru,Karnataka,2026-10-07,P004,Fashion,Jeans,5,1799,950,15,8995,1349.25,7645.75,2895.75,UPI,Offline,Completed
+ORD00849,CUST0715,Hafsa Begum,23,Female,Hyderabad,Telangana,2026-06-23,P002,Electronics,Headphones,2,2500,1400,15,5000,750.0,0.0,0.0,UPI,Online,Cancelled
+ORD00850,CUST0432,Summaiya Saleha,52,Female,Jaipur,Rajasthan,2026-10-08,P005,Groceries,Rice 5kg,2,450,330,0,900,0.0,900.0,240.0,Credit Card,Online,Completed
+ORD00851,CUST0837,Waseem Uddin,54,Male,Mumbai,Maharashtra,2026-02-06,P006,Groceries,Cooking Oil 1L,1,180,125,0,180,0.0,180.0,55.0,Debit Card,Online,Completed
+ORD00852,CUST0973,Iqra Sultana,32,Female,Mumbai,Maharashtra,2026-05-19,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,10,17500,1750.0,0.0,0.0,Credit Card,Offline,Returned
+ORD00853,CUST0741,Adil Qureshi,21,Male,Bengaluru,Karnataka,2026-09-02,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Cash,Offline,Completed
+ORD00854,CUST0311,Aliza Saleha,46,Female,Hyderabad,Telangana,2026-01-10,P004,Fashion,Jeans,1,1799,950,15,1799,269.85,1529.15,579.15,Cash on Delivery,Online,Completed
+ORD00855,CUST0566,Adil Qureshi,68,Male,Kolkata,West Bengal,2026-08-07,P008,Home & Kitchen,Water Bottle,1,599,260,5,599,29.95,569.05,309.05,Cash on Delivery,Online,Completed
+ORD00856,CUST0563,Aliza Begum,52,Female,Ahmedabad,Gujarat,2026-04-10,P003,Fashion,T-Shirt,1,799,350,5,799,39.95,0.0,0.0,Debit Card,Offline,Returned
+ORD00857,CUST0352,Aiman Hussain,67,Male,Mumbai,Maharashtra,2026-07-31,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,0,3500,0.0,3500.0,1200.0,Credit Card,Online,Completed
+ORD00858,CUST0766,Amina Begum,20,Female,Jaipur,Rajasthan,2026-02-09,P009,Sports,Football,5,999,500,0,4995,0.0,4995.0,2495.0,UPI,Online,Completed
+ORD00859,CUST0059,Adnaan Uddin,55,Male,Chennai,Tamil Nadu,2026-05-30,P003,Fashion,T-Shirt,4,799,350,0,3196,0.0,3196.0,1796.0,Credit Card,Offline,Completed
+ORD00860,CUST0133,Iqra Saleha,55,Female,Mumbai,Maharashtra,2026-05-09,P010,Sports,Dumbbells,4,1499,850,5,5996,299.8,5696.2,2296.2,UPI,Online,Completed
+ORD00861,CUST0961,Adnaan Hussain,22,Male,Chennai,Tamil Nadu,2026-08-16,P009,Sports,Football,2,999,500,5,1998,99.9,1898.1,898.1,Credit Card,Offline,Completed
+ORD00862,CUST0731,Aiman Hussain,62,Male,Chennai,Tamil Nadu,2026-06-13,P005,Groceries,Rice 5kg,3,450,330,10,1350,135.0,1215.0,225.0,Debit Card,Online,Completed
+ORD00863,CUST0715,Hafsa Begum,23,Female,Hyderabad,Telangana,2026-05-24,P009,Sports,Football,5,999,500,0,4995,0.0,4995.0,2495.0,Cash,Offline,Completed
+ORD00864,CUST0081,Iqra Saleha,28,Female,Pune,Maharashtra,2026-03-04,P004,Fashion,Jeans,2,1799,950,15,3598,539.7,3058.3,1158.3,Credit Card,Offline,Completed
+ORD00865,CUST0382,Hamza Hussain,50,Male,Kolkata,West Bengal,2026-01-11,P003,Fashion,T-Shirt,1,799,350,20,799,159.8,639.2,289.2,UPI,Offline,Completed
+ORD00866,CUST0511,Hamza Ali,26,Male,Bengaluru,Karnataka,2026-05-23,P001,Electronics,Smartphone,2,18000,13500,0,36000,0.0,36000.0,9000.0,UPI,Online,Completed
+ORD00867,CUST0876,Aliza Saleha,64,Female,Bengaluru,Karnataka,2026-01-23,P010,Sports,Dumbbells,4,1499,850,5,5996,299.8,5696.2,2296.2,Cash,Offline,Completed
+ORD00868,CUST0230,Aliza Sultana,28,Female,Pune,Maharashtra,2026-01-17,P004,Fashion,Jeans,4,1799,950,0,7196,0.0,7196.0,3396.0,Debit Card,Online,Completed
+ORD00869,CUST0555,Adnaan Ali,65,Male,Pune,Maharashtra,2026-10-30,P006,Groceries,Cooking Oil 1L,1,180,125,15,180,27.0,153.0,28.0,Debit Card,Offline,Completed
+ORD00870,CUST0222,Amina Fatima,60,Female,Hyderabad,Telangana,2026-02-25,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,UPI,Offline,Completed
+ORD00871,CUST0567,Zoha Tabassum,34,Female,Mumbai,Maharashtra,2026-10-21,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,15,10500,1575.0,0.0,0.0,Cash,Offline,Returned
+ORD00872,CUST0737,Aiman Uddin,34,Male,Kolkata,West Bengal,2026-03-09,P010,Sports,Dumbbells,5,1499,850,0,7495,0.0,0.0,0.0,Credit Card,Offline,Cancelled
+ORD00873,CUST0930,Sameer Khan,30,Male,Pune,Maharashtra,2026-10-05,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,0.0,0.0,Credit Card,Online,Cancelled
+ORD00874,CUST0303,Iqra Sultana,61,Female,Jaipur,Rajasthan,2026-05-09,P006,Groceries,Cooking Oil 1L,5,180,125,5,900,45.0,855.0,230.0,Debit Card,Offline,Completed
+ORD00875,CUST0802,Amina Tabassum,40,Female,Chennai,Tamil Nadu,2026-04-02,P010,Sports,Dumbbells,1,1499,850,0,1499,0.0,1499.0,649.0,Debit Card,Offline,Completed
+ORD00876,CUST0455,Sameer Khan,70,Male,Ahmedabad,Gujarat,2026-11-23,P008,Home & Kitchen,Water Bottle,1,599,260,5,599,29.95,569.05,309.05,Cash,Offline,Completed
+ORD00877,CUST0865,Sameer Qureshi,53,Male,Kolkata,West Bengal,2026-11-09,P009,Sports,Football,2,999,500,5,1998,99.9,1898.1,898.1,Debit Card,Online,Completed
+ORD00878,CUST0565,Waseem Hussain,28,Male,Kolkata,West Bengal,2026-09-11,P006,Groceries,Cooking Oil 1L,1,180,125,5,180,9.0,171.0,46.0,Debit Card,Offline,Completed
+ORD00879,CUST0131,Summaiya Saleha,67,Female,Mumbai,Maharashtra,2026-02-28,P004,Fashion,Jeans,2,1799,950,0,3598,0.0,3598.0,1698.0,Credit Card,Online,Completed
+ORD00880,CUST0671,Hamza Khan,27,Male,Chennai,Tamil Nadu,2026-10-11,P001,Electronics,Smartphone,1,18000,13500,10,18000,1800.0,16200.0,2700.0,UPI,Offline,Completed
+ORD00881,CUST0735,Aliza Begum,48,Female,Mumbai,Maharashtra,2026-06-30,P004,Fashion,Jeans,1,1799,950,20,1799,359.8,0.0,0.0,UPI,Offline,Cancelled
+ORD00882,CUST0554,Aliza Saleha,38,Female,Jaipur,Rajasthan,2026-09-19,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,UPI,Offline,Completed
+ORD00883,CUST0080,Adnaan Uddin,65,Male,Bengaluru,Karnataka,2026-11-25,P004,Fashion,Jeans,2,1799,950,0,3598,0.0,3598.0,1698.0,UPI,Offline,Completed
+ORD00884,CUST0437,Aliza Fatima,25,Female,Pune,Maharashtra,2026-07-28,P005,Groceries,Rice 5kg,2,450,330,0,900,0.0,900.0,240.0,Debit Card,Offline,Completed
+ORD00885,CUST0919,Zoha Begum,52,Female,Mumbai,Maharashtra,2026-07-08,P006,Groceries,Cooking Oil 1L,4,180,125,15,720,108.0,612.0,112.0,Credit Card,Online,Completed
+ORD00886,CUST0046,Hamza Uddin,43,Male,Hyderabad,Telangana,2026-09-19,P005,Groceries,Rice 5kg,2,450,330,15,900,135.0,765.0,105.0,Debit Card,Online,Completed
+ORD00887,CUST0733,Waseem Qureshi,64,Male,Jaipur,Rajasthan,2026-03-18,P009,Sports,Football,5,999,500,10,4995,499.5,0.0,0.0,UPI,Offline,Returned
+ORD00888,CUST0391,Aiman Khan,23,Male,Pune,Maharashtra,2026-09-28,P002,Electronics,Headphones,1,2500,1400,20,2500,500.0,0.0,0.0,UPI,Offline,Cancelled
+ORD00889,CUST0818,Summaiya Saleha,42,Female,Mumbai,Maharashtra,2026-04-10,P001,Electronics,Smartphone,2,18000,13500,10,36000,3600.0,32400.0,5400.0,Debit Card,Offline,Completed
+ORD00890,CUST0857,Waseem Qureshi,33,Male,Kolkata,West Bengal,2026-08-22,P010,Sports,Dumbbells,3,1499,850,15,4497,674.55,3822.45,1272.45,Credit Card,Offline,Completed
+ORD00891,CUST0323,Hafsa Saleha,27,Female,Bengaluru,Karnataka,2026-02-10,P002,Electronics,Headphones,1,2500,1400,5,2500,125.0,0.0,0.0,Debit Card,Offline,Cancelled
+ORD00892,CUST0361,Amina Begum,39,Female,Ahmedabad,Gujarat,2026-08-18,P009,Sports,Football,5,999,500,0,4995,0.0,4995.0,2495.0,Credit Card,Offline,Completed
+ORD00893,CUST0806,Adil Uddin,51,Male,Ahmedabad,Gujarat,2026-07-28,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,10,7000,700.0,6300.0,1700.0,Credit Card,Online,Completed
+ORD00894,CUST0691,Waseem Qureshi,69,Male,Mumbai,Maharashtra,2026-03-02,P010,Sports,Dumbbells,2,1499,850,10,2998,299.8,2698.2,998.2,Debit Card,Offline,Completed
+ORD00895,CUST0084,Sameer Uddin,43,Male,Chennai,Tamil Nadu,2026-04-03,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,10,14000,1400.0,12600.0,3400.0,Credit Card,Offline,Completed
+ORD00896,CUST0898,Adnaan Ali,26,Male,Pune,Maharashtra,2026-03-06,P008,Home & Kitchen,Water Bottle,1,599,260,0,599,0.0,599.0,339.0,UPI,Offline,Completed
+ORD00897,CUST0891,Hafsa Sultana,62,Female,Pune,Maharashtra,2026-09-21,P001,Electronics,Smartphone,2,18000,13500,0,36000,0.0,36000.0,9000.0,Credit Card,Online,Completed
+ORD00898,CUST0888,Aiman Ali,21,Male,Bengaluru,Karnataka,2026-05-31,P009,Sports,Football,4,999,500,15,3996,599.4,3396.6,1396.6,Credit Card,Offline,Completed
+ORD00899,CUST0122,Adnaan Khan,23,Male,Hyderabad,Telangana,2026-07-01,P006,Groceries,Cooking Oil 1L,3,180,125,10,540,54.0,486.0,111.0,UPI,Online,Completed
+ORD00900,CUST0973,Iqra Sultana,32,Female,Mumbai,Maharashtra,2026-09-02,P008,Home & Kitchen,Water Bottle,4,599,260,10,2396,239.6,2156.4,1116.4,Debit Card,Offline,Completed
+ORD00901,CUST0717,Zoha Fatima,69,Female,Chennai,Tamil Nadu,2026-01-04,P003,Fashion,T-Shirt,2,799,350,10,1598,159.8,1438.2,738.2,Credit Card,Online,Completed
+ORD00902,CUST0608,Sameer Qureshi,35,Male,Hyderabad,Telangana,2026-04-01,P010,Sports,Dumbbells,3,1499,850,10,4497,449.7,4047.3,1497.3,Cash,Offline,Completed
+ORD00903,CUST0521,Summaiya Begum,41,Female,Mumbai,Maharashtra,2026-06-24,P010,Sports,Dumbbells,3,1499,850,15,4497,674.55,3822.45,1272.45,Cash,Offline,Completed
+ORD00904,CUST0050,Waseem Khan,23,Male,Hyderabad,Telangana,2026-06-15,P010,Sports,Dumbbells,5,1499,850,15,7495,1124.25,6370.75,2120.75,Debit Card,Offline,Completed
+ORD00905,CUST0394,Adil Khan,28,Male,Bengaluru,Karnataka,2026-09-23,P006,Groceries,Cooking Oil 1L,2,180,125,20,360,72.0,288.0,38.0,Cash on Delivery,Online,Completed
+ORD00906,CUST0285,Aiman Qureshi,36,Male,Mumbai,Maharashtra,2026-05-28,P010,Sports,Dumbbells,5,1499,850,0,7495,0.0,7495.0,3245.0,UPI,Online,Completed
+ORD00907,CUST0281,Amina Fatima,21,Female,Mumbai,Maharashtra,2026-04-29,P008,Home & Kitchen,Water Bottle,4,599,260,0,2396,0.0,2396.0,1356.0,UPI,Offline,Completed
+ORD00908,CUST0683,Sameer Uddin,46,Male,Bengaluru,Karnataka,2026-11-03,P005,Groceries,Rice 5kg,2,450,330,0,900,0.0,900.0,240.0,UPI,Online,Completed
+ORD00909,CUST0925,Aliza Fatima,37,Female,Bengaluru,Karnataka,2026-04-15,P001,Electronics,Smartphone,1,18000,13500,0,18000,0.0,18000.0,4500.0,Debit Card,Online,Completed
+ORD00910,CUST0289,Zoha Tabassum,65,Female,Jaipur,Rajasthan,2026-02-26,P010,Sports,Dumbbells,4,1499,850,10,5996,599.6,5396.4,1996.4,Debit Card,Offline,Completed
+ORD00911,CUST0734,Hafsa Begum,42,Female,Jaipur,Rajasthan,2026-05-23,P002,Electronics,Headphones,2,2500,1400,15,5000,750.0,4250.0,1450.0,Credit Card,Online,Completed
+ORD00912,CUST0750,Hafsa Fatima,41,Female,Ahmedabad,Gujarat,2026-06-17,P002,Electronics,Headphones,2,2500,1400,15,5000,750.0,4250.0,1450.0,UPI,Online,Completed
+ORD00913,CUST0161,Adil Uddin,27,Male,Bengaluru,Karnataka,2026-01-20,P009,Sports,Football,3,999,500,0,2997,0.0,2997.0,1497.0,Debit Card,Online,Completed
+ORD00914,CUST0444,Zoha Saleha,53,Female,Hyderabad,Telangana,2026-05-06,P002,Electronics,Headphones,2,2500,1400,0,5000,0.0,5000.0,2200.0,UPI,Online,Completed
+ORD00915,CUST0141,Waseem Ali,33,Male,Jaipur,Rajasthan,2026-08-29,P010,Sports,Dumbbells,4,1499,850,15,5996,899.4,5096.6,1696.6,Debit Card,Online,Completed
+ORD00916,CUST0156,Aiman Uddin,53,Male,Hyderabad,Telangana,2026-09-22,P008,Home & Kitchen,Water Bottle,2,599,260,10,1198,119.8,1078.2,558.2,UPI,Online,Completed
+ORD00917,CUST0878,Iqra Sultana,35,Female,Chennai,Tamil Nadu,2026-01-20,P004,Fashion,Jeans,1,1799,950,5,1799,89.95,1709.05,759.05,Credit Card,Online,Completed
+ORD00918,CUST0429,Hafsa Begum,44,Female,Chennai,Tamil Nadu,2026-09-29,P005,Groceries,Rice 5kg,5,450,330,5,2250,112.5,2137.5,487.5,Cash,Offline,Completed
+ORD00919,CUST0673,Amina Tabassum,18,Female,Kolkata,West Bengal,2026-11-19,P003,Fashion,T-Shirt,3,799,350,15,2397,359.55,2037.45,987.45,Cash,Offline,Completed
+ORD00920,CUST0402,Amina Fatima,26,Female,Ahmedabad,Gujarat,2026-05-28,P010,Sports,Dumbbells,3,1499,850,10,4497,449.7,4047.3,1497.3,UPI,Online,Completed
+ORD00921,CUST0430,Amina Tabassum,51,Female,Bengaluru,Karnataka,2026-06-13,P008,Home & Kitchen,Water Bottle,3,599,260,0,1797,0.0,1797.0,1017.0,Cash on Delivery,Online,Completed
+ORD00922,CUST0677,Amina Fatima,65,Female,Jaipur,Rajasthan,2026-11-04,P002,Electronics,Headphones,2,2500,1400,10,5000,500.0,4500.0,1700.0,Cash,Offline,Completed
+ORD00923,CUST0422,Aliza Fatima,50,Female,Kolkata,West Bengal,2026-10-15,P004,Fashion,Jeans,1,1799,950,0,1799,0.0,1799.0,849.0,UPI,Offline,Completed
+ORD00924,CUST0791,Waseem Khan,53,Male,Kolkata,West Bengal,2026-07-24,P006,Groceries,Cooking Oil 1L,3,180,125,10,540,54.0,486.0,111.0,Cash,Offline,Completed
+ORD00925,CUST0267,Zoha Tabassum,23,Female,Mumbai,Maharashtra,2026-08-18,P001,Electronics,Smartphone,2,18000,13500,5,36000,1800.0,34200.0,7200.0,Debit Card,Online,Completed
+ORD00926,CUST0420,Iqra Sultana,27,Female,Jaipur,Rajasthan,2026-03-08,P004,Fashion,Jeans,5,1799,950,15,8995,1349.25,7645.75,2895.75,Debit Card,Online,Completed
+ORD00927,CUST0620,Sameer Qureshi,18,Male,Jaipur,Rajasthan,2026-06-20,P009,Sports,Football,1,999,500,20,999,199.8,799.2,299.2,UPI,Offline,Completed
+ORD00928,CUST0935,Waseem Ali,30,Male,Mumbai,Maharashtra,2026-10-02,P006,Groceries,Cooking Oil 1L,5,180,125,0,900,0.0,900.0,275.0,Debit Card,Online,Completed
+ORD00929,CUST0204,Adil Khan,24,Male,Kolkata,West Bengal,2026-07-11,P003,Fashion,T-Shirt,5,799,350,5,3995,199.75,3795.25,2045.25,Credit Card,Offline,Completed
+ORD00930,CUST0340,Aiman Qureshi,66,Male,Bengaluru,Karnataka,2026-01-11,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,10,7000,700.0,6300.0,1700.0,UPI,Online,Completed
+ORD00931,CUST0774,Adnaan Qureshi,70,Male,Kolkata,West Bengal,2026-05-25,P009,Sports,Football,1,999,500,10,999,99.9,899.1,399.1,Credit Card,Online,Completed
+ORD00932,CUST0309,Adil Khan,47,Male,Ahmedabad,Gujarat,2026-03-05,P001,Electronics,Smartphone,1,18000,13500,10,18000,1800.0,16200.0,2700.0,Debit Card,Online,Completed
+ORD00933,CUST0833,Waseem Qureshi,56,Male,Chennai,Tamil Nadu,2026-02-09,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,0,14000,0.0,14000.0,4800.0,UPI,Offline,Completed
+ORD00934,CUST0076,Adnaan Hussain,37,Male,Hyderabad,Telangana,2026-10-29,P009,Sports,Football,4,999,500,0,3996,0.0,3996.0,1996.0,UPI,Online,Completed
+ORD00935,CUST0812,Adil Hussain,68,Male,Jaipur,Rajasthan,2026-09-20,P007,Home & Kitchen,Mixer Grinder,2,3500,2300,15,7000,1050.0,5950.0,1350.0,Cash,Offline,Completed
+ORD00936,CUST0762,Summaiya Sultana,18,Female,Jaipur,Rajasthan,2026-07-12,P001,Electronics,Smartphone,2,18000,13500,0,36000,0.0,36000.0,9000.0,Cash,Offline,Completed
+ORD00937,CUST0299,Hafsa Tabassum,51,Female,Mumbai,Maharashtra,2026-05-26,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,0,3500,0.0,3500.0,1200.0,Cash,Offline,Completed
+ORD00938,CUST0930,Sameer Khan,30,Male,Pune,Maharashtra,2026-07-10,P009,Sports,Football,5,999,500,0,4995,0.0,4995.0,2495.0,Cash,Offline,Completed
+ORD00939,CUST0782,Summaiya Saleha,65,Female,Pune,Maharashtra,2026-04-29,P009,Sports,Football,1,999,500,5,999,49.95,949.05,449.05,Cash on Delivery,Online,Completed
+ORD00940,CUST0458,Waseem Ali,33,Male,Ahmedabad,Gujarat,2026-11-19,P006,Groceries,Cooking Oil 1L,4,180,125,10,720,72.0,648.0,148.0,Credit Card,Offline,Completed
+ORD00941,CUST1000,Hamza Khan,30,Male,Pune,Maharashtra,2026-02-12,P002,Electronics,Headphones,1,2500,1400,10,2500,250.0,2250.0,850.0,Credit Card,Offline,Completed
+ORD00942,CUST0145,Aliza Tabassum,23,Female,Chennai,Tamil Nadu,2026-09-10,P007,Home & Kitchen,Mixer Grinder,5,3500,2300,15,17500,2625.0,14875.0,3375.0,UPI,Online,Completed
+ORD00943,CUST0259,Adnaan Qureshi,23,Male,Mumbai,Maharashtra,2026-10-17,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,10,10500,1050.0,9450.0,2550.0,Debit Card,Online,Completed
+ORD00944,CUST0614,Aliza Tabassum,64,Female,Mumbai,Maharashtra,2026-06-10,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,0,3500,0.0,3500.0,1200.0,Cash,Offline,Completed
+ORD00945,CUST0983,Waseem Uddin,51,Male,Mumbai,Maharashtra,2026-08-06,P004,Fashion,Jeans,3,1799,950,5,5397,269.85,5127.15,2277.15,UPI,Online,Completed
+ORD00946,CUST0717,Zoha Fatima,69,Female,Chennai,Tamil Nadu,2026-04-12,P002,Electronics,Headphones,2,2500,1400,0,5000,0.0,5000.0,2200.0,Credit Card,Online,Completed
+ORD00947,CUST0449,Iqra Saleha,20,Female,Pune,Maharashtra,2026-10-08,P002,Electronics,Headphones,1,2500,1400,15,2500,375.0,2125.0,725.0,Credit Card,Offline,Completed
+ORD00948,CUST0429,Hafsa Begum,44,Female,Chennai,Tamil Nadu,2026-09-25,P007,Home & Kitchen,Mixer Grinder,1,3500,2300,0,3500,0.0,3500.0,1200.0,Debit Card,Offline,Completed
+ORD00949,CUST0331,Iqra Sultana,28,Female,Ahmedabad,Gujarat,2026-11-11,P010,Sports,Dumbbells,3,1499,850,10,4497,449.7,4047.3,1497.3,Credit Card,Offline,Completed
+ORD00950,CUST0975,Adil Khan,70,Male,Ahmedabad,Gujarat,2026-03-11,P006,Groceries,Cooking Oil 1L,5,180,125,10,900,90.0,810.0,185.0,Debit Card,Online,Completed
+ORD00951,CUST0169,Summaiya Tabassum,36,Female,Chennai,Tamil Nadu,2026-02-04,P009,Sports,Football,4,999,500,0,3996,0.0,3996.0,1996.0,Cash on Delivery,Online,Completed
+ORD00952,CUST0006,Aliza Fatima,66,Female,Hyderabad,Telangana,2026-02-18,P005,Groceries,Rice 5kg,2,450,330,0,900,0.0,900.0,240.0,Debit Card,Offline,Completed
+ORD00953,CUST0063,Zoha Tabassum,57,Female,Jaipur,Rajasthan,2026-11-18,P010,Sports,Dumbbells,4,1499,850,10,5996,599.6,5396.4,1996.4,Debit Card,Online,Completed
+ORD00954,CUST0015,Summaiya Saleha,62,Female,Pune,Maharashtra,2026-07-08,P004,Fashion,Jeans,3,1799,950,0,5397,0.0,0.0,0.0,Debit Card,Offline,Returned
+ORD00955,CUST0640,Sameer Qureshi,25,Male,Ahmedabad,Gujarat,2026-10-31,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,10,10500,1050.0,9450.0,2550.0,UPI,Online,Completed
+ORD00956,CUST0157,Amina Saleha,24,Female,Jaipur,Rajasthan,2026-09-25,P002,Electronics,Headphones,1,2500,1400,0,2500,0.0,2500.0,1100.0,Credit Card,Online,Completed
+ORD00957,CUST0602,Summaiya Fatima,46,Female,Mumbai,Maharashtra,2026-04-18,P007,Home & Kitchen,Mixer Grinder,3,3500,2300,10,10500,1050.0,9450.0,2550.0,Cash,Offline,Completed
+ORD00958,CUST0173,Waseem Uddin,68,Male,Bengaluru,Karnataka,2026-03-26,P001,Electronics,Smartphone,1,18000,13500,20,18000,3600.0,14400.0,900.0,Credit Card,Online,Completed
+ORD00959,CUST0487,Hafsa Sultana,54,Female,Kolkata,West Bengal,2026-08-06,P001,Electronics,Smartphone,2,18000,13500,0,36000,0.0,0.0,0.0,Cash on Delivery,Online,Cancelled
+ORD00960,CUST0681,Amina Fatima,46,Female,Kolkata,West Bengal,2026-07-13,P008,Home & Kitchen,Water Bottle,3,599,260,0,1797,0.0,1797.0,1017.0,Cash on Delivery,Online,Completed
+ORD00961,CUST0793,Summaiya Fatima,34,Female,Pune,Maharashtra,2026-11-06,P007,Home & Kitchen,Mixer Grinder,4,3500,2300,5,14000,700.0,13300.0,4100.0,UPI,Offline,Completed
+ORD00962,CUST0863,Waseem Khan,50,Male,Pune,Maharashtra,2026-10-14,P004,Fashion,Jeans,2,1799,950,15,3598,539.7,3058.3,1158.3,Cash on Delivery,Online,Completed
+ORD00963,CUST0453,Hamza Qureshi,63,Male,Pune,Maharashtra,2026-04-02,P008,Home & Kitchen,Water Bottle,3,599,260,10,1797,179.7,1617.3,837.3,Debit Card,Offline,Completed
+ORD00964,CUST0026,Aliza Begum,53,Female,Pune,Maharashtra,2026-11-12,P006,Groceries,Cooking Oil 1L,4,180,125,10,720,72.0,648.0,148.0,Credit Card,Offline,Completed
+ORD00965,CUST0574,Aiman Uddin,19,Male,Mumbai,Maharashtra,2026-08-15,P004,Fashion,Jeans,4,1799,950,5,7196,359.8,0.0,0.0,Credit Card,Online,Returned
+ORD00966,CUST0370,Waseem Hussain,41,Male,Kolkata,West Bengal,2026-05-10,P009,Sports,Football,2,999,500,0,1998,0.0,1998.0,998.0,Debit Card,Online,Completed
+ORD00967,CUST0515,Waseem Hussain,41,Male,Jaipur,Rajasthan,2026-01-23,P001,Electronics,Smartphone,2,18000,13500,0,36000,0.0,36000.0,9000.0,Cash,Offline,Completed
+ORD00968,CUST0713,Aliza Tabassum,54,Female,Kolkata,West Bengal,2026-11-08,P005,Groceries,Rice 5kg,3,450,330,10,1350,135.0,0.0,0.0,Cash on Delivery,Online,Cancelled
+ORD00969,CUST0648,Aiman Uddin,69,Male,Chennai,Tamil Nadu,2026-07-09,P008,Home & Kitchen,Water Bottle,4,599,260,0,2396,0.0,2396.0,1356.0,UPI,Online,Completed
+ORD00970,CUST0030,Hamza Ali,27,Male,Chennai,Tamil Nadu,2026-08-03,P010,Sports,Dumbbells,2,1499,850,10,2998,299.8,2698.2,998.2,UPI,Online,Completed
+ORD00971,CUST0855,Adnaan Ali,27,Male,Ahmedabad,Gujarat,2026-10-06,P002,Electronics,Headphones,1,2500,1400,5,2500,125.0,2375.0,975.0,UPI,Offline,Completed
+ORD00972,CUST0285,Aiman Qureshi,36,Male,Mumbai,Maharashtra,2026-10-28,P004,Fashion,Jeans,5,1799,950,10,8995,899.5,8095.5,3345.5,Credit Card,Offline,Completed
+ORD00973,CUST0740,Amina Tabassum,59,Female,Ahmedabad,Gujarat,2026-02-03,P006,Groceries,Cooking Oil 1L,5,180,125,0,900,0.0,900.0,275.0,UPI,Offline,Completed
+ORD00974,CUST0198,Aiman Ali,27,Male,Jaipur,Rajasthan,2026-05-22,P009,Sports,Football,2,999,500,10,1998,199.8,1798.2,798.2,UPI,Offline,Completed
+ORD00975,CUST0624,Amina Saleha,59,Female,Ahmedabad,Gujarat,2026-05-21,P004,Fashion,Jeans,5,1799,950,5,8995,449.75,8545.25,3795.25,Debit Card,Online,Completed
+ORD00976,CUST0575,Amina Tabassum,65,Female,Bengaluru,Karnataka,2026-02-15,P006,Groceries,Cooking Oil 1L,1,180,125,0,180,0.0,180.0,55.0,Cash on Delivery,Online,Completed
+ORD00977,CUST0120,Zoha Begum,60,Female,Kolkata,West Bengal,2026-01-06,P002,Electronics,Headphones,1,2500,1400,10,2500,250.0,2250.0,850.0,Credit Card,Online,Completed
+ORD00978,CUST0223,Summaiya Tabassum,56,Female,Hyderabad,Telangana,2026-11-25,P006,Groceries,Cooking Oil 1L,4,180,125,0,720,0.0,720.0,220.0,Debit Card,Online,Completed
+ORD00979,CUST0966,Zoha Saleha,26,Female,Hyderabad,Telangana,2026-05-23,P004,Fashion,Jeans,2,1799,950,0,3598,0.0,3598.0,1698.0,Credit Card,Offline,Completed
+ORD00980,CUST0144,Aiman Ali,35,Male,Kolkata,West Bengal,2026-04-01,P010,Sports,Dumbbells,3,1499,850,5,4497,224.85,4272.15,1722.15,Credit Card,Offline,Completed
+ORD00981,CUST0303,Iqra Sultana,61,Female,Jaipur,Rajasthan,2026-11-25,P005,Groceries,Rice 5kg,4,450,330,0,1800,0.0,1800.0,480.0,Debit Card,Offline,Completed
+ORD00982,CUST0536,Iqra Saleha,23,Female,Ahmedabad,Gujarat,2026-10-03,P008,Home & Kitchen,Water Bottle,2,599,260,0,1198,0.0,1198.0,678.0,Credit Card,Offline,Completed
+ORD00983,CUST0583,Aliza Fatima,57,Female,Ahmedabad,Gujarat,2026-06-25,P004,Fashion,Jeans,4,1799,950,0,7196,0.0,7196.0,3396.0,Credit Card,Offline,Completed
+ORD00984,CUST0717,Zoha Fatima,69,Female,Chennai,Tamil Nadu,2026-05-13,P009,Sports,Football,5,999,500,15,4995,749.25,4245.75,1745.75,Credit Card,Online,Completed
+ORD00985,CUST0224,Summaiya Saleha,32,Female,Kolkata,West Bengal,2026-03-13,P008,Home & Kitchen,Water Bottle,3,599,260,0,1797,0.0,1797.0,1017.0,Cash on Delivery,Online,Completed
+ORD00986,CUST0479,Aliza Saleha,18,Female,Chennai,Tamil Nadu,2026-02-23,P010,Sports,Dumbbells,3,1499,850,5,4497,224.85,4272.15,1722.15,Debit Card,Online,Completed
+ORD00987,CUST0645,Hafsa Tabassum,68,Female,Hyderabad,Telangana,2026-04-06,P006,Groceries,Cooking Oil 1L,1,180,125,0,180,0.0,180.0,55.0,UPI,Offline,Completed
+ORD00988,CUST0936,Iqra Begum,57,Female,Kolkata,West Bengal,2026-11-12,P006,Groceries,Cooking Oil 1L,3,180,125,0,540,0.0,540.0,165.0,Cash on Delivery,Online,Completed
+ORD00989,CUST0468,Sameer Ali,25,Male,Jaipur,Rajasthan,2026-05-10,P010,Sports,Dumbbells,5,1499,850,10,7495,749.5,6745.5,2495.5,Credit Card,Offline,Completed
+ORD00990,CUST0741,Adil Qureshi,21,Male,Bengaluru,Karnataka,2026-04-30,P006,Groceries,Cooking Oil 1L,5,180,125,0,900,0.0,900.0,275.0,UPI,Offline,Completed
+ORD00991,CUST0782,Summaiya Saleha,65,Female,Pune,Maharashtra,2026-03-25,P009,Sports,Football,1,999,500,5,999,49.95,949.05,449.05,UPI,Offline,Completed
+ORD00992,CUST0525,Hamza Hussain,49,Male,Mumbai,Maharashtra,2026-03-08,P003,Fashion,T-Shirt,3,799,350,15,2397,359.55,0.0,0.0,Credit Card,Online,Cancelled
+ORD00993,CUST0680,Sameer Ali,38,Male,Pune,Maharashtra,2026-08-23,P006,Groceries,Cooking Oil 1L,1,180,125,20,180,36.0,144.0,19.0,Debit Card,Online,Completed
+ORD00994,CUST0406,Aliza Begum,28,Female,Chennai,Tamil Nadu,2026-06-07,P003,Fashion,T-Shirt,4,799,350,0,3196,0.0,3196.0,1796.0,Debit Card,Online,Completed
+ORD00995,CUST0083,Adnaan Ali,70,Male,Pune,Maharashtra,2026-10-12,P003,Fashion,T-Shirt,2,799,350,15,1598,239.7,1358.3,658.3,Credit Card,Online,Completed
+ORD00996,CUST0866,Amina Fatima,25,Female,Jaipur,Rajasthan,2026-04-19,P006,Groceries,Cooking Oil 1L,1,180,125,5,180,9.0,171.0,46.0,Cash,Offline,Completed
+ORD00997,CUST0935,Waseem Ali,30,Male,Mumbai,Maharashtra,2026-03-07,P008,Home & Kitchen,Water Bottle,4,599,260,15,2396,359.4,2036.6,996.6,Cash on Delivery,Online,Completed
+ORD00998,CUST0326,Sameer Khan,64,Male,Bengaluru,Karnataka,2026-10-01,P003,Fashion,T-Shirt,4,799,350,10,3196,319.6,0.0,0.0,Cash,Offline,Returned
+ORD00999,CUST0074,Aliza Begum,25,Female,Hyderabad,Telangana,2026-11-08,P006,Groceries,Cooking Oil 1L,4,180,125,10,720,72.0,0.0,0.0,Credit Card,Online,Cancelled
+ORD01000,CUST0183,Amina Begum,60,Female,Pune,Maharashtra,2026-02-09,P004,Fashion,Jeans,3,1799,950,5,5397,269.85,5127.15,2277.15,Cash on Delivery,Online,Completed
